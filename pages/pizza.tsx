@@ -173,11 +173,12 @@ const PizzaPage = () => {
               ✕
             </Button>
 
-            <Heading mb={3}>The pizza grant is ending! (for now)</Heading>
+            <Heading mb={3}>The pizza grant has ended!</Heading>
             <Text sx={{ fontSize: 22 }}>
-              Hey there! The pizza grant has ended, but we're working on a
-              system to bring it back soon. For now, we've temporarily disabled
-              submissions. Keep an eye on your Leaders newsletter for updates!
+              Hey there! The pizza grant has ended, but don't worry. We've just
+              launched{' '}
+              <Link href="https://startgrant.hackclub.com">Start Grant</Link>, a
+              new way for clubs to get up to <strong>$100</strong> of funding.
             </Text>
           </Box>
         </Box>
@@ -261,18 +262,13 @@ const PizzaPage = () => {
             <br />
             <span>
               <Text>After Every Project</Text>
-              <ThemeImage
-                alt={''}
-                sx={{
-                  position: 'absolute',
-                  display: ['none', 'none', 'none', 'flex'],
-                  left: '17.5%',
-                  bottom: '42px'
-                }}
-                src="https://cloud-b3bvwbz46-hack-club-bot.vercel.app/0line.svg"
-              />
             </span>
           </Heading>
+          <Text variant="lead" as="p" sx={{ fontWeight: 'bold', mb: 3 }}>
+            The pizza grant is no longer active. This page is kept for
+            posterity. Check out the <Link href="/clubs">clubs page</Link> to
+            find out more.
+          </Text>
           <Text variant="lead">
             GitHub is providing pizza grants to <strong>thousands</strong> of
             Hack Clubs. {/* <strong>You're not too late!</strong> */}
