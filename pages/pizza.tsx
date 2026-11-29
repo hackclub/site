@@ -266,7 +266,7 @@ const PizzaPage = () => {
           </Heading>
           <Text variant="lead" as="p" sx={{ fontWeight: 'bold', mb: 3 }}>
             The pizza grant is no longer active. This page is kept for
-            posterity. Check out the <Link href="/clubs">clubs page</Link> to
+            posterity. Check out the <Link href="https://hackclub.com/clubs">clubs page</Link> to
             find out more.
           </Text>
           <Text variant="lead">
