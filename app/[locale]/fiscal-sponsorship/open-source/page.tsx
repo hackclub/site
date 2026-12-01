@@ -19,7 +19,7 @@ const AUTHORS = [
   {
     name: "Ian Madden",
     firstName: "Ian",
-    image: "https://cdn.hackclub.com/019c76b7-3337-718e-b630-818f2a4340bd/m11HEg.png",
+    image: "https://github.com/itmadden.png",
   },
   {
     name: "Gary Tou",
