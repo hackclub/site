@@ -424,7 +424,9 @@ export default function ProgramsPage() {
   const formatLabelFn = useFormatLabel();
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState<SortOption>("deadline-asc");
-  const [statusFilter, setStatusFilter] = useState<Set<EventStatus>>(new Set(["ongoing"]));
+  const [statusFilter, setStatusFilter] = useState<Set<EventStatus>>(
+    new Set(["ongoing", "upcoming"]),
+  );
   const [formatFilter, setFormatFilter] = useState<Set<EventFormat>>(new Set());
   const [typeFilter, setTypeFilter] = useState<Set<ProjectType>>(new Set());
   const [events, setEvents] = useState<Event[] | null>(null);
@@ -538,6 +540,10 @@ export default function ProgramsPage() {
     const aPinned = Number(a.pinned);
     const bPinned = Number(b.pinned);
     if (aPinned !== bPinned) return bPinned - aPinned;
+
+    const aUpcoming = Number(a.status === "upcoming");
+    const bUpcoming = Number(b.status === "upcoming");
+    if (aUpcoming !== bUpcoming) return aUpcoming - bUpcoming;
 
     // For deadline sorting, treat null endDate as far future (never ends)
     const FAR_FUTURE = new Date(9999, 11, 31).getTime();
