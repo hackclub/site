@@ -360,18 +360,26 @@ function FeesSection() {
           >
             {t("feesBody")}
           </p>
+        </div>
+        <div>
           <p
             style={{
               fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              fontSize: "17px",
-              lineHeight: 1.5,
-              color: "#443474",
-              margin: "16px 0 0",
+              fontSize: "clamp(18px, 2vw, 24px)",
+              lineHeight: 1.6,
+              margin: 0,
+              background:
+                "linear-gradient(to right, #f06844 0%, #ee4c54 25%, #d45e95 50%, #9c6ca6 75%, #6583c1 100%)",
+              WebkitBackgroundClip: "text",
+              WebkitTextFillColor: "transparent",
+              backgroundClip: "text",
             }}
           >
             {t("noLegalFees")}
             <br />
             {t("noStartupFees")}
+            <br />
+            {t("noTransactionFees")}
             <br />
             {t("noCardIssuingFees")}
             <br />
@@ -382,65 +390,9 @@ function FeesSection() {
             {t("noCreditCardProcessingFees")}
           </p>
         </div>
-        <aside className="receipt">
-          <h3>{t("exampleTitle")}</h3>
-          <dl>
-            <div>
-              <dt>{t("incoming")}</dt>
-              <dd>$1,000</dd>
-            </div>
-            <div>
-              <dt>{t("fee")}</dt>
-              <dd>−$70</dd>
-            </div>
-            <div className="total">
-              <dt>{t("available")}</dt>
-              <dd>$930</dd>
-            </div>
-          </dl>
-        </aside>
       </div>
 
       <style jsx>{`
-        .receipt {
-          background: #fffdf8;
-          color: #291951;
-          padding: clamp(22px, 3vw, 36px);
-          border-radius: 20px;
-          box-shadow: 0 16px 42px #180b4033;
-          font-family: var(--font-phantom);
-        }
-        .receipt h3 {
-          font-size: 24px;
-          margin: 0;
-          font-weight: 800;
-        }
-        .receipt dl {
-          margin: 18px 0 0;
-        }
-        .receipt dl div {
-          display: flex;
-          align-items: baseline;
-          justify-content: space-between;
-          gap: 10px;
-          margin: 10px 0;
-          font-size: 18px;
-        }
-        .receipt dd {
-          margin: 0;
-          font-weight: 700;
-          font-variant-numeric: tabular-nums;
-          white-space: nowrap;
-        }
-        .receipt .total {
-          border-top: 2px dashed #d9d2e6;
-          padding-top: 14px;
-          font-weight: 700;
-        }
-        .total dd {
-          font-size: 32px;
-          color: #5631ad;
-        }
         @media (max-width: 768px) {
           section > div {
             grid-template-columns: 1fr !important;
