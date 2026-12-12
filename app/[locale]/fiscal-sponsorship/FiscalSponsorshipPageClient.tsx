@@ -21,89 +21,76 @@ const V = FISCAL_TYPOGRAPHY.sectionPaddingV;
 const H = FISCAL_TYPOGRAPHY.sectionPaddingH;
 
 const FEATURED_ORGANIZATIONS = MOCK_ORGANIZATIONS;
-const GRANT_CONTACT_EMAIL = "aisafety@hackclub.com";
-const GRANT_CONTACT_HREF = `mailto:${GRANT_CONTACT_EMAIL}`;
 
-function GrantAlert() {
+function AiSafetyCallout() {
   const t = useTranslations("Hcb");
 
   return (
-    <div
-      style={{
-        maxWidth: "1200px",
-        margin: "0 auto",
-        padding: `0 ${H}`,
-        marginTop: "-40px",
-        position: "relative",
-        zIndex: 10,
-      }}
-    >
-      <div
-        style={{
-          position: "relative",
-          overflow: "hidden",
-          padding: "20px clamp(18px, 3vw, 32px)",
-          background: "linear-gradient(rgba(255,255,255,0.95), rgba(240,240,240,0.9))",
-          backdropFilter: "blur(20px)",
-          borderRadius: "20px",
-          boxShadow: "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05)",
-          display: "flex",
-          alignItems: "center",
-          gap: "20px",
-          flexWrap: "wrap" as const,
-        }}
-      >
-        <div
-          style={{
-            fontSize: "18px",
-            fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-            color: FISCAL_COLORS.text,
-            flex: 1,
-            minWidth: "200px",
-          }}
-        >
-          <strong style={{ display: "block", fontSize: "20px", textWrap: "balance" }}>
-            {t("grantAlertTitle")}
-          </strong>
-          <span style={{ display: "block", textWrap: "pretty" }}>
-            {t.rich("grantAlertBody", {
-              email: () => (
-                <a
-                  href={GRANT_CONTACT_HREF}
-                  style={{ color: FISCAL_COLORS.primaryText, textDecoration: "underline" }}
-                >
-                  {GRANT_CONTACT_EMAIL}
-                </a>
-              ),
-            })}
-          </span>
+    <div className="callout">
+      <a href="https://hcb.hackclub.com/for/ai-safety">
+        <div>
+          <h2>{t("grantAlertTitle")}</h2>
+          <p>{t("grantAlertBody")}</p>
         </div>
-        <a
-          href="https://hcb.hackclub.com/for/ai-safety"
-          style={{
-            display: "inline-flex",
-            alignItems: "center",
-            justifyContent: "center",
-            flexShrink: 0,
-            minHeight: "44px",
-            padding: "0 22px",
-            background: "#5530ad",
-            color: "white",
-            borderRadius: "9999px",
-            fontSize: "15px",
-            fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-            textDecoration: "none",
-            fontWeight: 800,
-            lineHeight: 1,
-            letterSpacing: "0.04em",
-            textTransform: "uppercase",
-            boxShadow: "0 8px 18px rgba(37, 99, 235, 0.24)",
-            whiteSpace: "nowrap",
-          }}
-        >
-          {t("grantAlertCta")} ↗
-        </a>
-      </div>
+        <span>
+          {t("grantAlertCta")} <span aria-hidden="true">→</span>
+        </span>
+      </a>
+      <style jsx>{`
+        .callout {
+          position: relative;
+          max-width: 1200px;
+          margin: -40px auto 0;
+          padding: 0 clamp(16px, 4vw, 64px);
+          font-family: var(--font-phantom);
+        }
+        a {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 18px;
+          background: white;
+          color: #291951;
+          padding: clamp(22px, 3vw, 32px);
+          border-radius: 20px;
+          box-shadow: 0 8px 24px #28175322;
+          text-decoration: none;
+        }
+        a:hover,
+        a:focus-visible {
+          outline: 3px solid #8358d9;
+          outline-offset: 3px;
+        }
+        a > div {
+          flex: 1 1 420px;
+        }
+        h2 {
+          font-size: clamp(24px, 2.3vw, 32px);
+          font-weight: 800;
+          line-height: 1.1;
+          margin: 0;
+          text-wrap: balance;
+        }
+        p {
+          font-size: 18px;
+          line-height: 1.35;
+          margin: 6px 0 0;
+          color: #534b65;
+          text-wrap: pretty;
+        }
+        a > span {
+          background: #5530ad;
+          color: white;
+          border-radius: 40px;
+          padding: 12px 20px;
+          font-size: 18px;
+          font-weight: 700;
+        }
+        a:hover > span {
+          background: #351980;
+        }
+      `}</style>
     </div>
   );
 }
@@ -373,19 +360,13 @@ function FeesSection() {
           >
             {t("feesBody")}
           </p>
-        </div>
-        <div>
           <p
             style={{
               fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              fontSize: "clamp(18px, 2vw, 24px)",
-              lineHeight: 1.6,
-              margin: 0,
-              background:
-                "linear-gradient(to right, #f06844 0%, #ee4c54 25%, #d45e95 50%, #9c6ca6 75%, #6583c1 100%)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
+              fontSize: "17px",
+              lineHeight: 1.5,
+              color: "#443474",
+              margin: "16px 0 0",
             }}
           >
             {t("noLegalFees")}
@@ -401,9 +382,65 @@ function FeesSection() {
             {t("noCreditCardProcessingFees")}
           </p>
         </div>
+        <aside className="receipt">
+          <h3>{t("exampleTitle")}</h3>
+          <dl>
+            <div>
+              <dt>{t("incoming")}</dt>
+              <dd>$1,000</dd>
+            </div>
+            <div>
+              <dt>{t("fee")}</dt>
+              <dd>−$70</dd>
+            </div>
+            <div className="total">
+              <dt>{t("available")}</dt>
+              <dd>$930</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
 
       <style jsx>{`
+        .receipt {
+          background: #fffdf8;
+          color: #291951;
+          padding: clamp(22px, 3vw, 36px);
+          border-radius: 20px;
+          box-shadow: 0 16px 42px #180b4033;
+          font-family: var(--font-phantom);
+        }
+        .receipt h3 {
+          font-size: 24px;
+          margin: 0;
+          font-weight: 800;
+        }
+        .receipt dl {
+          margin: 18px 0 0;
+        }
+        .receipt dl div {
+          display: flex;
+          align-items: baseline;
+          justify-content: space-between;
+          gap: 10px;
+          margin: 10px 0;
+          font-size: 18px;
+        }
+        .receipt dd {
+          margin: 0;
+          font-weight: 700;
+          font-variant-numeric: tabular-nums;
+          white-space: nowrap;
+        }
+        .receipt .total {
+          border-top: 2px dashed #d9d2e6;
+          padding-top: 14px;
+          font-weight: 700;
+        }
+        .total dd {
+          font-size: 32px;
+          color: #5631ad;
+        }
         @media (max-width: 768px) {
           section > div {
             grid-template-columns: 1fr !important;
@@ -666,24 +703,40 @@ export default function FiscalSponsorshipPage() {
                 <SignIn />
               </div>
             </div>
-            <aside className="receipt">
-              <h2>{t("exampleTitle")}</h2>
-              <dl>
-                <div>
-                  <dt>{t("incoming")}</dt>
-                  <dd>$1,000</dd>
-                </div>
-                <div>
-                  <dt>{t("fee")}</dt>
-                  <dd>−$70</dd>
-                </div>
-                <div className="total">
-                  <dt>{t("available")}</dt>
-                  <dd>$930</dd>
-                </div>
-              </dl>
-              <a href="#fees">{t("feeDetails")} ↓</a>
-            </aside>
+            <div
+              className="fiscal-hero-art"
+              style={{ justifyContent: "center", alignItems: "center" }}
+            >
+              <svg
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden
+                style={{
+                  opacity: 0.5,
+                  width: "100%",
+                  maxWidth: "300px",
+                  height: "auto",
+                  color: "white",
+                }}
+              >
+                <path
+                  fillRule="evenodd"
+                  clipRule="evenodd"
+                  d="M16 31C28 31 31 28 31 16C31 4 28 1 16 1C4 1 1 4 1 16C1 28 4 31 16 31Z"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeDasharray="6 4"
+                />
+                <path
+                  fillRule="evenodd"
+                  clipRule="evenodd"
+                  d="M16.0003 8.018C15.9593 8.032 15.8963 8.056 15.8063 8.096C15.5673 8.199 15.2832 8.347 14.9183 8.556C14.1762 8.98 13.2473 9.579 12.2023 10.317C10.9954 11.1683 10.4485 11.5969 9.76695 12.1311C9.26201 12.5269 8.68316 12.9806 7.70725 13.707C7.31725 14.098 6.68325 14.098 6.29325 13.707C5.90225 13.317 5.90225 12.683 6.29325 12.293C8.5005 10.5 8.89925 10.201 11.0483 8.683C12.1283 7.921 13.1373 7.27 13.9263 6.819C14.3273 6.59 14.7063 6.394 15.0033 6.264C15.2653 6.149 15.6423 6 16.0003 6C16.3583 6 16.7353 6.149 16.9973 6.264C17.2943 6.394 17.6733 6.59 18.0743 6.819C18.8632 7.27 19.8723 7.921 20.9523 8.683C23.1012 10.201 23.5 10.5 25.7073 12.293C26.0983 12.683 26.0983 13.317 25.7073 13.707C25.3173 14.098 24.6833 14.098 24.2932 13.707C23.3173 12.9806 22.7385 12.5269 22.2336 12.1311C21.552 11.5969 21.0051 11.1683 19.7983 10.317C18.7533 9.579 17.8243 8.98 17.0823 8.556C16.7173 8.347 16.4333 8.199 16.1943 8.096C16.1043 8.056 16.0413 8.032 16.0003 8.018ZM7 24C7 23.448 7.448 23 8 23H24C24.552 23 25 23.448 25 24C25 24.552 24.552 25 24 25H8C7.448 25 7 24.552 7 24ZM15 21C15 21.552 15.448 22 16 22C16.552 22 17 21.552 17 21V14C17 13.448 16.552 13 16 13C15.448 13 15 13.448 15 14V21ZM21 22C20.448 22 20 21.552 20 21V14C20 13.448 20.448 13 21 13C21.552 13 22 13.448 22 14V21C22 21.552 21.552 22 21 22ZM10 21C10 21.552 10.448 22 11 22C11.552 22 12 21.552 12 21V14C12 13.448 11.552 13 11 13C10.448 13 10 13.448 10 14V21Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
           </div>
           <style jsx>{`
             .fiscal-hero-grid {
@@ -713,57 +766,15 @@ export default function FiscalSponsorshipPage() {
               background: white;
               color: #281753;
             }
-            .receipt {
-              background: #fffdf8;
-              color: #291951;
-              padding: clamp(22px, 3vw, 36px);
-              border-radius: 20px;
-              box-shadow: 0 16px 42px #180b4033;
-              transform: rotate(2deg);
-            }
-            .receipt h2 {
-              font-size: 24px;
-              margin: 0;
-              font-weight: 800;
-            }
-            .receipt dl {
-              margin: 18px 0;
-            }
-            .receipt dl div {
+            .fiscal-hero-art {
               display: flex;
-              align-items: baseline;
-              justify-content: space-between;
-              gap: 10px;
-              margin: 10px 0;
-              font-size: 18px;
-            }
-            .receipt dd {
-              margin: 0;
-              font-weight: 700;
-              font-variant-numeric: tabular-nums;
-              white-space: nowrap;
-            }
-            .receipt .total {
-              border-top: 2px dashed #d9d2e6;
-              padding-top: 14px;
-              font-weight: 700;
-            }
-            .total dd {
-              font-size: 32px;
-              color: #5631ad;
-            }
-            .receipt a {
-              color: #5631ad;
-              font-weight: 700;
-              text-decoration: underline;
-              text-underline-offset: 4px;
             }
             @media (max-width: 900px) {
               .fiscal-hero-grid {
                 grid-template-columns: 1fr !important;
               }
-              .receipt {
-                transform: none;
+              .fiscal-hero-art {
+                display: none;
               }
               .actions a {
                 padding: 12px;
@@ -778,7 +789,7 @@ export default function FiscalSponsorshipPage() {
           `}</style>
         </header>
 
-        <GrantAlert />
+        <AiSafetyCallout />
 
         <Features />
 
