@@ -54,7 +54,7 @@ function AiSafetyCallout() {
           background: white;
           color: #17171d;
           padding: clamp(22px, 3vw, 32px);
-          border: 2px solid #2f8df6;
+          border: 3px solid #2f8df6;
           border-radius: 20px;
           box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
           text-decoration: none;

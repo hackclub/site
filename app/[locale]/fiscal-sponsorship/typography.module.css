@@ -12,7 +12,6 @@
 .page :is(h1, h2, h3, h4) {
   font-family: var(--hcb-heading) !important;
   font-weight: 700 !important;
-  -webkit-text-stroke: 0.012em currentColor;
   line-height: 1.15 !important;
   letter-spacing: -0.02em;
 }
