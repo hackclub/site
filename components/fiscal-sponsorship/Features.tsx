@@ -40,7 +40,6 @@ export function Features() {
               color: FISCAL_COLORS.text,
               margin: 0,
               marginBottom: "1rem",
-              maxWidth: "55ch",
               lineHeight: 1.5,
             }}
           >
