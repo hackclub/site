@@ -51,15 +51,15 @@ function AiSafetyCallout() {
           flex-wrap: wrap;
           gap: 18px;
           background: white;
-          color: #291951;
+          color: #17171d;
           padding: clamp(22px, 3vw, 32px);
           border-radius: 20px;
-          box-shadow: 0 8px 24px #28175322;
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
           text-decoration: none;
         }
         a:hover,
         a:focus-visible {
-          outline: 3px solid #8358d9;
+          outline: 3px solid #2376ae;
           outline-offset: 3px;
         }
         a > div {
@@ -76,19 +76,29 @@ function AiSafetyCallout() {
           font-size: 18px;
           line-height: 1.35;
           margin: 6px 0 0;
-          color: #534b65;
+          color: #434c55;
           text-wrap: pretty;
         }
         a > span {
-          background: #5530ad;
+          background: linear-gradient(180deg, #4fc3ff 0%, #2f8df6 100%);
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 6px;
+          min-height: 44px;
+          font-size: 15px;
+          font-weight: 800;
+          text-transform: uppercase;
+          letter-spacing: 0.04em;
+          line-height: 1.2;
+          box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+          text-align: center;
           color: white;
           border-radius: 40px;
-          padding: 12px 20px;
-          font-size: 18px;
-          font-weight: 700;
+          padding: 8px 22px;
         }
         a:hover > span {
-          background: #351980;
+          filter: brightness(0.92);
         }
       `}</style>
     </div>
@@ -559,7 +569,7 @@ export default function FiscalSponsorshipPage() {
         <header
           style={{
             position: "relative",
-            paddingTop: "110px",
+            paddingTop: "80px",
             paddingBottom: "90px",
             backgroundColor: "rgb(104, 41, 205)",
             backgroundImage: `
@@ -599,7 +609,7 @@ export default function FiscalSponsorshipPage() {
               position: "relative",
               zIndex: 1,
               display: "grid",
-              gridTemplateColumns: "1.6fr 1fr",
+              gridTemplateColumns: "2fr 1fr",
               gap: "2rem",
               alignItems: "center",
             }}
@@ -608,24 +618,42 @@ export default function FiscalSponsorshipPage() {
               <h1
                 style={{
                   fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-                  fontSize: "clamp(38px, 5.4vw, 72px)",
+                  fontSize: "clamp(40px, 6vw, 80px)",
                   fontWeight: 400,
+                  color: "white",
                   margin: 0,
-                  lineHeight: 1.04,
+                  lineHeight: 1.03,
+                  maxWidth: "14ch",
                 }}
               >
-                {t("heroTitleLine1")}{" "}
-                <span style={{ display: "block", color: "#ffdb79" }}>{t("heroTitleLine2")}</span>
+                <span
+                  style={{
+                    WebkitTextStroke: "currentColor",
+                    WebkitTextStrokeWidth: "2px",
+                    WebkitTextFillColor: "transparent",
+                    display: "block",
+                  }}
+                >
+                  {t("heroTitleLine1")}
+                </span>{" "}
+                {t("heroTitleLine2")}
               </h1>
+
               <p
                 style={{
-                  fontSize: "clamp(18px, 2vw, 22px)",
-                  lineHeight: 1.45,
-                  maxWidth: "50ch",
-                  margin: "20px 0 26px",
+                  fontSize: "clamp(18px, 2.2vw, 22px)",
+                  fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
+                  color: "white",
+                  margin: 0,
+                  marginTop: "1.5rem",
+                  marginBottom: "2rem",
+                  lineHeight: 1.5,
+                  maxWidth: "55ch",
                 }}
               >
-                {t.rich("heroBody", { strong: (chunks) => <strong>{chunks}</strong> })}
+                {t.rich("heroBody", {
+                  strong: (chunks) => <strong>{chunks}</strong>,
+                })}
               </p>
 
               {referralParam && (
@@ -654,12 +682,71 @@ export default function FiscalSponsorshipPage() {
                 </div>
               )}
 
-              <div className="actions">
-                <a href="https://hcb.hackclub.com/applications/new">{t("applyNow")} →</a>
-                <a href="https://hcb.hackclub.com/for/funders">{t("forFunders")}</a>
+              <div
+                className="hero-actions"
+                style={{
+                  display: "flex",
+                  gap: "1rem",
+                  flexWrap: "wrap" as const,
+                  alignItems: "center",
+                }}
+              >
+                <a
+                  href="https://hcb.hackclub.com/applications/new"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    boxSizing: "border-box",
+                    width: "min(100%, 175px)",
+                    minHeight: "50px",
+                    padding: "0 16px",
+                    background: "linear-gradient(180deg, #4fc3ff 0%, #2f8df6 100%)",
+                    color: "white",
+                    borderRadius: "9999px",
+                    fontSize: "17px",
+                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
+                    textDecoration: "none",
+                    fontWeight: 800,
+                    lineHeight: 1,
+                    letterSpacing: "0.04em",
+                    textTransform: "uppercase",
+                    boxShadow: "0 8px 18px rgba(37, 99, 235, 0.24)",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {t("applyNow")}
+                </a>
+                <a
+                  href="https://hcb.hackclub.com/for/funders"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    boxSizing: "border-box",
+                    minWidth: "160px",
+                    minHeight: "50px",
+                    padding: "0 22px",
+                    background: "rgba(255, 255, 255, 0.08)",
+                    border: "1.5px solid rgba(255, 255, 255, 0.8)",
+                    color: "white",
+                    borderRadius: "9999px",
+                    fontSize: "16px",
+                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
+                    textDecoration: "none",
+                    fontWeight: 700,
+                    lineHeight: 1,
+                    letterSpacing: "0.02em",
+                    textTransform: "uppercase",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {t("forFunders")}
+                </a>
                 <SignIn />
               </div>
             </div>
+
             <div
               className="fiscal-hero-art"
               style={{ justifyContent: "center", alignItems: "center" }}
@@ -695,36 +782,24 @@ export default function FiscalSponsorshipPage() {
               </svg>
             </div>
           </div>
+
           <style jsx>{`
-            .fiscal-hero-grid {
-              font-family: var(--font-phantom);
-            }
-            .actions {
-              display: flex;
-              align-items: center;
-              gap: 12px;
-              flex-wrap: wrap;
-            }
-            .actions a {
-              padding: 12px 22px;
-              border: 1px solid #ffffffaa;
-              border-radius: 40px;
-              color: white;
-              font-size: 18px;
-              font-weight: 700;
-              text-decoration: none;
-            }
-            .actions a:first-child {
-              background: #ffdb79;
-              color: #281753;
-              border-color: transparent;
-            }
-            .actions a:hover {
-              background: white;
-              color: #281753;
-            }
             .fiscal-hero-art {
               display: flex;
+            }
+            @media (max-width: 560px) {
+              .hero-actions > a {
+                flex: 1 1 130px;
+                min-width: 0 !important;
+                width: auto !important;
+                font-size: 15px !important;
+                padding: 0 10px !important;
+                white-space: normal !important;
+                text-align: center;
+              }
+              .hero-actions :global(.fiscal-signin) {
+                margin: 0 auto;
+              }
             }
             @media (max-width: 900px) {
               .fiscal-hero-grid {
@@ -732,15 +807,6 @@ export default function FiscalSponsorshipPage() {
               }
               .fiscal-hero-art {
                 display: none;
-              }
-              .actions a {
-                padding: 12px;
-                font-size: 16px;
-              }
-              .actions :global(.fiscal-signin) {
-                min-width: 0;
-                padding: 0 4px;
-                font-size: 14px;
               }
             }
           `}</style>
