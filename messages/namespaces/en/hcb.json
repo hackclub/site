@@ -1,15 +1,20 @@
 {
   "Hcb": {
     "metaTitle": "Fiscal Sponsorship — Hack Club",
-    "metaDescription": "Start your nonprofit with HCB: a 501(c)(3) legal entity, bank account, automatic taxes and accounting, and best-in-class software.",
-    "heroTitleLine1": "The foundation",
-    "heroTitleLine2": "of your nonprofit.",
-    "heroBody": "Start your nonprofit with The Hack Foundation's <strong>fiscal sponsorship program, HCB</strong>: a 501(c)(3) legal entity, bank account, automatic taxes & accounting, and best-in-class software.",
+    "metaDescription": "Run a charitable project under The Hack Foundation’s 501(c)(3) status. Accept donations and grants with HCB for 7% of incoming revenue, with no upfront fee.",
+    "heroTitleLine1": "Fiscal sponsorship",
+    "heroTitleLine2": "for your project",
+    "heroBody": "With <strong>HCB</strong>, your project can accept tax-deductible donations and grants under The Hack Foundation’s 501(c)(3) status. Teen-led and adult-led projects can apply. There’s no upfront fee or minimum budget.",
     "referredBy": "Referred by:",
     "applyNow": "Apply now",
+    "exampleTitle": "How the 7% fee works",
+    "incoming": "Donation received",
+    "fee": "HCB fee (7%)",
+    "available": "For your project",
+    "feeDetails": "See what’s included",
     "grantAlertTitle": "Need a fiscal sponsor for your AI safety project?",
-    "grantAlertBody": "Already funded? Email Melanie and Paul at <email></email> and we'll get you set up fast.",
-    "grantAlertCta": "Get in touch",
+    "grantAlertBody": "Funding committed or in final review? Email Melanie and Paul at <email></email>.",
+    "grantAlertCta": "AI safety guide",
     "appStoreAlt": "Download on the App Store",
     "googlePlayAlt": "Get it on Google Play",
     "pocketTitle": "HCB in your <primary>pocket</primary>",
@@ -32,10 +37,9 @@
     "seeMoreOrgs": "See more organizations",
     "feesTitle": "One simple, transparent fee:",
     "feesRate": "7% of revenue.",
-    "feesBody": "This fee goes directly to Hack Club's operations staff, including teen interns working under mentors. This allows us to deliver best-in-class software and support, grow sustainably, while also providing paid career training for young people from diverse backgrounds.",
+    "feesBody": "There’s no upfront cost. HCB takes 7% of incoming revenue to cover accounting, compliance, software and support. Card processing is included. Wire transfers and international payroll services may cost extra.",
     "noLegalFees": "No legal fees.",
     "noStartupFees": "No startup fees.",
-    "noTransactionFees": "No transaction fees.",
     "noCardIssuingFees": "No card issuing fees.",
     "noSubscriptionFees": "No subscription fees.",
     "noCheckDepositFees": "No check deposit fees.",
@@ -349,14 +353,14 @@
     "learnMore": "Learn more"
   },
   "HcbFeatures": {
-    "headline": "Powerful financial tools built by our nonprofit, for yours.",
-    "subtext": "Since day one, we've built beautiful, self-serve software to empower you to raise and spend money without administrative hassle. We're also open source!",
+    "headline": "What does HCB handle?",
+    "subtext": "You decide how to run your project. The Hack Foundation oversees charitable spending and handles accounting and tax reporting. Your team uses HCB to manage the money day to day.",
     "transparencyMode": "See <em>Reboot</em>'s finances in Transparency Mode",
     "openSourceGithub": "See our open source on GitHub",
     "laptopAlt": "HCB dashboard shown in a laptop",
     "bank-account": {
       "name": "Receive foundation grants",
-      "body": "with tax-deductible 501(c)(3) status."
+      "body": "through The Hack Foundation as your fiscal sponsor."
     },
     "card": {
       "name": "Issue physical & virtual debit cards",
@@ -375,20 +379,20 @@
       "body": "to your team and optionally, public."
     },
     "docs": {
-      "name": "We file all your taxes",
-      "body": "automatically, including Form 990."
+      "name": "Simplify tax reporting",
+      "body": "with your project included in The Hack Foundation’s Form 990."
     },
     "admin": {
-      "name": "Pay team members",
-      "body": "with built-in payroll."
+      "name": "Pay U.S. employees",
+      "body": "through HCB payroll."
     },
     "support": {
       "name": "Accept donations of any size",
       "body": "with a custom, embeddable online form."
     },
     "leader": {
-      "name": "Get 24-hour support",
-      "body": "on weekdays with a dedicated point of contact."
+      "name": "Get weekday support",
+      "body": "from the HCB team by email or phone."
     }
   },
   "HcbCategories": {

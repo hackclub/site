@@ -42,7 +42,7 @@ function GrantAlert() {
         style={{
           position: "relative",
           overflow: "hidden",
-          padding: "20px 32px",
+          padding: "20px clamp(18px, 3vw, 32px)",
           background: "linear-gradient(rgba(255,255,255,0.95), rgba(240,240,240,0.9))",
           backdropFilter: "blur(20px)",
           borderRadius: "20px",
@@ -79,7 +79,7 @@ function GrantAlert() {
           </span>
         </div>
         <a
-          href={GRANT_CONTACT_HREF}
+          href="https://hcb.hackclub.com/for/ai-safety"
           style={{
             display: "inline-flex",
             alignItems: "center",
@@ -87,7 +87,7 @@ function GrantAlert() {
             flexShrink: 0,
             minHeight: "44px",
             padding: "0 22px",
-            background: "linear-gradient(180deg, #4fc3ff 0%, #2f8df6 100%)",
+            background: "#5530ad",
             color: "white",
             borderRadius: "9999px",
             fontSize: "15px",
@@ -101,7 +101,7 @@ function GrantAlert() {
             whiteSpace: "nowrap",
           }}
         >
-          {t("grantAlertCta")}
+          {t("grantAlertCta")} ↗
         </a>
       </div>
     </div>
@@ -392,8 +392,6 @@ function FeesSection() {
             <br />
             {t("noStartupFees")}
             <br />
-            {t("noTransactionFees")}
-            <br />
             {t("noCardIssuingFees")}
             <br />
             {t("noSubscriptionFees")}
@@ -572,15 +570,10 @@ export default function FiscalSponsorshipPage() {
         <header
           style={{
             position: "relative",
-            paddingTop: "80px",
+            paddingTop: "110px",
             paddingBottom: "90px",
-            backgroundColor: "rgb(104, 41, 205)",
-            backgroundImage: `
-              radial-gradient(ellipse at 5% 5%, #ec555c 0%, rgba(236,85,92,0) 75%),
-              radial-gradient(ellipse at 95% 5%, #dc71a1 0%, rgba(220,113,161,0) 75%),
-              radial-gradient(ellipse at 95% 95%, #fcc8bf 0%, rgba(252,200,191,0) 75%),
-              radial-gradient(ellipse at 5% 95%, #ffce33 0%, rgba(255,206,51,0) 75%)
-            `,
+            background:
+              "radial-gradient(ellipse at 100% 100%, #fa775f, transparent 55%), linear-gradient(115deg, #24184d, #5931a3 65%, #a93c84)",
             overflow: "hidden",
           }}
         >
@@ -612,7 +605,7 @@ export default function FiscalSponsorshipPage() {
               position: "relative",
               zIndex: 1,
               display: "grid",
-              gridTemplateColumns: "2fr 1fr",
+              gridTemplateColumns: "1.6fr 1fr",
               gap: "2rem",
               alignItems: "center",
             }}
@@ -621,42 +614,24 @@ export default function FiscalSponsorshipPage() {
               <h1
                 style={{
                   fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-                  fontSize: "clamp(40px, 6vw, 80px)",
+                  fontSize: "clamp(38px, 5.4vw, 72px)",
                   fontWeight: 400,
-                  color: "white",
                   margin: 0,
-                  lineHeight: 1.03,
-                  maxWidth: "14ch",
+                  lineHeight: 1.04,
                 }}
               >
-                <span
-                  style={{
-                    WebkitTextStroke: "currentColor",
-                    WebkitTextStrokeWidth: "2px",
-                    WebkitTextFillColor: "transparent",
-                    display: "block",
-                  }}
-                >
-                  {t("heroTitleLine1")}
-                </span>{" "}
-                {t("heroTitleLine2")}
+                {t("heroTitleLine1")}{" "}
+                <span style={{ display: "block", color: "#ffdb79" }}>{t("heroTitleLine2")}</span>
               </h1>
-
               <p
                 style={{
-                  fontSize: "clamp(18px, 2.2vw, 22px)",
-                  fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                  color: "white",
-                  margin: 0,
-                  marginTop: "1.5rem",
-                  marginBottom: "2rem",
-                  lineHeight: 1.5,
-                  maxWidth: "55ch",
+                  fontSize: "clamp(18px, 2vw, 22px)",
+                  lineHeight: 1.45,
+                  maxWidth: "50ch",
+                  margin: "20px 0 26px",
                 }}
               >
-                {t.rich("heroBody", {
-                  strong: (chunks) => <strong>{chunks}</strong>,
-                })}
+                {t.rich("heroBody", { strong: (chunks) => <strong>{chunks}</strong> })}
               </p>
 
               {referralParam && (
@@ -685,113 +660,119 @@ export default function FiscalSponsorshipPage() {
                 </div>
               )}
 
-              <div
-                style={{
-                  display: "flex",
-                  gap: "1rem",
-                  flexWrap: "wrap" as const,
-                  alignItems: "center",
-                }}
-              >
-                <a
-                  href="https://hcb.hackclub.com/applications/new"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    boxSizing: "border-box",
-                    width: "min(100%, 175px)",
-                    minHeight: "50px",
-                    padding: "0 16px",
-                    background: "linear-gradient(180deg, #4fc3ff 0%, #2f8df6 100%)",
-                    color: "white",
-                    borderRadius: "9999px",
-                    fontSize: "17px",
-                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                    textDecoration: "none",
-                    fontWeight: 800,
-                    lineHeight: 1,
-                    letterSpacing: "0.04em",
-                    textTransform: "uppercase",
-                    boxShadow: "0 8px 18px rgba(37, 99, 235, 0.24)",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  {t("applyNow")}
-                </a>
-                <a
-                  href="https://hcb.hackclub.com/for/funders"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    boxSizing: "border-box",
-                    minWidth: "160px",
-                    minHeight: "50px",
-                    padding: "0 22px",
-                    background: "rgba(255, 255, 255, 0.08)",
-                    border: "1.5px solid rgba(255, 255, 255, 0.8)",
-                    color: "white",
-                    borderRadius: "9999px",
-                    fontSize: "16px",
-                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                    textDecoration: "none",
-                    fontWeight: 700,
-                    lineHeight: 1,
-                    letterSpacing: "0.02em",
-                    textTransform: "uppercase",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  {t("forFunders")}
-                </a>
+              <div className="actions">
+                <a href="https://hcb.hackclub.com/applications/new">{t("applyNow")} →</a>
+                <a href="https://hcb.hackclub.com/for/funders">{t("forFunders")}</a>
                 <SignIn />
               </div>
             </div>
-
-            <div
-              className="fiscal-hero-art"
-              style={{ display: "flex", justifyContent: "center", alignItems: "center" }}
-            >
-              <svg
-                viewBox="0 0 32 32"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden
-                style={{
-                  opacity: 0.5,
-                  width: "100%",
-                  maxWidth: "300px",
-                  height: "auto",
-                  color: "white",
-                }}
-              >
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M16 31C28 31 31 28 31 16C31 4 28 1 16 1C4 1 1 4 1 16C1 28 4 31 16 31Z"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeDasharray="6 4"
-                />
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M16.0003 8.018C15.9593 8.032 15.8963 8.056 15.8063 8.096C15.5673 8.199 15.2832 8.347 14.9183 8.556C14.1762 8.98 13.2473 9.579 12.2023 10.317C10.9954 11.1683 10.4485 11.5969 9.76695 12.1311C9.26201 12.5269 8.68316 12.9806 7.70725 13.707C7.31725 14.098 6.68325 14.098 6.29325 13.707C5.90225 13.317 5.90225 12.683 6.29325 12.293C8.5005 10.5 8.89925 10.201 11.0483 8.683C12.1283 7.921 13.1373 7.27 13.9263 6.819C14.3273 6.59 14.7063 6.394 15.0033 6.264C15.2653 6.149 15.6423 6 16.0003 6C16.3583 6 16.7353 6.149 16.9973 6.264C17.2943 6.394 17.6733 6.59 18.0743 6.819C18.8632 7.27 19.8723 7.921 20.9523 8.683C23.1012 10.201 23.5 10.5 25.7073 12.293C26.0983 12.683 26.0983 13.317 25.7073 13.707C25.3173 14.098 24.6833 14.098 24.2932 13.707C23.3173 12.9806 22.7385 12.5269 22.2336 12.1311C21.552 11.5969 21.0051 11.1683 19.7983 10.317C18.7533 9.579 17.8243 8.98 17.0823 8.556C16.7173 8.347 16.4333 8.199 16.1943 8.096C16.1043 8.056 16.0413 8.032 16.0003 8.018ZM7 24C7 23.448 7.448 23 8 23H24C24.552 23 25 23.448 25 24C25 24.552 24.552 25 24 25H8C7.448 25 7 24.552 7 24ZM15 21C15 21.552 15.448 22 16 22C16.552 22 17 21.552 17 21V14C17 13.448 16.552 13 16 13C15.448 13 15 13.448 15 14V21ZM21 22C20.448 22 20 21.552 20 21V14C20 13.448 20.448 13 21 13C21.552 13 22 13.448 22 14V21C22 21.552 21.552 22 21 22ZM10 21C10 21.552 10.448 22 11 22C11.552 22 12 21.552 12 21V14C12 13.448 11.552 13 11 13C10.448 13 10 13.448 10 14V21Z"
-                  fill="currentColor"
-                />
-              </svg>
-            </div>
+            <aside className="receipt">
+              <h2>{t("exampleTitle")}</h2>
+              <dl>
+                <div>
+                  <dt>{t("incoming")}</dt>
+                  <dd>$1,000</dd>
+                </div>
+                <div>
+                  <dt>{t("fee")}</dt>
+                  <dd>−$70</dd>
+                </div>
+                <div className="total">
+                  <dt>{t("available")}</dt>
+                  <dd>$930</dd>
+                </div>
+              </dl>
+              <a href="#fees">{t("feeDetails")} ↓</a>
+            </aside>
           </div>
-
           <style jsx>{`
+            .fiscal-hero-grid {
+              font-family: var(--font-phantom);
+            }
+            .actions {
+              display: flex;
+              align-items: center;
+              gap: 12px;
+              flex-wrap: wrap;
+            }
+            .actions a {
+              padding: 12px 22px;
+              border: 1px solid #ffffffaa;
+              border-radius: 40px;
+              color: white;
+              font-size: 18px;
+              font-weight: 700;
+              text-decoration: none;
+            }
+            .actions a:first-child {
+              background: #ffdb79;
+              color: #281753;
+              border-color: transparent;
+            }
+            .actions a:hover {
+              background: white;
+              color: #281753;
+            }
+            .receipt {
+              background: #fffdf8;
+              color: #291951;
+              padding: clamp(22px, 3vw, 36px);
+              border-radius: 20px;
+              box-shadow: 0 16px 42px #180b4033;
+              transform: rotate(2deg);
+            }
+            .receipt h2 {
+              font-size: 24px;
+              margin: 0;
+              font-weight: 800;
+            }
+            .receipt dl {
+              margin: 18px 0;
+            }
+            .receipt dl div {
+              display: flex;
+              align-items: baseline;
+              justify-content: space-between;
+              gap: 10px;
+              margin: 10px 0;
+              font-size: 18px;
+            }
+            .receipt dd {
+              margin: 0;
+              font-weight: 700;
+              font-variant-numeric: tabular-nums;
+              white-space: nowrap;
+            }
+            .receipt .total {
+              border-top: 2px dashed #d9d2e6;
+              padding-top: 14px;
+              font-weight: 700;
+            }
+            .total dd {
+              font-size: 32px;
+              color: #5631ad;
+            }
+            .receipt a {
+              color: #5631ad;
+              font-weight: 700;
+              text-decoration: underline;
+              text-underline-offset: 4px;
+            }
             @media (max-width: 900px) {
               .fiscal-hero-grid {
                 grid-template-columns: 1fr !important;
               }
-              .fiscal-hero-art {
-                display: none;
+              .receipt {
+                transform: none;
+              }
+              .actions a {
+                padding: 12px;
+                font-size: 16px;
+              }
+              .actions :global(.fiscal-signin) {
+                min-width: 0;
+                padding: 0 4px;
+                font-size: 14px;
               }
             }
           `}</style>
@@ -799,7 +780,9 @@ export default function FiscalSponsorshipPage() {
 
         <GrantAlert />
 
-        <MobileAppSection />
+        <Features />
+
+        <FeesSection />
 
         <section
           id="organizations"
@@ -873,9 +856,7 @@ export default function FiscalSponsorshipPage() {
           </div>
         </section>
 
-        <Features />
-
-        <FeesSection />
+        <MobileAppSection />
 
         <BuiltByHackClub />
 
