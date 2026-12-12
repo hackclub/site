@@ -1,5 +1,6 @@
 "use client";
 
+import typography from "./typography.module.css";
 import Image from "next/image";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
@@ -99,6 +100,13 @@ function AiSafetyCallout() {
           color: white;
           border-radius: 40px;
           padding: 8px 22px;
+        }
+        @media (max-width: 480px) {
+          a > span {
+            padding: 10px 12px;
+            font-size: 14px;
+            letter-spacing: 0.01em;
+          }
         }
         a:hover > span {
           filter: brightness(0.92);
@@ -568,7 +576,7 @@ export default function FiscalSponsorshipPage() {
     <>
       <ThemeLock />
       <Navbar invertColors />
-      <main id="main" tabIndex={-1}>
+      <main className={typography.page} id="main" tabIndex={-1}>
         <header
           style={{
             position: "relative",
@@ -620,25 +628,11 @@ export default function FiscalSponsorshipPage() {
             <div style={{ minWidth: 0 }}>
               <h1
                 style={{
-                  fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-                  fontSize: "clamp(40px, 6vw, 80px)",
-                  fontWeight: 400,
                   color: "white",
                   margin: 0,
-                  lineHeight: 1.03,
-                  maxWidth: "14ch",
                 }}
               >
-                <span
-                  style={{
-                    WebkitTextStroke: "currentColor",
-                    WebkitTextStrokeWidth: "2px",
-                    WebkitTextFillColor: "transparent",
-                    display: "block",
-                  }}
-                >
-                  {t("heroTitleLine1")}
-                </span>{" "}
+                <span style={{ display: "block" }}>{t("heroTitleLine1")}</span>{" "}
                 {t("heroTitleLine2")}
               </h1>
 
@@ -950,8 +944,8 @@ export default function FiscalSponsorshipPage() {
                   border: "none",
                   cursor: "pointer",
                   fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-                  fontWeight: 400,
-                  lineHeight: 0.9,
+                  fontWeight: 700,
+                  lineHeight: 1.15,
                   mixBlendMode: "screen" as const,
                 }}
               >
@@ -975,7 +969,7 @@ function StatItem({ value, label }: { value: string; label: string }) {
         style={{
           fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
           fontSize: "clamp(28px, 3.5vw, 42px)",
-          fontWeight: 400,
+          fontWeight: 700,
           color: FISCAL_COLORS.text,
           margin: 0,
           lineHeight: 1,
