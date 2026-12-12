@@ -561,8 +561,13 @@ export default function FiscalSponsorshipPage() {
             position: "relative",
             paddingTop: "110px",
             paddingBottom: "90px",
-            background:
-              "radial-gradient(ellipse at 100% 100%, #fa775f, transparent 55%), linear-gradient(115deg, #24184d, #5931a3 65%, #a93c84)",
+            backgroundColor: "rgb(104, 41, 205)",
+            backgroundImage: `
+              radial-gradient(ellipse at 5% 5%, #ec555c 0%, rgba(236,85,92,0) 75%),
+              radial-gradient(ellipse at 95% 5%, #dc71a1 0%, rgba(220,113,161,0) 75%),
+              radial-gradient(ellipse at 95% 95%, #fcc8bf 0%, rgba(252,200,191,0) 75%),
+              radial-gradient(ellipse at 5% 95%, #ffce33 0%, rgba(255,206,51,0) 75%)
+            `,
             overflow: "hidden",
           }}
         >
