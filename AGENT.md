@@ -4,8 +4,8 @@
 
 - **Dev**: `bun run dev` (start development server)
 - **Build**: `bun run build` (production build)
-- **Lint**: `bun run lint` (Next.js ESLint)
-- **Format**: `bun run format` (Prettier formatting)
+- **Lint**: `bun run lint` (oxlint)
+- **Format**: `bun run format` (oxfmt formatting)
 - **Start**: `bun run start` (production server)
 - **Test**: No test framework configured
 

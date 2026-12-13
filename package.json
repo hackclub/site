@@ -9,11 +9,11 @@
     "dev": "next",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint .",
-    "lint:errors": "eslint . --quiet",
-    "lint:fix": "eslint . --fix",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "lint": "oxlint",
+    "lint:errors": "oxlint --quiet",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check ."
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -22,7 +22,7 @@
     "@hackclub/markdown": "^0.1.3",
     "@hackclub/meta": "^1.2.0",
     "@hackclub/theme": "^1.1.0",
-    "@next/mdx": "^16.2.6",
+    "@next/mdx": "^16.5.1",
     "@octokit/auth-app": "^8.2.0",
     "@octokit/rest": "^20.1.2",
     "@sendgrid/mail": "^8.1.6",
@@ -44,7 +44,7 @@
     "js-confetti": "^0.13.1",
     "jszip": "^3.10.1",
     "lodash": "^4.17.23",
-    "next": "^16.2.6",
+    "next": "^16.5.1",
     "react": "^19.2.6",
     "react-before-after-slider-component": "^1.1.8",
     "react-datepicker": "^9.1.0",
@@ -72,10 +72,8 @@
     "@types/node": "^25.6.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.6",
-    "jiti": "^2.6.1",
-    "prettier": "^3.8.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^5.9.3"
   }
 }
