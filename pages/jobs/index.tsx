@@ -191,10 +191,12 @@ const Page = ({ jobs }) => (
 export default Page
 
 export async function getStaticProps() {
-  const data = await fetch(
+  const json = await fetch(
     'https://api.polymer.co/v1/hire/organizations/hackclub/jobs'
   )
-  const jobs = await data.json()
+    .then(res => res.json())
+    .catch(() => null)
+  const jobs = { items: Array.isArray(json?.items) ? json.items : [] }
   return {
     props: {
       jobs
