@@ -822,8 +822,8 @@
   "Hcb": {
     "metaTitle": "Fiscal Sponsorship — Hack Club",
     "metaDescription": "Run a charitable project under The Hack Foundation’s 501(c)(3) status. Accept donations and grants with HCB for 7% of incoming revenue, with no upfront fee.",
-    "heroTitleLine1": "Fast and high quality",
-    "heroTitleLine2": "fiscal sponsorship",
+    "heroTitleLine1": "Fast, high quality",
+    "heroTitleLine2": "fiscal sponsorship.",
     "heroBody": "Become a 501(c)(3) nonprofit through HCB by Hack Club, a Model A fiscal sponsor. <br></br>Get an app, cards, payroll, DAF / foundation donations, and API.<sub>For groups with budgets from $50k-$10m+/year or youth-involved. Fee: 7%</sub>",
     "referredBy": "Referred by:",
     "applyNow": "Apply now",
@@ -845,7 +845,7 @@
     "readOurStory": "Read our story",
     "installs": "{count} installs",
     "mobileMockupAlt": "HCB mobile app mockup",
-    "orgsTitle": "Powering nonprofits at every scale",
+    "orgsTitle": "Powering nonprofits at every scale.",
     "statProcessed": "processed transactions",
     "statProjects": "projects",
     "statSince": "serving nonprofits since",
@@ -865,8 +865,8 @@
     "builtByP1": "As <home>Hack Club</home> grew, we needed a way to empower our members. We currently have over 60,000 high schoolers involved in Hack Club with over 400 clubs around the world.",
     "builtByP2": "We started HCB in 2018 to support teen-led clubs and hackathons. After showing it to our educational partners, we knew we had tapped into something much larger. Today, HCB removes financial and legal barriers for thousands doing good in their community.",
     "builtByEnvironment": "As part of our commitment to the environment, funding for HCB's operations and staff will never come from the <fossil>fossil fuel industry</fossil>.",
-    "openSourceTitle": "Open source infrastructure for fiscally sponsored organizations.",
-    "openSourceBody": "HCB is open source and built in public, like many other Hack Club projects. Join us in building the infrastructure powering fiscally sponsored organizations around the world.",
+    "openSourceTitle": "Fully open source.",
+    "openSourceBody": "HCB is open source and built in public, like many other Hack Club projects.",
     "starOnGithub": "Star on GitHub",
     "readAnnouncement": "Read the announcement",
     "gourceAlt": "HCB commit history visualised with Gource",
@@ -878,7 +878,7 @@
     "contactNotice": "HCB Visa® Commercial cards are powered by Stripe and issued by Celtic Bank."
   },
   "HcbFunderReadiness": {
-    "title": "Your funders already know and work with us",
+    "title": "Your funders already know and work with us.",
     "subhead": "Teams on HCB raise $40M+ a year, with single grants up to $5M.",
     "auditsLink": "Form 990s & audits",
     "fundersLink": "For funders",
@@ -938,7 +938,7 @@
       },
       "mission": {
         "label": "Where fees go",
-        "hcb": "Hack Club (501(c)(3))",
+        "hcb": "Hack Club, 501(c)(3)",
         "traditional": "Overhead or for-profit co.",
         "diy": "Vendors & admin"
       }
@@ -1239,7 +1239,7 @@
   "HcbFeatures": {
     "headline": "What does HCB handle?",
     "subtext": "You decide how to run your project. The Hack Foundation oversees charitable spending and handles accounting and tax reporting. Your team uses HCB to manage the money day to day.",
-    "transparencyMode": "See <em>Reboot</em>'s finances in Transparency Mode",
+    "transparencyMode": "See <em>Reboot</em>'s finances in Transparency mode",
     "openSourceGithub": "See our open-source code on GitHub",
     "laptopAlt": "HCB dashboard shown in a laptop",
     "bank-account": {

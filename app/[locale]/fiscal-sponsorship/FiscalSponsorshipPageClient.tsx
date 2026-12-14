@@ -11,8 +11,8 @@ import { ThemeLock } from "@/components/ThemeToggle";
 import { Features } from "@/components/fiscal-sponsorship/Features";
 import { OrganizationGrid } from "@/components/fiscal-sponsorship/OrganizationSpotlight";
 import { ContactBanner } from "@/components/fiscal-sponsorship/ContactBanner";
-import { OpenSource } from "@/components/fiscal-sponsorship/OpenSource";
 import { SignIn } from "@/components/fiscal-sponsorship/SignIn";
+import { Icon } from "@/components/Icon";
 import { FunderLogoMarquee } from "@/components/fiscal-sponsorship/FunderLogoMarquee";
 import { FunderReadiness } from "@/components/fiscal-sponsorship/FunderReadiness";
 import { FeesSection } from "@/components/fiscal-sponsorship/FeesSection";
@@ -83,7 +83,7 @@ function AiSafetyCallout() {
           line-height: 1.4;
           margin: 5px 0 0;
           color: #434c55;
-          text-wrap: pretty;
+          text-wrap: balance;
         }
         a > span {
           background: linear-gradient(180deg, #4fc3ff 0%, #2f8df6 100%);
@@ -94,8 +94,6 @@ function AiSafetyCallout() {
           min-height: 44px;
           font-size: 15px;
           font-weight: 800;
-          text-transform: uppercase;
-          letter-spacing: 0.04em;
           line-height: 1.2;
           box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
           text-align: center;
@@ -207,6 +205,7 @@ function BuiltByHackClub() {
               gap: "0.75rem",
               color: "#687578",
               lineHeight: 1.5,
+              marginBottom: "1rem",
             }}
           >
             <svg
@@ -230,6 +229,38 @@ function BuiltByHackClub() {
                   </a>
                 ),
               })}
+            </span>
+          </div>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "flex-start",
+              gap: "0.5rem",
+              marginLeft: "-0.25rem",
+              color: "#687578",
+              lineHeight: 1.5,
+            }}
+          >
+            <span style={{ flexShrink: 0, color: "#2376ae", marginTop: "-0.125rem", display: "inline-flex" }}>
+              <Icon glyph="github" size={36} />
+            </span>
+            <span style={{ fontSize: "15px", fontFamily: FISCAL_TYPOGRAPHY.bodyFont }}>
+              {t("openSourceBody")}{" "}
+              <a
+                href="https://github.com/hackclub/hcb"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "#2376ae", textDecoration: "none" }}
+              >
+                {t("starOnGithub")}
+              </a>
+              {" · "}
+              <Link
+                href="/fiscal-sponsorship/open-source"
+                style={{ color: "#2376ae", textDecoration: "none" }}
+              >
+                {t("readAnnouncement")}
+              </Link>
             </span>
           </div>
         </div>
@@ -274,7 +305,7 @@ export default function FiscalSponsorshipPage() {
         <header
           style={{
             position: "relative",
-            paddingTop: "80px",
+            paddingTop: "clamp(108px, 10vw, 150px)",
             paddingBottom: "78px",
             backgroundColor: "rgb(104, 41, 205)",
             backgroundImage: `
@@ -332,13 +363,14 @@ export default function FiscalSponsorshipPage() {
 
               <p
                 style={{
-                  fontSize: "clamp(17px, 1.5vw, 19.5px)",
+                  fontSize: "clamp(17px, 1.5vw, 20px)",
                   fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
                   color: "white",
                   margin: 0,
                   marginTop: "1.5rem",
                   marginBottom: "2rem",
                   lineHeight: 1.5,
+                  textWrap: "balance",
                 }}
               >
                 {t.rich("heroBody", {
@@ -392,9 +424,8 @@ export default function FiscalSponsorshipPage() {
                     alignItems: "center",
                     justifyContent: "center",
                     boxSizing: "border-box",
-                    width: "min(100%, 175px)",
                     minHeight: "50px",
-                    padding: "0 16px",
+                    padding: "0 24px",
                     background: "linear-gradient(180deg, #4fc3ff 0%, #2f8df6 100%)",
                     color: "white",
                     borderRadius: "9999px",
@@ -403,8 +434,6 @@ export default function FiscalSponsorshipPage() {
                     textDecoration: "none",
                     fontWeight: 800,
                     lineHeight: 1,
-                    letterSpacing: "0.04em",
-                    textTransform: "uppercase",
                     boxShadow: "0 8px 18px rgba(37, 99, 235, 0.24)",
                     whiteSpace: "nowrap",
                   }}
@@ -418,9 +447,8 @@ export default function FiscalSponsorshipPage() {
                     alignItems: "center",
                     justifyContent: "center",
                     boxSizing: "border-box",
-                    minWidth: "160px",
                     minHeight: "50px",
-                    padding: "0 22px",
+                    padding: "0 24px",
                     background: "rgba(255, 255, 255, 0.08)",
                     border: "1.5px solid rgba(255, 255, 255, 0.8)",
                     color: "white",
@@ -430,8 +458,7 @@ export default function FiscalSponsorshipPage() {
                     textDecoration: "none",
                     fontWeight: 700,
                     lineHeight: 1,
-                    letterSpacing: "0.02em",
-                    textTransform: "uppercase",
+                    letterSpacing: "0.01em",
                     whiteSpace: "nowrap",
                   }}
                 >
@@ -553,36 +580,36 @@ export default function FiscalSponsorshipPage() {
               style={{
                 display: "flex",
                 flexWrap: "wrap" as const,
-                gap: "2rem",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "1.5rem 2rem",
                 marginBottom: "2.5rem",
               }}
             >
-              <StatItem value="$155M+" label={t("statProcessed")} />
-              <StatItem value="8,400+" label={t("statProjects")} />
-              <StatItem value="2018" label={t("statSince")} />
-            </div>
+              <div
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap" as const,
+                  gap: "1.5rem clamp(2rem, 5vw, 4.5rem)",
+                }}
+              >
+                <StatItem value="$155M+" label={t("statProcessed")} />
+                <StatItem value="8,400+" label={t("statProjects")} />
+                <StatItem value="2018" label={t("statSince")} />
+              </div>
 
-            <OrganizationGrid organizations={FEATURED_ORGANIZATIONS} />
-
-            <div
-              style={{
-                marginTop: "2rem",
-                width: "100%",
-                display: "flex",
-                justifyContent: "center",
-              }}
-            >
               <Link
                 href="/fiscal-sponsorship/directory"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
-                  gap: "0.5rem",
-                  padding: "14px 28px",
-                  background: "linear-gradient(to right, #687578, #33383f)",
-                  color: "white",
+                  gap: "0.4rem",
+                  padding: "8px 16px",
+                  backgroundColor: "rgba(255, 255, 255, 0.7)",
+                  border: "1px solid rgba(23, 23, 29, 0.16)",
+                  color: FISCAL_COLORS.text,
                   borderRadius: "9999px",
-                  fontSize: "18px",
+                  fontSize: "15px",
                   fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
                   textDecoration: "none",
                   fontWeight: 500,
@@ -592,18 +619,18 @@ export default function FiscalSponsorshipPage() {
                 {t("seeMoreOrgs")} <BtnArrowSvg />
               </Link>
             </div>
+
+            <OrganizationGrid organizations={FEATURED_ORGANIZATIONS} />
           </div>
         </section>
 
         <BuiltByHackClub />
 
-        <OpenSource />
-
         <section
           id="apply"
           style={{
             position: "relative",
-            padding: "80px 24px",
+            padding: "clamp(104px, 10vw, 144px) 24px",
             backgroundImage: `
               radial-gradient(ellipse at 5% 5%, #e86494 0%, rgba(232,100,148,0) 75%),
               radial-gradient(ellipse at 95% 5%, #e86494 0%, rgba(232,100,148,0) 75%),
@@ -645,8 +672,8 @@ export default function FiscalSponsorshipPage() {
                   backgroundColor: "white",
                   color: "#17171d",
                   fontSize: "clamp(40px, 8vw, 96px)",
-                  padding: "24px clamp(24px, 6vw, 80px)",
-                  borderRadius: "16px",
+                  padding: "24px clamp(36px, 7vw, 96px)",
+                  borderRadius: "9999px",
                   border: "none",
                   cursor: "pointer",
                   fontFamily: FISCAL_TYPOGRAPHY.headlineFont,

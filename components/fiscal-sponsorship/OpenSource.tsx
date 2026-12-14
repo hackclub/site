@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Icon } from "@/components/Icon";
@@ -30,17 +29,13 @@ export function OpenSource({
         style={{
           maxWidth: "1200px",
           margin: "0 auto",
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-          gap: "2rem",
-          alignItems: "center",
         }}
       >
-        <div>
+        <div style={{ maxWidth: "680px" }}>
           <h2
             style={{
               fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-              fontSize: "40px",
+              fontSize: "clamp(28px, 3vw, 40px)",
               fontWeight: 400,
               color: FISCAL_COLORS.text,
               margin: 0,
@@ -78,14 +73,17 @@ export function OpenSource({
               style={{
                 display: "inline-flex",
                 alignItems: "center",
-                gap: "0.875rem",
+                justifyContent: "center",
+                gap: "0.75rem",
+                boxSizing: "border-box",
+                minHeight: "48px",
                 padding: "12px 24px",
-                paddingLeft: "25px",
                 backgroundColor: "transparent",
-                border: `2px solid ${FISCAL_COLORS.primary}`,
+                border: `1px solid ${FISCAL_COLORS.primary}`,
                 color: FISCAL_COLORS.primaryText,
                 borderRadius: "9999px",
                 fontSize: "16px",
+                lineHeight: 1.2,
                 fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
                 textDecoration: "none",
                 cursor: "pointer",
@@ -102,10 +100,18 @@ export function OpenSource({
                 el.style.color = FISCAL_COLORS.primaryText;
               }}
             >
-              {t("starOnGithub")}
-              <div style={{ width: "20px", height: "20px" }}>
+              <span
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  width: "20px",
+                  height: "20px",
+                }}
+              >
                 <Icon glyph="github" size={20} />
-              </div>
+              </span>
+              {t("starOnGithub")}
             </a>
 
             {isExternal ? (
@@ -122,9 +128,17 @@ export function OpenSource({
                 }}
               >
                 {t("readAnnouncement")}
-                <div style={{ width: "16px", height: "16px" }}>
-                  <Icon glyph="view-forward" size={16} />
-                </div>
+                <span
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    width: "20px",
+                    height: "20px",
+                  }}
+                >
+                  <Icon glyph="view-forward" size={18} />
+                </span>
               </a>
             ) : (
               <Link
@@ -138,22 +152,20 @@ export function OpenSource({
                 }}
               >
                 {t("readAnnouncement")}
-                <div style={{ width: "16px", height: "16px" }}>
-                  <Icon glyph="view-forward" size={16} />
-                </div>
+                <span
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    width: "20px",
+                    height: "20px",
+                  }}
+                >
+                  <Icon glyph="view-forward" size={18} />
+                </span>
               </Link>
             )}
           </div>
-        </div>
-
-        <div style={{ borderRadius: "12px", overflow: "hidden" }}>
-          <Image
-            src="https://cdn.hackclub.com/019db0db-c501-72f3-940d-b9fd99013ece/hcb-gource.a2e03707.gif"
-            alt={t("gourceAlt")}
-            width={640}
-            height={360}
-            style={{ width: "100%", height: "auto", display: "block" }}
-          />
         </div>
       </div>
 
@@ -172,13 +184,17 @@ export function OpenSource({
 const announcementButtonStyle = {
   display: "inline-flex",
   alignItems: "center",
+  justifyContent: "center",
   gap: "0.5rem",
+  boxSizing: "border-box",
+  minHeight: "48px",
   padding: "12px 24px",
-  paddingLeft: "25px",
-  backgroundColor: FISCAL_COLORS.primary,
-  color: "white",
+  backgroundColor: "rgba(255, 255, 255, 0.85)",
+  border: "1px solid rgba(23, 23, 29, 0.14)",
+  color: FISCAL_COLORS.text,
   borderRadius: "9999px",
   fontSize: "16px",
+  lineHeight: 1.2,
   fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
   textDecoration: "none",
   cursor: "pointer",

@@ -73,7 +73,7 @@ export function SignIn() {
           max-width: 100%;
           min-width: 0;
           height: 50px;
-          padding: 0 14px;
+          padding: 0 24px;
           border-radius: 9999px;
           border: 1.5px solid transparent;
           background: transparent;
@@ -82,9 +82,8 @@ export function SignIn() {
           font-family: var(--font-phantom);
           font-weight: 700;
           line-height: 1;
-          letter-spacing: 0.02em;
+          letter-spacing: 0.01em;
           text-decoration: none;
-          text-transform: uppercase;
           transition:
             background 0.2s ease,
             border-color 0.2s ease,

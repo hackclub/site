@@ -18,6 +18,7 @@
 
 .page h1 {
   font-size: clamp(48px, 6vw, 80px);
+  line-height: 1.05 !important;
 }
 
 @media (max-width: 560px) {

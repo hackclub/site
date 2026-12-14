@@ -20,9 +20,11 @@ export function FeesSection() {
               {t("rate")}
             </h2>
             <p className="fees-subhead">{t("subhead")}</p>
+            <p className="fees-subhead" style={{ marginBottom: "1.5rem" }}>
+              {t("missionCovers")}
+            </p>
             <div className="fees-mission">
               <h3>{t("missionTitle")}</h3>
-              <p>{t("missionCovers")}</p>
               <p>{t("missionNonprofit")}</p>
             </div>
           </div>
@@ -83,7 +85,7 @@ export function FeesSection() {
       <style jsx>{`
         .fees-section {
           padding: ${FISCAL_TYPOGRAPHY.sectionPaddingV} ${FISCAL_TYPOGRAPHY.sectionPaddingH};
-          background: ${FISCAL_COLORS.lightGray};
+          background: ${FISCAL_COLORS.background};
           font-family: ${FISCAL_TYPOGRAPHY.bodyFont};
         }
         .fees-container {
@@ -106,7 +108,7 @@ export function FeesSection() {
           line-height: 1.1;
         }
         .fees-subhead {
-          margin: 0 0 1.5rem;
+          margin: 0 0 1rem;
           font-size: 18px;
           line-height: 1.5;
           color: ${FISCAL_COLORS.text};
