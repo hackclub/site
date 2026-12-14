@@ -209,7 +209,14 @@ function BuiltByHackClub() {
               marginBottom: "1rem",
             }}
           >
-            <span style={{ flexShrink: 0, color: "#2376ae", marginTop: "-0.125rem", display: "inline-flex" }}>
+            <span
+              style={{
+                flexShrink: 0,
+                color: "#2376ae",
+                marginTop: "-0.125rem",
+                display: "inline-flex",
+              }}
+            >
               <Icon glyph="github" size={36} />
             </span>
             <span style={{ fontSize: "15px", fontFamily: FISCAL_TYPOGRAPHY.bodyFont }}>
