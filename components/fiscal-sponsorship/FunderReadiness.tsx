@@ -51,9 +51,9 @@ export function FunderReadiness() {
   return (
     <section id="funder-ready" className="fr-section">
       <div className="fr-container">
+        <h2 className="fr-title">{t("title")}</h2>
         <div className="fr-top">
           <div className="fr-copy">
-            <h2 className="fr-title">{t("title")}</h2>
             <p className="fr-subhead">{t("subhead")}</p>
           </div>
           <div className="fr-links">
@@ -139,15 +139,13 @@ export function FunderReadiness() {
 
       <style jsx>{`
         .fr-section {
-          padding: 0 ${FISCAL_TYPOGRAPHY.sectionPaddingH} ${FISCAL_TYPOGRAPHY.sectionPaddingV};
-          background: ${FISCAL_COLORS.background};
+          padding: ${FISCAL_TYPOGRAPHY.sectionPaddingV} ${FISCAL_TYPOGRAPHY.sectionPaddingH};
+          background: ${FISCAL_COLORS.lightGray};
           font-family: ${FISCAL_TYPOGRAPHY.bodyFont};
         }
         .fr-container {
           max-width: 1200px;
           margin: 0 auto;
-          padding-top: clamp(2rem, 3.5vw, 2.75rem);
-          border-top: 1px solid #e5e7eb;
         }
         .fr-top {
           display: flex;
@@ -202,7 +200,7 @@ export function FunderReadiness() {
           gap: 1.35rem 1.75rem;
           align-items: center;
           list-style: none;
-          margin: 1.75rem 0 1.5rem;
+          margin: 2.75rem 0 2rem;
           padding: 0;
         }
         .fr-logos li {
@@ -237,15 +235,15 @@ export function FunderReadiness() {
         .fr-quotes {
           display: grid;
           grid-template-columns: repeat(2, minmax(0, 1fr));
-          gap: 1.5rem 2.5rem;
-          padding: 1.5rem 0;
+          gap: 2.25rem 3.5rem;
+          padding: 2.5rem 0;
           border-top: 1px solid #f0f2f5;
         }
         .fr-quote {
           margin: 0;
           display: flex;
           flex-direction: column;
-          gap: 1rem;
+          gap: 1.25rem;
         }
         .fr-quote blockquote {
           margin: 0;
@@ -326,7 +324,7 @@ export function FunderReadiness() {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
           gap: 1.25rem 2rem;
-          padding-top: 1.35rem;
+          padding-top: 2rem;
           border-top: 1px solid #f0f2f5;
         }
         .fr-facts p {

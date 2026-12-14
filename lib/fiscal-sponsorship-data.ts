@@ -228,7 +228,7 @@ export const MOCK_ORGANIZATIONS: Organization[] = [
     id: "org_reboot",
     name: "Reboot",
     slug: "reboot",
-    description: "Publishing techno-optimism, through newsletters, magazines, and events.",
+    description: "Publishing techno-optimism, through Kernel magazine, newsletters, and events.",
     logo: "/fiscal-sponsorship/reboot.webp",
     backgroundImage: "/fiscal-sponsorship/reboot-bg.webp",
     location: { readable: "Bay Area, CA, USA", country: "USA", state: "CA", city: "Bay Area" },
