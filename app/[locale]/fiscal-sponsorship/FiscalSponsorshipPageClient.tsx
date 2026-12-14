@@ -13,6 +13,7 @@ import { OrganizationGrid } from "@/components/fiscal-sponsorship/OrganizationSp
 import { ContactBanner } from "@/components/fiscal-sponsorship/ContactBanner";
 import { OpenSource } from "@/components/fiscal-sponsorship/OpenSource";
 import { SignIn } from "@/components/fiscal-sponsorship/SignIn";
+import { FunderLogoMarquee } from "@/components/fiscal-sponsorship/FunderLogoMarquee";
 import { Icon } from "@/components/Icon";
 import { FISCAL_COLORS, FISCAL_TYPOGRAPHY } from "@/components/fiscal-sponsorship/constants";
 import { MOCK_ORGANIZATIONS } from "@/lib/fiscal-sponsorship-data";
@@ -53,7 +54,7 @@ function AiSafetyCallout() {
           gap: 18px;
           background: white;
           color: #17171d;
-          padding: clamp(22px, 3vw, 32px);
+          padding: clamp(18px, 2.2vw, 22px) clamp(20px, 2.8vw, 28px);
           border: 2px solid #2f8df6;
           border-radius: 20px;
           box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
@@ -67,19 +68,19 @@ function AiSafetyCallout() {
           outline-offset: 3px;
         }
         a > div {
-          flex: 1 1 420px;
+          flex: 1 1 460px;
         }
         h2 {
-          font-size: clamp(24px, 2.3vw, 32px);
+          font-size: clamp(21px, 2vw, 26px);
           font-weight: 800;
-          line-height: 1.1;
+          line-height: 1.15;
           margin: 0;
           text-wrap: balance;
         }
         p {
-          font-size: 18px;
-          line-height: 1.35;
-          margin: 6px 0 0;
+          font-size: 16px;
+          line-height: 1.4;
+          margin: 5px 0 0;
           color: #434c55;
           text-wrap: pretty;
         }
@@ -581,7 +582,7 @@ export default function FiscalSponsorshipPage() {
           style={{
             position: "relative",
             paddingTop: "80px",
-            paddingBottom: "90px",
+            paddingBottom: "78px",
             backgroundColor: "rgb(104, 41, 205)",
             backgroundImage: `
               radial-gradient(ellipse at 5% 5%, #ec555c 0%, rgba(236,85,92,0) 75%),
@@ -620,7 +621,7 @@ export default function FiscalSponsorshipPage() {
               position: "relative",
               zIndex: 1,
               display: "grid",
-              gridTemplateColumns: "2fr 1fr",
+              gridTemplateColumns: "minmax(0, 1fr) 270px",
               gap: "2rem",
               alignItems: "center",
             }}
@@ -638,18 +639,21 @@ export default function FiscalSponsorshipPage() {
 
               <p
                 style={{
-                  fontSize: "clamp(18px, 2.2vw, 22px)",
+                  fontSize: "clamp(17px, 1.6vw, 20px)",
                   fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
                   color: "white",
                   margin: 0,
                   marginTop: "1.5rem",
                   marginBottom: "2rem",
                   lineHeight: 1.5,
-                  maxWidth: "55ch",
+                  maxWidth: "68ch",
                 }}
               >
                 {t.rich("heroBody", {
                   strong: (chunks) => <strong>{chunks}</strong>,
+                  sub: (chunks) => (
+                    <span style={{ display: "block", marginTop: "0.75rem" }}>{chunks}</span>
+                  ),
                 })}
               </p>
 
@@ -779,6 +783,8 @@ export default function FiscalSponsorshipPage() {
               </svg>
             </div>
           </div>
+
+          <FunderLogoMarquee />
 
           <style jsx>{`
             .fiscal-hero-art {
