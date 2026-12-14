@@ -54,6 +54,11 @@ export const FUNDERS = {
     src: "/fiscal-sponsorship/funders/schmidt-sciences.svg",
     href: "https://www.schmidtsciences.org",
   },
+  renaissance: {
+    name: "Renaissance Philanthropy",
+    src: "/fiscal-sponsorship/funders/renaissance-philanthropy.png",
+    href: "https://www.renaissancephilanthropy.org",
+  },
   bluedot: {
     name: "BlueDot Impact",
     src: "/fiscal-sponsorship/funders/bluedot-impact.svg",
@@ -96,6 +101,7 @@ export const MARQUEE_FUNDER_LOGOS: FunderLogo[] = [
   { ...FUNDERS.foundersPledge, height: 34 },
   { ...FUNDERS.coefficient, height: 26 },
   { ...FUNDERS.schmidt, height: 34 },
+  { ...FUNDERS.renaissance, height: 36 },
   { ...FUNDERS.bluedot, height: 26 },
   { ...FUNDERS.sloan, height: 30 },
   { ...FUNDERS.ford, height: 24 },
@@ -109,6 +115,7 @@ export const PROOF_FUNDER_LOGOS: FunderLogo[] = [
   { ...FUNDERS.sff, height: 31 },
   { ...FUNDERS.longview, height: 27 },
   { ...FUNDERS.bluedot, height: 22 },
+  { ...FUNDERS.renaissance, height: 31 },
   { ...FUNDERS.fli, height: 32 },
   { ...FUNDERS.schmidt, height: 29 },
   { ...FUNDERS.gates, height: 31 },
@@ -117,4 +124,6 @@ export const PROOF_FUNDER_LOGOS: FunderLogo[] = [
   { ...FUNDERS.foundersPledge, height: 29 },
   { ...FUNDERS.goldman, height: 32 },
   { ...FUNDERS.ford, height: 20 },
+  { ...FUNDERS.hewlett, height: 60 },
+  { ...FUNDERS.rbf, height: 24 },
 ];

@@ -198,8 +198,8 @@ export function FunderReadiness() {
         }
         .fr-logos {
           display: grid;
-          grid-template-columns: repeat(6, minmax(0, 1fr));
-          gap: 1.35rem 1.5rem;
+          grid-template-columns: repeat(5, minmax(0, 1fr));
+          gap: 1.35rem 1.75rem;
           align-items: center;
           list-style: none;
           margin: 1.75rem 0 1.5rem;
