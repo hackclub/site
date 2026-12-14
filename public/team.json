@@ -309,11 +309,11 @@
     "department": "HCB",
     "role": "Engineering Contributor",
     "acknowledged": false,
-    "bio": "",
+    "bio": "Manu is a software engineer from California who builds payments infrastructure for HCB and led its UI3 redesign. Manu studies Computer Science at UC Riverside and, when not coding, is probably rewatching Brooklyn Nine-Nine.",
     "slackId": "U04C8LLPKS7",
     "email": "manu",
-    "website": "",
-    "avatar": "https://cachet.hackclub.com/users/U04C8LLPKS7/r"
+    "website": "https://bymanu.me",
+    "avatar": "/assets/manu.webp"
   },
   {
     "name": "Lilia Dostie",

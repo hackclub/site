@@ -29,7 +29,7 @@ const AUTHORS = [
   {
     name: "Manu Gurudath",
     firstName: "Manu",
-    image: "https://github.com/manuthecoder.png",
+    image: "/assets/manu.webp",
   },
   {
     name: "Ruien Luo",
