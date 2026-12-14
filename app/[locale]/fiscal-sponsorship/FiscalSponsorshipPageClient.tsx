@@ -202,10 +202,42 @@ function BuiltByHackClub() {
             style={{
               display: "flex",
               alignItems: "flex-start",
-              gap: "0.75rem",
+              gap: "0.5rem",
+              marginLeft: "-0.25rem",
               color: "#687578",
               lineHeight: 1.5,
               marginBottom: "1rem",
+            }}
+          >
+            <span style={{ flexShrink: 0, color: "#2376ae", marginTop: "-0.125rem", display: "inline-flex" }}>
+              <Icon glyph="github" size={36} />
+            </span>
+            <span style={{ fontSize: "15px", fontFamily: FISCAL_TYPOGRAPHY.bodyFont }}>
+              {t("openSourceBody")}{" "}
+              <a
+                href="https://github.com/hackclub/hcb"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "#2376ae", textDecoration: "none" }}
+              >
+                {t("starOnGithub")}
+              </a>
+              {" · "}
+              <Link
+                href="/fiscal-sponsorship/open-source"
+                style={{ color: "#2376ae", textDecoration: "none" }}
+              >
+                {t("readAnnouncement")}
+              </Link>
+            </span>
+          </div>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "flex-start",
+              gap: "0.75rem",
+              color: "#687578",
+              lineHeight: 1.5,
             }}
           >
             <svg
@@ -229,38 +261,6 @@ function BuiltByHackClub() {
                   </a>
                 ),
               })}
-            </span>
-          </div>
-          <div
-            style={{
-              display: "flex",
-              alignItems: "flex-start",
-              gap: "0.5rem",
-              marginLeft: "-0.25rem",
-              color: "#687578",
-              lineHeight: 1.5,
-            }}
-          >
-            <span style={{ flexShrink: 0, color: "#2376ae", marginTop: "-0.125rem", display: "inline-flex" }}>
-              <Icon glyph="github" size={36} />
-            </span>
-            <span style={{ fontSize: "15px", fontFamily: FISCAL_TYPOGRAPHY.bodyFont }}>
-              {t("openSourceBody")}{" "}
-              <a
-                href="https://github.com/hackclub/hcb"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ color: "#2376ae", textDecoration: "none" }}
-              >
-                {t("starOnGithub")}
-              </a>
-              {" · "}
-              <Link
-                href="/fiscal-sponsorship/open-source"
-                style={{ color: "#2376ae", textDecoration: "none" }}
-              >
-                {t("readAnnouncement")}
-              </Link>
             </span>
           </div>
         </div>
