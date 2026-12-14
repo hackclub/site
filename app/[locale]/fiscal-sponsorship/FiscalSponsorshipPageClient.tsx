@@ -2,7 +2,7 @@
 
 import typography from "./typography.module.css";
 import Image from "next/image";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Navbar } from "@/components/Navbar";
@@ -14,7 +14,8 @@ import { ContactBanner } from "@/components/fiscal-sponsorship/ContactBanner";
 import { OpenSource } from "@/components/fiscal-sponsorship/OpenSource";
 import { SignIn } from "@/components/fiscal-sponsorship/SignIn";
 import { FunderLogoMarquee } from "@/components/fiscal-sponsorship/FunderLogoMarquee";
-import { Icon } from "@/components/Icon";
+import { FunderReadiness } from "@/components/fiscal-sponsorship/FunderReadiness";
+import { FeesSection } from "@/components/fiscal-sponsorship/FeesSection";
 import { FISCAL_COLORS, FISCAL_TYPOGRAPHY } from "@/components/fiscal-sponsorship/constants";
 import { MOCK_ORGANIZATIONS } from "@/lib/fiscal-sponsorship-data";
 import { BtnArrowSvg } from "@/components/landing/btn-arrow";
@@ -114,314 +115,6 @@ function AiSafetyCallout() {
         }
       `}</style>
     </div>
-  );
-}
-
-function MobileAppSection() {
-  const t = useTranslations("Hcb");
-  const [mobileInstalls, setMobileInstalls] = useState(0);
-
-  useEffect(() => {
-    fetch("https://hcb.hackclub.com/stats")
-      .then((res) => res.json())
-      .then((data) => setMobileInstalls(data.mobile_installs || 0))
-      .catch(() => {});
-  }, []);
-
-  const features = [
-    {
-      icon: "view",
-      title: t("pocketFeatureSpendingTitle"),
-      body: t("pocketFeatureSpendingBody"),
-    },
-    {
-      icon: "bolt-circle",
-      title: t("pocketFeatureTapTitle"),
-      body: t("pocketFeatureTapBody"),
-    },
-    {
-      icon: "card",
-      title: t("pocketFeatureCardsTitle"),
-      body: t("pocketFeatureCardsBody"),
-    },
-    {
-      icon: "docs",
-      title: t("pocketFeatureReceiptsTitle"),
-      body: t("pocketFeatureReceiptsBody"),
-    },
-  ];
-
-  return (
-    <section
-      style={{
-        paddingTop: V,
-        paddingBottom: V,
-        paddingLeft: H,
-        paddingRight: H,
-        backgroundColor: FISCAL_COLORS.background,
-      }}
-    >
-      <div
-        style={{
-          maxWidth: "1200px",
-          margin: "0 auto",
-          display: "grid",
-          gridTemplateColumns: "1fr 1fr",
-          gap: "3rem",
-          alignItems: "center",
-        }}
-      >
-        <div>
-          <h2
-            style={{
-              fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-              fontSize: "clamp(32px, 4vw, 48px)",
-              fontWeight: 400,
-              color: FISCAL_COLORS.text,
-              margin: 0,
-              marginBottom: "1rem",
-              lineHeight: 1.1,
-            }}
-          >
-            {t.rich("pocketTitle", {
-              primary: (chunks) => <span style={{ color: FISCAL_COLORS.primary }}>{chunks}</span>,
-            })}
-          </h2>
-          <p
-            style={{
-              fontSize: "20px",
-              fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              color: FISCAL_COLORS.text,
-              margin: 0,
-              marginBottom: "1.5rem",
-              lineHeight: 1.5,
-            }}
-          >
-            {t("pocketBody")}
-          </p>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "1fr 1fr",
-              gap: "1rem",
-              marginBottom: "1.5rem",
-            }}
-          >
-            {features.map((f) => (
-              <div
-                key={f.icon}
-                style={{
-                  padding: "1.25rem",
-                  backgroundColor: FISCAL_COLORS.lightGray,
-                  borderRadius: "12px",
-                }}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    marginBottom: "0.5rem",
-                    gap: "0.5rem",
-                  }}
-                >
-                  <strong
-                    style={{
-                      fontSize: "15px",
-                      fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                      color: FISCAL_COLORS.text,
-                      lineHeight: 1.3,
-                    }}
-                  >
-                    {f.title}
-                  </strong>
-                  <div style={{ color: FISCAL_COLORS.primary, flexShrink: 0 }}>
-                    <Icon glyph={f.icon} size={30} />
-                  </div>
-                </div>
-                <p
-                  style={{
-                    margin: 0,
-                    fontSize: "14px",
-                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                    color: FISCAL_COLORS.text,
-                    opacity: 0.8,
-                    lineHeight: 1.4,
-                  }}
-                >
-                  {f.body}
-                </p>
-              </div>
-            ))}
-          </div>
-          <Link
-            href="/fiscal-sponsorship/mobile"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.5rem",
-              padding: "12px 24px",
-              backgroundColor: FISCAL_COLORS.primary,
-              color: "white",
-              borderRadius: "9999px",
-              fontSize: "16px",
-              fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              textDecoration: "none",
-              fontWeight: 500,
-            }}
-          >
-            {t("readOurStory")}
-            <Icon glyph="view-forward" size={20} />
-          </Link>
-        </div>
-        <div
-          style={{
-            position: "relative",
-            borderRadius: "20px",
-            overflow: "hidden",
-            background: "linear-gradient(to right, #fcc8bf, #ffce33)",
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "flex-end",
-          }}
-        >
-          {mobileInstalls > 0 && (
-            <span
-              style={{
-                position: "absolute",
-                bottom: "12px",
-                left: "12px",
-                backgroundColor: "white",
-                color: "#33383f",
-                fontSize: "14px",
-                fontWeight: "bold",
-                padding: "6px 16px",
-                borderRadius: "30px",
-                boxShadow: "0 2px 4px rgba(0,0,0,0.1)",
-                fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                zIndex: 1,
-              }}
-            >
-              {t("installs", { count: mobileInstalls.toLocaleString() })}
-            </span>
-          )}
-          <Image
-            src="/fiscal-sponsorship/mobile-mockup.webp"
-            alt={t("mobileMockupAlt")}
-            loading="eager"
-            width={400}
-            height={800}
-            style={{ width: "100%", height: "auto", display: "block" }}
-          />
-        </div>
-      </div>
-
-      <style jsx>{`
-        @media (max-width: 768px) {
-          section > div {
-            grid-template-columns: 1fr !important;
-          }
-          section > div > div:last-child {
-            display: none;
-          }
-        }
-      `}</style>
-    </section>
-  );
-}
-
-function FeesSection() {
-  const t = useTranslations("Hcb");
-
-  return (
-    <section
-      id="fees"
-      style={{
-        paddingTop: V,
-        paddingBottom: V,
-        paddingLeft: H,
-        paddingRight: H,
-        backgroundColor: FISCAL_COLORS.lightGray,
-      }}
-    >
-      <div
-        style={{
-          maxWidth: "1200px",
-          margin: "0 auto",
-          display: "grid",
-          gridTemplateColumns: "1fr 1fr",
-          gap: "3rem",
-          alignItems: "start",
-        }}
-      >
-        <div>
-          <h2
-            style={{
-              fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-              fontSize: "clamp(28px, 3.5vw, 44px)",
-              fontWeight: 400,
-              color: "#2376ae",
-              margin: 0,
-              marginBottom: "1rem",
-              lineHeight: 1.0,
-            }}
-          >
-            {t("feesTitle")}
-            <br />
-            {t("feesRate")}
-          </h2>
-          <p
-            style={{
-              fontSize: "15px",
-              fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              color: "#687578",
-              margin: 0,
-              lineHeight: 1.6,
-              maxWidth: "52ch",
-            }}
-          >
-            {t("feesBody")}
-          </p>
-        </div>
-        <div>
-          <p
-            style={{
-              fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              fontSize: "clamp(18px, 2vw, 24px)",
-              lineHeight: 1.6,
-              margin: 0,
-              background:
-                "linear-gradient(to right, #f06844 0%, #ee4c54 25%, #d45e95 50%, #9c6ca6 75%, #6583c1 100%)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
-            }}
-          >
-            {t("noLegalFees")}
-            <br />
-            {t("noStartupFees")}
-            <br />
-            {t("noTransactionFees")}
-            <br />
-            {t("noCardIssuingFees")}
-            <br />
-            {t("noSubscriptionFees")}
-            <br />
-            {t("noCheckDepositFees")}
-            <br />
-            {t("noCreditCardProcessingFees")}
-          </p>
-        </div>
-      </div>
-
-      <style jsx>{`
-        @media (max-width: 768px) {
-          section > div {
-            grid-template-columns: 1fr !important;
-          }
-        }
-      `}</style>
-    </section>
   );
 }
 
@@ -621,8 +314,8 @@ export default function FiscalSponsorshipPage() {
               position: "relative",
               zIndex: 1,
               display: "grid",
-              gridTemplateColumns: "minmax(0, 1fr) 270px",
-              gap: "2rem",
+              gridTemplateColumns: "minmax(0, 1fr) 240px",
+              gap: "1.5rem",
               alignItems: "center",
             }}
           >
@@ -639,18 +332,18 @@ export default function FiscalSponsorshipPage() {
 
               <p
                 style={{
-                  fontSize: "clamp(17px, 1.6vw, 20px)",
+                  fontSize: "clamp(17px, 1.5vw, 19.5px)",
                   fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
                   color: "white",
                   margin: 0,
                   marginTop: "1.5rem",
                   marginBottom: "2rem",
                   lineHeight: 1.5,
-                  maxWidth: "68ch",
                 }}
               >
                 {t.rich("heroBody", {
                   strong: (chunks) => <strong>{chunks}</strong>,
+                  br: () => <br className="hero-wide-br" />,
                   sub: (chunks) => (
                     <span style={{ display: "block", marginTop: "0.75rem" }}>{chunks}</span>
                   ),
@@ -790,6 +483,14 @@ export default function FiscalSponsorshipPage() {
             .fiscal-hero-art {
               display: flex;
             }
+            .fiscal-hero-grid :global(.hero-wide-br) {
+              display: inline;
+            }
+            @media (max-width: 1119px) {
+              .fiscal-hero-grid :global(.hero-wide-br) {
+                display: none;
+              }
+            }
             @media (max-width: 560px) {
               .hero-actions > a {
                 flex: 1 1 130px;
@@ -819,6 +520,8 @@ export default function FiscalSponsorshipPage() {
 
         <Features />
 
+        <FunderReadiness />
+
         <FeesSection />
 
         <section
@@ -841,7 +544,6 @@ export default function FiscalSponsorshipPage() {
                 margin: 0,
                 marginBottom: "1.5rem",
                 lineHeight: 1.1,
-                maxWidth: "20ch",
               }}
             >
               {t("orgsTitle")}
@@ -855,8 +557,8 @@ export default function FiscalSponsorshipPage() {
                 marginBottom: "2.5rem",
               }}
             >
-              <StatItem value="$100M+" label={t("statProcessed")} />
-              <StatItem value="6500+" label={t("statProjects")} />
+              <StatItem value="$155M+" label={t("statProcessed")} />
+              <StatItem value="8,400+" label={t("statProjects")} />
               <StatItem value="2018" label={t("statSince")} />
             </div>
 
@@ -892,8 +594,6 @@ export default function FiscalSponsorshipPage() {
             </div>
           </div>
         </section>
-
-        <MobileAppSection />
 
         <BuiltByHackClub />
 

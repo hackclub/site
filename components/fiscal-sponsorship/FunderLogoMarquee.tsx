@@ -1,102 +1,32 @@
 "use client";
 
-type FunderLogo = {
-  name: string;
-  src: string;
-  height: number;
-};
-
-const FUNDER_LOGOS: FunderLogo[] = [
-  {
-    name: "Gates Foundation",
-    src: "/fiscal-sponsorship/funders/gates-foundation.svg",
-    height: 38,
-  },
-  {
-    name: "Omidyar Network",
-    src: "/fiscal-sponsorship/funders/omidyar-network.png",
-    height: 28,
-  },
-  {
-    name: "Survival and Flourishing Fund",
-    src: "/fiscal-sponsorship/funders/sff.svg",
-    height: 36,
-  },
-  {
-    name: "Goldman Sachs Philanthropy Fund",
-    src: "/fiscal-sponsorship/funders/goldman-sachs.svg",
-    height: 36,
-  },
-  {
-    name: "Longview Philanthropy",
-    src: "/fiscal-sponsorship/funders/longview-philanthropy.svg",
-    height: 32,
-  },
-  {
-    name: "Future of Life Institute",
-    src: "/fiscal-sponsorship/funders/future-of-life-institute.svg",
-    height: 36,
-  },
-  {
-    name: "Founders Pledge",
-    src: "/fiscal-sponsorship/funders/founders-pledge.svg",
-    height: 34,
-  },
-  {
-    name: "Coefficient Giving",
-    src: "/fiscal-sponsorship/funders/coefficient-giving.svg",
-    height: 26,
-  },
-  {
-    name: "Schmidt Sciences",
-    src: "/fiscal-sponsorship/funders/schmidt-sciences.svg",
-    height: 34,
-  },
-  {
-    name: "BlueDot Impact",
-    src: "/fiscal-sponsorship/funders/bluedot-impact.svg",
-    height: 26,
-  },
-  {
-    name: "Alfred P. Sloan Foundation",
-    src: "/fiscal-sponsorship/funders/sloan-foundation.png",
-    height: 30,
-  },
-  {
-    name: "Ford Foundation",
-    src: "/fiscal-sponsorship/funders/ford-foundation.png",
-    height: 24,
-  },
-  {
-    name: "William & Flora Hewlett Foundation",
-    src: "/fiscal-sponsorship/funders/hewlett-foundation.png",
-    height: 64,
-  },
-  {
-    name: "Rockefeller Brothers Fund",
-    src: "/fiscal-sponsorship/funders/rockefeller-brothers-fund.png",
-    height: 30,
-  },
-  {
-    name: "Argosy Foundation",
-    src: "/fiscal-sponsorship/funders/argosy-foundation.png",
-    height: 36,
-  },
-];
+import { MARQUEE_FUNDER_LOGOS } from "./funders";
 
 function LogoList({ ariaHidden }: { ariaHidden?: boolean }) {
   return (
-    <ul className="funder-marquee-list" aria-hidden={ariaHidden}>
-      {FUNDER_LOGOS.map((funder) => (
+    <ul
+      className="funder-marquee-list"
+      aria-hidden={ariaHidden}
+      aria-label={ariaHidden ? undefined : "Funders whose grants have reached HCB teams"}
+    >
+      {MARQUEE_FUNDER_LOGOS.map((funder) => (
         <li key={funder.name} className="funder-marquee-item">
-          <img
-            src={funder.src}
-            alt={ariaHidden ? "" : funder.name}
-            title={funder.name}
-            loading="eager"
-            decoding="async"
-            style={{ height: `${funder.height}px`, width: "auto" }}
-          />
+          <a
+            href={funder.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="funder-marquee-link"
+            tabIndex={ariaHidden ? -1 : undefined}
+          >
+            <img
+              src={funder.src}
+              alt={ariaHidden ? "" : funder.name}
+              title={funder.name}
+              loading="eager"
+              decoding="async"
+              style={{ height: `${funder.height}px`, width: "auto" }}
+            />
+          </a>
         </li>
       ))}
     </ul>
@@ -106,10 +36,7 @@ function LogoList({ ariaHidden }: { ariaHidden?: boolean }) {
 export function FunderLogoMarquee() {
   return (
     <div className="funder-marquee-section">
-      <div
-        className="funder-marquee-viewport"
-        aria-label="Funders whose grants have reached HCB teams"
-      >
+      <div className="funder-marquee-viewport">
         <div className="funder-marquee-track">
           <LogoList />
           <LogoList ariaHidden />
@@ -149,7 +76,8 @@ export function FunderLogoMarquee() {
           animation: funder-marquee-scroll 65s linear infinite;
           will-change: transform;
         }
-        .funder-marquee-viewport:hover .funder-marquee-track {
+        .funder-marquee-viewport:hover .funder-marquee-track,
+        .funder-marquee-viewport:focus-within .funder-marquee-track {
           animation-play-state: paused;
         }
         .funder-marquee-track :global(.funder-marquee-list) {
@@ -166,6 +94,15 @@ export function FunderLogoMarquee() {
           align-items: center;
           flex-shrink: 0;
         }
+        .funder-marquee-track :global(.funder-marquee-link) {
+          display: inline-flex;
+          align-items: center;
+          border-radius: 6px;
+        }
+        .funder-marquee-track :global(.funder-marquee-link:focus-visible) {
+          outline: 2px solid white;
+          outline-offset: 4px;
+        }
         .funder-marquee-track :global(.funder-marquee-item img) {
           display: block;
           max-width: none;
@@ -174,7 +111,8 @@ export function FunderLogoMarquee() {
           opacity: 0.94;
           transition: opacity 0.2s ease;
         }
-        .funder-marquee-track :global(.funder-marquee-item img:hover) {
+        .funder-marquee-track :global(.funder-marquee-link:hover img),
+        .funder-marquee-track :global(.funder-marquee-link:focus-visible img) {
           opacity: 1;
         }
         @keyframes funder-marquee-scroll {
@@ -186,17 +124,25 @@ export function FunderLogoMarquee() {
           }
         }
         @media (prefers-reduced-motion: reduce) {
+          .funder-marquee-viewport {
+            mask-image: none;
+            -webkit-mask-image: none;
+          }
           .funder-marquee-track {
             animation: none;
-            flex-wrap: wrap;
+            width: 100%;
+            will-change: auto;
           }
           .funder-marquee-track :global(.funder-marquee-list[aria-hidden="true"]) {
             display: none;
           }
           .funder-marquee-track :global(.funder-marquee-list) {
             flex-wrap: wrap;
+            justify-content: center;
+            width: 100%;
+            flex-shrink: 1;
             gap: 1.5rem 2.25rem;
-            padding-right: 0;
+            padding: 4px 1.5rem;
           }
         }
       `}</style>
