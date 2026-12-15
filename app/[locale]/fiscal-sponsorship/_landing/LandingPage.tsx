@@ -184,7 +184,8 @@ function Projects() {
           <div>
             <h2 className="hcb-title">Funded on HCB.</h2>
             <p className="hcb-prose">
-              Independent research labs, publications, and student teams running on HCB.
+              Projects on HCB raise over $40 million a year, with single grants as large as $5
+              million.
             </p>
           </div>
           <a

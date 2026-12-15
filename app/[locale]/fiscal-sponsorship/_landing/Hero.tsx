@@ -49,11 +49,11 @@ export function Hero() {
             </p>
           )}
           <h1>
-            <span>Raise more</span> <span>for your project</span>
+            <span>Raise more through</span> <span>fiscal sponsorship</span>
           </h1>
           <p className="hcb-lead">
-            Projects on HCB raise over $40 million a year, with single grants as large as $5
-            million.
+            With HCB, you can accept grants and donations without starting your own 501(c)(3)
+            nonprofit.
           </p>
           <div className="hcb-act">
             <a

@@ -1668,7 +1668,7 @@
     padding: clamp(40px, 4.6cqw, 72px) 0 60px;
   }
   .hcb-heading h1 {
-    font-size: min(6.75cqw, 104px);
+    font-size: min(5.35cqw, 82px);
     line-height: 0.99;
     letter-spacing: -0.012em;
   }
@@ -1722,7 +1722,7 @@
       padding: calc(32cqw + 22px) 20px 48px;
     }
     .hcb-heading h1 {
-      font-size: min(11.75cqw, 72px);
+      font-size: min(9.6cqw, 64px);
       line-height: 1.04;
     }
     .hcb-lead {
