@@ -86,6 +86,7 @@ export function Features() {
               margin: 0,
               marginBottom: "1rem",
               lineHeight: 1.5,
+              textWrap: "balance",
             }}
           >
             {t("subtext")}

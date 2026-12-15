@@ -14,7 +14,7 @@ export function ContactBanner() {
         style={{
           backgroundColor: FISCAL_COLORS.lightGray,
           color: FISCAL_COLORS.text,
-          padding: "1rem",
+          padding: "1.125rem 1.25rem",
         }}
       >
         <div className="contact-banner__inner">
@@ -71,9 +71,10 @@ export function ContactBanner() {
           className="contact-banner__notice"
           style={{
             margin: 0,
+            paddingLeft: "calc(24px + 1rem)",
             fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
             fontSize: 13,
-            lineHeight: 1.5,
+            lineHeight: 1.4,
             color: "#687578",
           }}
         >
@@ -86,7 +87,7 @@ export function ContactBanner() {
           display: flex;
           flex-direction: column;
           align-items: stretch;
-          gap: 0.5rem;
+          gap: 0.2rem;
         }
 
         .contact-banner__inner {
@@ -97,7 +98,7 @@ export function ContactBanner() {
 
         @media (min-width: 768px) {
           .contact-banner {
-            gap: 0.4rem;
+            gap: 0.2rem;
           }
 
           .contact-banner__inner {

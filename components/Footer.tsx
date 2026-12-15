@@ -269,7 +269,8 @@ export function Footer() {
             {t("hackFoundation")}
           </a>
           {t("nonprofit")}
-          {` ${t("commit", { sha })}`}
+          <br />
+          {t("commit", { sha })}
           {t("openSourceAt")}{" "}
           <a
             href="https://github.com/hackclub/site"

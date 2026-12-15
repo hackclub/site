@@ -667,14 +667,15 @@
   {
     "name": "Euan Ripper",
     "department": "HQ",
-    "role": "Engineering",
+    "role": "YSWS Player-Coach",
     "acknowledged": false,
     "bio": "Euan learned to code to automate a boring job at 16, He realised he loved coding and making so started to teach robotics to younger kids and now is building programs to teach kids all around the world at Hack Club",
     "bioHackFoundation": "",
     "slackId": "U06T30DNB3L",
     "email": "euan",
     "website": "",
-    "avatar": "https://i.ibb.co/nsDXYvPZ/Euan.jpg"
+    "avatar": "https://cdn.hackclub.com/01a27668-051f-730f-a877-daf05eb18c25/af26d276-d6e9-47a7-b5f4-a3e3acd6d8e9-image.png",
+    "staff": true
   },
   {
     "name": "Evan Gan",
