@@ -29,7 +29,7 @@ const AUTHORS = [
   {
     name: "Manu Gurudath",
     firstName: "Manu",
-    image: "https://github.com/manuthecoder.png",
+    image: "https://cdn.hackclub.com/01a27a35-5e72-75d5-bae2-bd780f208756/image.png",
   },
   {
     name: "Ruien Luo",
