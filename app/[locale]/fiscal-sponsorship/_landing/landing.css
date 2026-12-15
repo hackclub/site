@@ -567,7 +567,7 @@
     background: var(--foreground);
     color: var(--background);
     border-radius: 999px;
-    font: 400 20px/1 var(--font-phantom);
+    font: 600 20px/1 var(--font-phantom);
     white-space: nowrap;
     min-height: 52px;
     padding: 0 32px;
@@ -583,7 +583,7 @@
     transition: transform 0.2s ease;
   }
   a.hcb-btn:hover {
-    background: var(--red-text);
+    background: color-mix(in srgb, var(--red-text) 60%, var(--foreground));
   }
   @media (prefers-reduced-motion: no-preference) {
     .hcb-btn:hover svg {
