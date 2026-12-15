@@ -2,7 +2,7 @@
 
 import typography from "./typography.module.css";
 import Image from "next/image";
-import { useEffect, useSyncExternalStore } from "react";
+import { useReferral } from "./useReferral";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Navbar } from "@/components/Navbar";
@@ -284,25 +284,9 @@ function BuiltByHackClub() {
   );
 }
 
-const subscribeReferral = () => () => {};
-const getReferralSnapshot = () => {
-  const params = new URLSearchParams(window.location.search);
-  return params.get("referral") || params.get("tub_program");
-};
-
 export default function FiscalSponsorshipPage() {
   const t = useTranslations("Hcb");
-  const referralParam = useSyncExternalStore<string | null>(
-    subscribeReferral,
-    getReferralSnapshot,
-    () => null,
-  );
-
-  useEffect(() => {
-    if (referralParam) {
-      document.cookie = `referral=${encodeURIComponent(referralParam)}; path=/; max-age=31536000`;
-    }
-  }, [referralParam]);
+  const referralParam = useReferral();
 
   return (
     <>
