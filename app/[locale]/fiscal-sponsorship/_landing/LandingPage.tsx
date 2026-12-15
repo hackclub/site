@@ -340,23 +340,76 @@ function Questions() {
             <br /> <a href="mailto:hcb@hackclub.com">hcb@hackclub.com</a>
             <br /> <a href="tel:+18442372290">+1 (844) 237-2290</a>
           </p>
+          <p className="hcb-prose hcb-contacts">
+            <a
+              className="hcb-foot-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://hcb.hackclub.com/for/ai-safety"
+            >
+              HCB for AI safety teams
+              <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
+                <use href="#hcb-er" />
+              </svg>
+            </a>
+          </p>
         </div>
         <div className="hcb-faq">
           <details id="hc-fit">
             <summary>Who can apply?</summary>
             <div className="hcb-acc-body">
               <p>
-                Charitable projects with a $50,000+ annual budget or an introduction from a funder
-                can apply right away. Teen-led projects, college groups, and teams serving young
-                people can apply at any budget.{" "}
+                Your charitable project only needs to meet <strong>one</strong> of these criteria.
+              </p>
+              <ul>
+                <li>
+                  Your annual budget is <strong>$50,000 or more</strong>.
+                </li>
+                <li>
+                  A <strong>partner funder</strong> introduced you to HCB.
+                </li>
+                <li>
+                  Teens or college students lead your project, or it serves young people. You can
+                  apply <strong>at any budget</strong>.
+                </li>
+              </ul>
+              <p>
                 <a
-                  href="https://hcb.hackclub.com/applications/new"
                   target="_blank"
                   rel="noopener noreferrer"
+                  href="https://hcb.hackclub.com/applications/new"
                 >
                   See the application
                 </a>
-                .
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Do we need our own nonprofit?</summary>
+            <div className="hcb-acc-body">
+              <p>
+                No. Your project becomes part of The Hack Foundation, a 501(c)(3) nonprofit. This
+                arrangement is called Model A fiscal sponsorship. You lead the project, and we
+                handle bookkeeping and report its finances on our annual Form 990.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Does HCB give out grants?</summary>
+            <div className="hcb-acc-body">
+              <p>
+                No. You find the funders and apply for grants. As your fiscal sponsor, The Hack
+                Foundation signs grant agreements and receives the funds on your project’s behalf.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>What if our funder is ready to pay?</summary>
+            <div className="hcb-acc-body">
+              <p>
+                Email <a href="mailto:hcb@hackclub.com">hcb@hackclub.com</a> with the funder’s name,
+                grant amount, and payment timeline. If you have a draft agreement, include it so we
+                can review the terms and coordinate payment with your funder.
               </p>
             </div>
           </details>
@@ -381,13 +434,11 @@ function Questions() {
             </div>
           </details>
           <details>
-            <summary>Do we need our own nonprofit?</summary>
+            <summary>Who decides how we spend the money?</summary>
             <div className="hcb-acc-body">
               <p>
-                No. With Model A fiscal sponsorship, your project becomes part of The Hack
-                Foundation, a 501(c)(3) nonprofit. You lead the project and can accept grants
-                immediately; The Foundation oversees the funds and reports activity on its annual
-                Form 990.
+                You set the budget and decide what your project needs. The Hack Foundation checks
+                that expenses support your charitable mission and follow the terms of each grant.
               </p>
             </div>
           </details>

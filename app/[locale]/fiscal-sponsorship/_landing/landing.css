@@ -1528,12 +1528,26 @@
   .hcb-faq summary:hover {
     color: var(--hcb-link);
   }
-  .hcb-faq p {
+  .hcb-faq .hcb-acc-body {
     font-size: clamp(15px, 1.36cqw, 20px);
-    padding: 0 1.2em 1.32em 0;
+    padding-right: 1.2em;
     color: var(--hcb-text);
     line-height: 1.38;
     text-wrap: pretty;
+  }
+  .hcb-faq p:last-child {
+    padding-bottom: 1.32em;
+  }
+  .hcb-faq ul {
+    margin-block: 0.75em;
+    padding-left: 1.25em;
+    list-style: disc;
+  }
+  .hcb-faq li + li {
+    margin-top: 0.45em;
+  }
+  .hcb-faq li::marker {
+    color: var(--hcb-link);
   }
   @container hcb-page (max-width:960px) {
     .hcb-about-inner {
@@ -1584,7 +1598,7 @@
     .hcb-faq summary {
       font-size: 18px;
     }
-    .hcb-faq p {
+    .hcb-faq .hcb-acc-body {
       font-size: 16px;
     }
   }
@@ -2759,7 +2773,7 @@
     min-height: 58px;
     line-height: 1.25;
   }
-  .hcb-faq p {
+  .hcb-faq .hcb-acc-body {
     max-width: 65ch;
     line-height: 1.45;
   }
