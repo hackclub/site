@@ -1012,10 +1012,6 @@
     aspect-ratio: 1;
     flex: none;
     color: light-dark(#3265ca, #a6c3ff);
-    transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
-  }
-  .hcb-guide:hover .hcb-orbit {
-    transform: rotate(8deg);
   }
   .hcb-guide h2 {
     color: var(--guide-type);

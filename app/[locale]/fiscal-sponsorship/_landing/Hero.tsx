@@ -118,29 +118,16 @@ export function Hero({ copy }: { copy: LandingCopy["hero"] }) {
       >
         <svg
           className="hcb-orbit"
-          viewBox="0 0 80 80"
           aria-hidden="true"
-          stroke="currentColor"
-          strokeWidth="1"
+          viewBox="0 0 40 40"
           fill="none"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+          strokeLinecap="round"
         >
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(0.00 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(10.59 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(21.18 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(31.76 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(42.35 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(52.94 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(63.53 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(74.12 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(84.71 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(95.29 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(105.88 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(116.47 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(127.06 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(137.65 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(148.24 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(158.82 40 40)" />
-          <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(169.41 40 40)" />
+          <path d="M31 17V11L23 3H9Q6 3 6 6V34Q6 37 9 37H28Q31 37 31 34V30M22 4V12H30M12 12H16M12 18H22" />
+          <path d="M11 30Q18 17 16 27T21 28L23 30M26 28L27 24L35 16L38 19L30 27Z" />
         </svg>
         <div className="hcb-guide-copy">
           <h2>{t("aiTitle")}</h2>
