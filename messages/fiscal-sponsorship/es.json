@@ -90,7 +90,7 @@
     "minimum": "Puede haber una tarifa mínima.",
     "title": "Conserva más de <line>lo que recaudas.</line>",
     "intro": "Comisión fija del 7 %. Sin gastos iniciales ni mínimos mensuales. Incluye tarjetas, contabilidad, auditorías anuales, formularios 990 y asistencia.",
-    "extras": "Las transferencias internacionales y la nómina a través de un empleador de registro se cobran al costo. Las transferencias bancarias salientes de menos de $500 cuestan $25.",
+    "extras": "Las transferencias internacionales y la nómina a través de un empleador de registro se cobran al costo.",
     "compare": "Comparar las tres opciones",
     "raise": "Si recaudas (USD)",
     "youKeep": "Te quedan",
