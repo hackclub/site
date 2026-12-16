@@ -10,7 +10,7 @@ export function Tip({ id, label, children }: { id: string; label: string; childr
     if (!open) return;
     const trigger = anchor.current!;
     const tip = popup.current!;
-    const results = trigger.closest("dl")!;
+    const results = trigger.closest("dl, table")!;
     function position() {
       const bounds = results.getBoundingClientRect();
       const rect = trigger.getBoundingClientRect();

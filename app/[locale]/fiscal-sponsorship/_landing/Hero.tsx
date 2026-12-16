@@ -6,7 +6,7 @@ import { useReferral } from "../useReferral";
 import { FunderStrip } from "./FunderStrip";
 
 function openEligibility() {
-  const fit = document.querySelector<HTMLDetailsElement>("#hc-fit");
+  const fit = document.querySelector<HTMLDetailsElement>("#who-can-apply");
   if (fit) fit.open = true;
 }
 
@@ -16,9 +16,9 @@ export function Hero({ copy }: { copy: LandingCopy["hero"] }) {
   const timer = useRef<number | undefined>(undefined);
   useEffect(() => {
     function reveal() {
-      if (location.hash === "#hc-fit") {
+      if (location.hash === "#who-can-apply") {
         openEligibility();
-        document.getElementById("hc-fit")?.scrollIntoView();
+        document.getElementById("who-can-apply")?.scrollIntoView();
       }
     }
     reveal();
@@ -77,7 +77,7 @@ export function Hero({ copy }: { copy: LandingCopy["hero"] }) {
           <div className="hcb-quick">
             <a href="#fees">{t("pricing")}</a>
             <span aria-hidden="true">·</span>
-            <a href="#hc-fit" onClick={openEligibility}>
+            <a href="#who-can-apply" onClick={openEligibility}>
               {t("eligibility")}
             </a>
           </div>
@@ -109,7 +109,7 @@ export function Hero({ copy }: { copy: LandingCopy["hero"] }) {
           </div>
         </div>
       </div>
-      <FunderStrip title={t("funders")} />
+      <FunderStrip title={t("funders")} pause={t("pauseLogos")} resumeLabel={t("resumeLogos")} />
       <a
         className="hcb-guide hcb-wrap"
         href="https://hcb.hackclub.com/for/ai-safety"

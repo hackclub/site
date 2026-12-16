@@ -73,7 +73,7 @@ export function Fees({ copy }: { copy: LandingCopy["fees"] }) {
               <button
                 key={value}
                 type="button"
-                aria-label={money(value)}
+                title={money(value)}
                 aria-pressed={value === raised}
                 onClick={() => setRaised(value)}
               >
@@ -87,7 +87,10 @@ export function Fees({ copy }: { copy: LandingCopy["fees"] }) {
               <dt>
                 HCB<small>{t("hcbFee")}</small>
               </dt>
-              <dd id="hc-net">{money(result.hcb)}</dd>
+              <dd id="hc-net">
+                <span className="hcb-keep-label">{t("youKeep")}</span>
+                {money(result.hcb)}
+              </dd>
             </div>
             <div>
               <dt>
@@ -101,6 +104,7 @@ export function Fees({ copy }: { copy: LandingCopy["fees"] }) {
                 </small>
               </dt>
               <dd>
+                <span className="hcb-keep-label">{t("youKeep")}</span>
                 <span id="hc-other">
                   <AmountRange separator={t("to")} values={result.other} />
                 </span>
@@ -126,6 +130,7 @@ export function Fees({ copy }: { copy: LandingCopy["fees"] }) {
                 </small>
               </dt>
               <dd id="hc-new">
+                <span className="hcb-keep-label">{t("youKeep")}</span>
                 <AmountRange separator={t("to")} values={result.nonprofit} />
               </dd>
             </div>

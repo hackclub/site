@@ -13,9 +13,11 @@
     "aiTitle": "Süni intellektin təhlükəsizliyi üzərində işləyirsiniz?",
     "aiBody": "Qrant müqavilələri, ABŞ-da əməkhaqqı və bütün dünyada podratçılara ödənişlər.",
     "aiLink": "Süni intellektin təhlükəsizliyi üçün HCB",
-    "audits": "5 müstəqil audit, hamısı müsbət rəylə (2021 – 2025)",
+    "audits": "Müsbət rəylə müstəqil auditlər (2021 – 2025)",
     "reports": "Auditlər və 990 formaları",
     "guide": "Maliyyə dəstəyi verənlər üçün bələdçi",
+    "pauseLogos": "Loqoları dayandır",
+    "resumeLogos": "Loqoları hərəkətə gətir",
     "funders": "Bu qurumlar HCB ilə işləyir."
   },
   "tour": {
@@ -57,7 +59,8 @@
     "intro": "Sabit 7% komissiya. İlkin xərc və aylıq minimum yoxdur. Komanda kartları, mühasibat, illik auditlər, 990 formaları və dəstək daxildir.",
     "extras": "Beynəlxalq köçürmələr və vasitəçi işəgötürənlə əməkhaqqı ödənişləri faktiki xərcə əsasən hesablanır. 500 $-dan az çıxış bank köçürməsi 25 $-a başa gəlir.",
     "compare": "Üç variantı müqayisə edin",
-    "raise": "Topladığınız məbləğ (USD)",
+    "raise": "Toplasanız (USD)",
+    "youKeep": "Sizə qalır",
     "presets": "Hazır məbləğlər",
     "kept": "İlk il sizə qalacaq təxmini vəsait",
     "hcbFee": "Sabit 7%, ilkin xərc 0 $",

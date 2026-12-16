@@ -1,6 +1,13 @@
 import { createTranslator, useLocale } from "next-intl";
 import type { LandingCopy } from "./messages";
-export function Comparison({ copy }: { copy: LandingCopy["comparison"] }) {
+import { Tip } from "./Tip";
+export function Comparison({
+  copy,
+  fees,
+}: {
+  copy: LandingCopy["comparison"];
+  fees: LandingCopy["fees"];
+}) {
   const t = createTranslator({ locale: useLocale(), messages: copy });
   return (
     <section className="hcb-compare" id="comparison" aria-labelledby="hc-compare-title">
@@ -57,7 +64,11 @@ export function Comparison({ copy }: { copy: LandingCopy["comparison"] }) {
               <th scope="row">{t("fees")}</th>
               <td>{t("flat")}</td>
               <td aria-describedby="hc-compare-note">
-                <span className="hcb-range">8 – 15%</span> {t("estimate")}
+                <Tip id="tip-comparison-sponsor" label="8 – 15%">
+                  <strong>{fees.feeTitle}</strong>
+                  {fees.feeBody}
+                </Tip>{" "}
+                {t("estimate")}
                 <small>{t("minimum")}</small>
               </td>
               <td aria-describedby="hc-startup-note">

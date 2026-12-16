@@ -1,3 +1,28 @@
+/* Keep the shared site navigation secondary to HCB on this page. */
+.hcb-landing .navbar-shell > a img {
+  height: 36px !important;
+  filter: saturate(0.65);
+}
+.hcb-landing .navbar-shell :is(.nav-link, .nav-cta) {
+  font-size: 16px !important;
+  color: light-dark(#59616e, #b6becb) !important;
+  opacity: 1 !important;
+}
+.hcb-landing .navbar-shell .nav-cta {
+  background: transparent !important;
+  border: 1px solid currentColor;
+  height: 36px !important;
+  padding-inline: 14px !important;
+}
+.hcb-landing .navbar-shell :is(.nav-link, .nav-cta):is(:hover, :focus-visible) {
+  color: light-dark(#18202c, #fff) !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hcb-landing :focus-visible {
+  outline: 3px solid light-dark(#174fa8, #aacaff);
+  outline-offset: 3px;
+}
 .hcb-landing {
   --page-paper: light-dark(#fdfaf5, #1c1e22);
   --page-line: light-dark(#dcdad5, #3c4047);
@@ -1847,16 +1872,45 @@
 
   /* Funder logos */
   .hcb-proof {
+    position: relative;
     display: flow-root;
     text-align: center;
     color: #fff;
     padding-top: 10px;
   }
   .hcb-proof h2 {
+    max-width: calc(100% - 112px);
     font-size: clamp(26px, 2.85cqw, 42px);
     line-height: 1.1;
     letter-spacing: -0.012em;
     text-wrap: balance;
+  }
+
+  .hcb-motion {
+    position: absolute;
+    right: 4%;
+    top: 8px;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+  }
+  .hcb-motion:hover {
+    background: #ffffff26;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hcb-motion {
+      display: none;
+    }
+    .hcb-proof h2 {
+      max-width: 100%;
+    }
+  }
+  .hcb-proof :focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
   }
   .hcb-logo-strip {
     --gap: clamp(36px, 5cqw, 86px);
@@ -1864,7 +1918,7 @@
     display: flex;
     overflow-x: auto;
     scrollbar-width: none;
-    overscroll-behavior-x: contain;
+    overflow-y: hidden;
     margin-block: clamp(20px, 2.3cqw, 34px);
     scroll-behavior: auto;
     mask-image: linear-gradient(
@@ -1885,7 +1939,7 @@
   }
   .hcb-logo-strip:focus-visible {
     outline: 2px solid white;
-    outline-offset: 4px;
+    outline-offset: -2px;
   }
   .hcb-logos {
     display: flex;
@@ -2477,6 +2531,13 @@
     margin-top: 3px;
   }
 
+  .hcb-kept .hcb-keep-label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 2px;
+  }
   .hcb-kept dd {
     font-weight: 600;
     text-align: right;
@@ -2666,6 +2727,12 @@
   }
 
   /* Comparison */
+  .hcb-compare {
+    --fee-accent: light-dark(#215aba, #9cc2ff);
+  }
+  .hcb-compare .hcb-tip {
+    white-space: nowrap;
+  }
   .hcb-compare table {
     width: 100%;
     table-layout: fixed;

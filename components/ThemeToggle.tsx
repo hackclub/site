@@ -255,8 +255,7 @@ export function ThemeToggle({ variant = "nav" }: { variant?: "nav" | "footer" })
       <button
         type="button"
         onClick={cycle}
-        aria-label={ariaLabel}
-        aria-pressed={mounted ? theme === "dark" : undefined}
+        title={t("toggle")}
         style={{
           display: "inline-flex",
           alignItems: "center",

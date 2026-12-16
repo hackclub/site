@@ -13,9 +13,11 @@
     "aiTitle": "Working on AI safety?",
     "aiBody": "Grant agreements, US payroll, and global contractor payouts.",
     "aiLink": "HCB for AI safety",
-    "audits": "5 clean CPA audits (FY2021 – FY2025)",
+    "audits": "Clean CPA audits (FY2021 – FY2025)",
     "reports": "Audits & Form 990s",
     "guide": "Guide for funders",
+    "pauseLogos": "Pause funder logos",
+    "resumeLogos": "Resume funder logos",
     "funders": "These funders work with HCB."
   },
   "tour": {
@@ -57,7 +59,8 @@
     "intro": "A flat 7% fee. No setup costs or monthly minimums. Covers team cards, accounting, annual audits, Form 990s, and support.",
     "extras": "International transfers and employer-of-record payroll are billed at cost. Outgoing wires under $500 cost $25.",
     "compare": "Compare all three options",
-    "raise": "You raise",
+    "raise": "If you raise",
+    "youKeep": "You keep",
     "presets": "Budget presets",
     "kept": "Estimated funds kept in year one",
     "hcbFee": "7% flat, $0 setup",
@@ -75,7 +78,7 @@
     "overheadBody": "The 20 – 30% estimate covers audits, tax filings, bookkeeping, payroll, banking, insurance, and the time your team spends on administration.",
     "wait": "6 – 12 mo. wait",
     "note": "At {raised} raised, HCB’s fee is {fee} before any wire or payroll charges. The estimate for another fiscal sponsor excludes minimum fees. Negative amounts show costs beyond what you raise.",
-    "summary": "For {raised} raised, HCB leaves {hcb}. Another fiscal sponsor leaves {other}. {minimum} A new nonprofit leaves {nonprofit}."
+    "summary": "If you raise {raised}, you keep an estimated {hcb} with HCB or {other} with another fiscal sponsor in year one. {minimum} With a new nonprofit, you keep {nonprofit}."
   },
   "comparison": {
     "title": "How HCB compares.",

@@ -1,3 +1,9 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { NextIntlClientProvider } from "next-intl";
+import { Hero } from "../app/[locale]/fiscal-sponsorship/_landing/Hero";
+import { Fees } from "../app/[locale]/fiscal-sponsorship/_landing/Fees";
+import { Comparison } from "../app/[locale]/fiscal-sponsorship/_landing/Comparison";
 import { expect, test } from "bun:test";
 import { estimate } from "../app/[locale]/fiscal-sponsorship/_landing/estimate";
 import { routing } from "../i18n/routing";
@@ -39,5 +45,31 @@ test("Every site language has the full landing page, including rich text and cal
   for (const locale of routing.locales) {
     const messages = (await import(`../messages/fiscal-sponsorship/${locale}.json`)).default;
     expect(placeholders(messages)).toEqual(expected);
+  }
+});
+
+test("Visitors can find eligibility and understand the estimates in both sections", () => {
+  const provider = {
+    locale: "en",
+    timeZone: "UTC",
+    messages: {},
+    children: [
+      createElement(Hero, { key: "hero", copy: english.hero }),
+      createElement(Fees, { key: "fees", copy: english.fees }),
+      createElement(Comparison, {
+        key: "comparison",
+        copy: english.comparison,
+        fees: english.fees,
+      }),
+    ],
+  };
+  const html = renderToStaticMarkup(createElement(NextIntlClientProvider, provider));
+  expect(html).toContain('href="#who-can-apply"');
+  expect(html.match(/>You keep</g)).toHaveLength(3);
+  expect(html).toContain("If you raise $100,000, you keep an estimated $93,000");
+  expect(html.split(english.fees.feeTitle)).toHaveLength(3);
+  for (const id of ["tip-sponsor", "tip-comparison-sponsor"]) {
+    expect(html).toContain('aria-describedby="' + id + '"');
+    expect(html.split('id="' + id + '"')).toHaveLength(2);
   }
 });

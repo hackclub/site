@@ -13,9 +13,11 @@
     "aiTitle": "Vous travaillez sur la sécurité de l’IA ?",
     "aiBody": "Conventions de subvention, paie aux États-Unis et règlement des prestataires dans le monde entier.",
     "aiLink": "HCB et la sécurité de l’IA",
-    "audits": "5 audits indépendants sans réserve (exercices 2021 – 2025)",
+    "audits": "Audits indépendants sans réserve (exercices 2021 – 2025)",
     "reports": "Audits et formulaires 990",
     "guide": "Guide des financeurs",
+    "pauseLogos": "Mettre les logos en pause",
+    "resumeLogos": "Relancer les logos",
     "funders": "Ces financeurs travaillent avec HCB."
   },
   "tour": {
@@ -57,7 +59,8 @@
     "intro": "Frais fixes de 7 %. Ni frais de démarrage ni minimum mensuel. Cartes, comptabilité, audits annuels, formulaires 990 et assistance inclus.",
     "extras": "Les virements internationaux et la paie via un employeur tiers sont facturés au coût réel. Les virements sortants de moins de 500 $ coûtent 25 $.",
     "compare": "Comparer les trois options",
-    "raise": "Collecte (USD)",
+    "raise": "Si vous collectez (USD)",
+    "youKeep": "Il vous reste",
     "presets": "Montants proposés",
     "kept": "Estimation des fonds disponibles la première année",
     "hcbFee": "7 % fixes, démarrage gratuit",

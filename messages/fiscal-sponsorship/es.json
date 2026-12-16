@@ -13,9 +13,11 @@
     "aiTitle": "¿Trabajas en seguridad de la IA?",
     "aiBody": "Acuerdos de subvención, nóminas en EE. UU. y pagos a contratistas en todo el mundo.",
     "aiLink": "HCB para la seguridad de la IA",
-    "audits": "5 auditorías independientes sin salvedades (ejercicios 2021 – 2025)",
+    "audits": "Auditorías independientes sin salvedades (ejercicios 2021 – 2025)",
     "reports": "Auditorías y formularios 990",
     "guide": "Guía para financiadores",
+    "pauseLogos": "Pausar los logotipos",
+    "resumeLogos": "Reanudar los logotipos",
     "funders": "Estos financiadores trabajan con HCB."
   },
   "tour": {
@@ -57,7 +59,8 @@
     "intro": "Comisión fija del 7 %. Sin gastos iniciales ni mínimos mensuales. Incluye tarjetas, contabilidad, auditorías anuales, formularios 990 y asistencia.",
     "extras": "Las transferencias internacionales y la nómina a través de un empleador de registro se cobran al costo. Las transferencias bancarias salientes de menos de $500 cuestan $25.",
     "compare": "Comparar las tres opciones",
-    "raise": "Recaudas (USD)",
+    "raise": "Si recaudas (USD)",
+    "youKeep": "Te quedan",
     "presets": "Importes sugeridos",
     "kept": "Fondos disponibles el primer año (estimación)",
     "hcbFee": "7 % fijo, sin costo inicial",

@@ -167,7 +167,7 @@ export function LandingPage({ messages }: { messages: LandingCopy }) {
               <ProductTour copy={messages.tour} />
               <Projects copy={messages.projects} />
               <Fees copy={messages.fees} />
-              <Comparison copy={messages.comparison} />
+              <Comparison copy={messages.comparison} fees={messages.fees} />
               <Questions copy={messages.questions} />
               <About copy={messages.about} />
             </article>
@@ -346,7 +346,7 @@ function Questions({ copy }: { copy: LandingCopy["questions"] }) {
           </p>
         </div>
         <div className="hcb-faq">
-          <details id="hc-fit">
+          <details id="who-can-apply">
             <summary>{t("who")}</summary>
             <div className="hcb-acc-body">
               <p>{t.rich("criteria", { strong: (chunks) => <strong>{chunks}</strong> })}</p>

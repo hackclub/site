@@ -13,9 +13,11 @@
     "aiTitle": "Arbeitet ihr an KI-Sicherheit?",
     "aiBody": "Förderverträge, US-Lohnabrechnung und weltweite Honorare.",
     "aiLink": "HCB für KI-Sicherheit",
-    "audits": "5 unabhängige Prüfungen ohne Beanstandungen (2021 – 2025)",
+    "audits": "Unabhängige Prüfungen ohne Beanstandungen (2021 – 2025)",
     "reports": "Prüfberichte und Formulare 990",
     "guide": "Leitfaden für Förderer",
+    "pauseLogos": "Logos anhalten",
+    "resumeLogos": "Logos weiterlaufen lassen",
     "funders": "Diese Förderer arbeiten mit HCB."
   },
   "tour": {
@@ -57,7 +59,8 @@
     "intro": "Pauschal 7 %. Keine Startkosten oder monatlichen Mindestgebühren. Inklusive Teamkarten, Buchhaltung, Jahresprüfungen, Formularen 990 und Support.",
     "extras": "Auslandsüberweisungen und Löhne über einen externen Arbeitgeber berechnen wir zum Selbstkostenpreis. Ausgehende Banküberweisungen unter 500 $ kosten 25 $.",
     "compare": "Alle drei Optionen vergleichen",
-    "raise": "Einnahmen (USD)",
+    "raise": "Wenn du sammelst (USD)",
+    "youKeep": "Dir bleiben",
     "presets": "Beispielbeträge",
     "kept": "Voraussichtlich verfügbar im ersten Jahr",
     "hcbFee": "7 % pauschal, 0 $ Startkosten",

@@ -13,9 +13,11 @@
     "aiTitle": "Lavori alla sicurezza dell’IA?",
     "aiBody": "Accordi di finanziamento, buste paga negli USA e pagamenti a collaboratori in tutto il mondo.",
     "aiLink": "HCB per la sicurezza dell’IA",
-    "audits": "5 revisioni indipendenti senza rilievi (esercizi 2021 – 2025)",
+    "audits": "Revisioni indipendenti senza rilievi (esercizi 2021 – 2025)",
     "reports": "Revisioni e moduli 990",
     "guide": "Guida per chi finanzia",
+    "pauseLogos": "Ferma i loghi",
+    "resumeLogos": "Riavvia i loghi",
     "funders": "Questi finanziatori collaborano con HCB."
   },
   "tour": {
@@ -57,7 +59,8 @@
     "intro": "Commissione fissa del 7%. Nessun costo iniziale o minimo mensile. Include carte, contabilità, revisioni annuali, moduli 990 e assistenza.",
     "extras": "Addebitiamo al costo i trasferimenti internazionali e la gestione degli stipendi tramite datore di lavoro terzo. I bonifici in uscita sotto i 500 $ costano 25 $.",
     "compare": "Confronta le tre opzioni",
-    "raise": "Fondi raccolti (USD)",
+    "raise": "Se raccogli (USD)",
+    "youKeep": "Ti restano",
     "presets": "Importi predefiniti",
     "kept": "Stima dei fondi disponibili nel primo anno",
     "hcbFee": "7% fisso, avvio gratuito",
