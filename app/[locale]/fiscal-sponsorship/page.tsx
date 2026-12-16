@@ -1,3 +1,4 @@
+import { LandingPage } from "./_landing/LandingPage";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import FiscalSponsorshipPageClient from "./FiscalSponsorshipPageClient";
@@ -21,5 +22,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FiscalSponsorshipPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <FiscalSponsorshipPageClient />;
+  return locale === "en" ? <LandingPage /> : <FiscalSponsorshipPageClient />;
 }
