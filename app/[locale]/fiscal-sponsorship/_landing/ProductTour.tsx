@@ -1,8 +1,7 @@
 "use client";
 import { createTranslator, useLocale } from "next-intl";
 import type { LandingCopy } from "./messages";
-import { useState } from "react";
-import { useDollars } from "./useDollars";
+import { useRef, useState } from "react";
 
 const features = [
   {
@@ -164,54 +163,99 @@ export function ProductTour({ copy }: { copy: LandingCopy["tour"] }) {
 
 // The sample never collects payment details or submits a donation.
 function SampleGift({ copy }: { copy: LandingCopy["tour"] }) {
-  const t = createTranslator({ locale: useLocale(), messages: copy });
-  const money = useDollars();
-  const [frequency, setFrequency] = useState<"once" | "monthly">("once");
-  const [amount, setAmount] = useState(50);
+  const locale = useLocale();
+  const t = createTranslator({ locale, messages: copy });
+  const amountInput = useRef<HTMLInputElement>(null);
+  const money = new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency: "USD",
+    currencyDisplay: "narrowSymbol",
+  });
+  const [monthly, setMonthly] = useState(false);
+  const [amount, setAmount] = useState("50.00");
+  const [coverFees, setCoverFees] = useState(false);
   const [preview, setPreview] = useState(false);
+  const cents = Math.round(Number(amount) * 100);
+  // Reboot covers a 7% fee. Round up to the next cent, as HCB does.
+  const fee = Math.ceil((cents * 7) / 93);
   return (
     <>
-      <img
-        className="hcb-gift-cover"
-        src="/fiscal-sponsorship/reboot-bg.webp"
-        alt={t("coverAlt")}
-      />
+      <fieldset className="hcb-frequency" aria-label={t("frequency")} inert={preview}>
+        <button type="button" aria-pressed={!monthly} onClick={() => setMonthly(false)}>
+          {t("once")}
+        </button>
+        <button type="button" aria-pressed={monthly} onClick={() => setMonthly(true)}>
+          {t("monthly")}
+        </button>
+      </fieldset>
       <div className="hcb-gift-body">
         <div id="hc-gift-options" inert={preview}>
-          <h3>{t("support")}</h3>
-          <p>{t.rich("giftBody", { em: (chunks) => <em>{chunks}</em> })}</p>
-          <fieldset className="hcb-frequency" aria-label={t("frequency")}>
-            {(["once", "monthly"] as const).map((choice) => (
-              <button
-                key={choice}
-                type="button"
-                aria-pressed={frequency === choice}
-                onClick={() => setFrequency(choice)}
-              >
-                {t(choice)}
-              </button>
-            ))}
-          </fieldset>
-          <fieldset className="hcb-gifts" aria-label={t("amount")}>
-            {[10, 25, 50, 100].map((value) => (
-              <button
-                key={value}
-                type="button"
-                aria-pressed={amount === value}
-                onClick={() => setAmount(value)}
-              >
-                {money(value)}
-              </button>
-            ))}
-          </fieldset>
+          <label className="hcb-gift-field">
+            {t("name")}
+            <input type="text" autoComplete="off" placeholder="John Smith" />
+          </label>
+          <label className="hcb-gift-field">
+            {t("email")}
+            <small>{t("emailHint", { monthly: monthly ? "yes" : "no" })}</small>
+            <input type="email" autoComplete="off" placeholder="jsmith@gmail.com" />
+          </label>
+          <label className="hcb-gift-field">
+            {t("message")}
+            <small>{t("note")}</small>
+            <textarea rows={2} placeholder={t("encouragement")} />
+          </label>
+          <label className="hcb-gift-field">
+            {t("amount")}
+            <span className="hcb-gift-amount">
+              <b>$</b>
+              <input
+                ref={amountInput}
+                type="number"
+                min="1"
+                max="999999.99"
+                step="0.01"
+                required
+                value={amount}
+                onChange={(e) => setAmount(e.target.value)}
+                onBlur={(e) => {
+                  if (e.target.validity.valid) setAmount((cents / 100).toFixed(2));
+                }}
+              />
+              {monthly && t("perMonth")}
+            </span>
+          </label>
+          <div className="hcb-gift-row">
+            <label className="hcb-gift-check">
+              <input type="checkbox" />
+              {t("goods")}
+            </label>
+            <details className="hcb-gift-info" name="gift-info">
+              <summary aria-label={t("goodsHint")}></summary>
+              <p>{t("goodsHint")}</p>
+            </details>
+          </div>
+          <div className="hcb-gift-row">
+            <label className="hcb-gift-check">
+              <input
+                type="checkbox"
+                checked={coverFees}
+                onChange={(e) => setCoverFees(e.target.checked)}
+              />
+              {t("coverFees", { fee: money.format(fee / 100) })}
+            </label>
+            <details className="hcb-gift-info" name="gift-info">
+              <summary aria-label={t("feeHint")}></summary>
+              <p>{t("feeHint")}</p>
+            </details>
+          </div>
         </div>
         <div id="hc-gift-receipt" inert={!preview} aria-live="polite">
           <h3>{t("thanks")}</h3>
           <p>{t("sample")}</p>
           <dl>
             <div>
-              <dt id="hc-gift-kind">{t(frequency === "once" ? "onceGift" : "monthlyGift")}</dt>
-              <dd id="hc-gift-total">{money(amount)}</dd>
+              <dt id="hc-gift-kind">{t(monthly ? "monthlyGift" : "onceGift")}</dt>
+              <dd id="hc-gift-total">{money.format((cents + (coverFees ? fee : 0)) / 100)}</dd>
             </div>
             <div>
               <dt>{t("sponsor")}</dt>
@@ -228,12 +272,11 @@ function SampleGift({ copy }: { copy: LandingCopy["tour"] }) {
           className="hcb-preview-gift"
           aria-controls="hc-gift-receipt"
           aria-expanded={preview}
-          onClick={() => setPreview(!preview)}
+          onClick={() => {
+            if (preview || amountInput.current?.reportValidity()) setPreview(!preview);
+          }}
         >
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 21S2 14 2 8.5C2 3 8 1.2 12 6.3 16 1.2 22 3 22 8.5 22 14 12 21 12 21Z" />
-          </svg>
-          <span>{preview ? t("back") : t("preview")}</span>
+          {preview ? t("back") : t("continue")}
         </button>
       </div>
     </>
