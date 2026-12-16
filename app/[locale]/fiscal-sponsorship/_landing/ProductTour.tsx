@@ -1,7 +1,8 @@
 "use client";
 import { createTranslator, useLocale } from "next-intl";
 import type { LandingCopy } from "./messages";
-import { useRef, useState } from "react";
+import { DonationStory } from "./DonationStory";
+import { useState } from "react";
 
 const features = [
   {
@@ -111,6 +112,17 @@ export function ProductTour({ copy }: { copy: LandingCopy["tour"] }) {
                 );
               })}
             </div>
+            <a
+              className="hcb-foot-link hcb-ledger"
+              href="https://hcb.hackclub.com/reboot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("ledger")}
+              <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
+                <use href="#hcb-er" />
+              </svg>
+            </a>
           </div>
           <div>
             <figure className="hcb-demo" data-show={active.id} aria-label={t("label")}>
@@ -129,7 +141,7 @@ export function ProductTour({ copy }: { copy: LandingCopy["tour"] }) {
                 />
               </div>
               <div {...windowProps("donations")}>
-                <SampleGift copy={copy} />
+                <DonationStory copy={copy} />
               </div>
               <div {...windowProps("reimbursements")}>
                 <img
@@ -142,143 +154,10 @@ export function ProductTour({ copy }: { copy: LandingCopy["tour"] }) {
               <span aria-live="polite" id="hc-demo-caption">
                 {t(`${active.id}Caption`)}
               </span>
-              <a
-                className="hcb-foot-link"
-                href="https://hcb.hackclub.com/reboot"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {t("ledger")}
-                <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
-                  <use href="#hcb-er" />
-                </svg>
-              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
-  );
-}
-
-// The sample never collects payment details or submits a donation.
-function SampleGift({ copy }: { copy: LandingCopy["tour"] }) {
-  const locale = useLocale();
-  const t = createTranslator({ locale, messages: copy });
-  const amountInput = useRef<HTMLInputElement>(null);
-  const money = new Intl.NumberFormat(locale, {
-    style: "currency",
-    currency: "USD",
-    currencyDisplay: "narrowSymbol",
-  });
-  const [monthly, setMonthly] = useState(false);
-  const [amount, setAmount] = useState("50.00");
-  const [coverFees, setCoverFees] = useState(false);
-  const [preview, setPreview] = useState(false);
-  const cents = Math.round(Number(amount) * 100);
-  // Reboot covers a 7% fee. Round up to the next cent, as HCB does.
-  const fee = Math.ceil((cents * 7) / 93);
-  return (
-    <>
-      <fieldset className="hcb-frequency" aria-label={t("frequency")} inert={preview}>
-        <button type="button" aria-pressed={!monthly} onClick={() => setMonthly(false)}>
-          {t("once")}
-        </button>
-        <button type="button" aria-pressed={monthly} onClick={() => setMonthly(true)}>
-          {t("monthly")}
-        </button>
-      </fieldset>
-      <div className="hcb-gift-body">
-        <div id="hc-gift-options" inert={preview}>
-          <label className="hcb-gift-field">
-            {t("name")}
-            <input type="text" autoComplete="off" placeholder="John Smith" />
-          </label>
-          <label className="hcb-gift-field">
-            {t("email")}
-            <small>{t("emailHint", { monthly: monthly ? "yes" : "no" })}</small>
-            <input type="email" autoComplete="off" placeholder="jsmith@gmail.com" />
-          </label>
-          <label className="hcb-gift-field">
-            {t("message")}
-            <small>{t("note")}</small>
-            <textarea rows={2} placeholder={t("encouragement")} />
-          </label>
-          <label className="hcb-gift-field">
-            {t("amount")}
-            <span className="hcb-gift-amount">
-              <b>$</b>
-              <input
-                ref={amountInput}
-                type="number"
-                min="1"
-                max="999999.99"
-                step="0.01"
-                required
-                value={amount}
-                onChange={(e) => setAmount(e.target.value)}
-                onBlur={(e) => {
-                  if (e.target.validity.valid) setAmount((cents / 100).toFixed(2));
-                }}
-              />
-              {monthly && t("perMonth")}
-            </span>
-          </label>
-          <div className="hcb-gift-row">
-            <label className="hcb-gift-check">
-              <input type="checkbox" />
-              {t("goods")}
-            </label>
-            <details className="hcb-gift-info" name="gift-info">
-              <summary aria-label={t("goodsHint")}></summary>
-              <p>{t("goodsHint")}</p>
-            </details>
-          </div>
-          <div className="hcb-gift-row">
-            <label className="hcb-gift-check">
-              <input
-                type="checkbox"
-                checked={coverFees}
-                onChange={(e) => setCoverFees(e.target.checked)}
-              />
-              {t("coverFees", { fee: money.format(fee / 100) })}
-            </label>
-            <details className="hcb-gift-info" name="gift-info">
-              <summary aria-label={t("feeHint")}></summary>
-              <p>{t("feeHint")}</p>
-            </details>
-          </div>
-        </div>
-        <div id="hc-gift-receipt" inert={!preview} aria-live="polite">
-          <h3>{t("thanks")}</h3>
-          <p>{t("sample")}</p>
-          <dl>
-            <div>
-              <dt id="hc-gift-kind">{t(monthly ? "monthlyGift" : "onceGift")}</dt>
-              <dd id="hc-gift-total">{money.format((cents + (coverFees ? fee : 0)) / 100)}</dd>
-            </div>
-            <div>
-              <dt>{t("sponsor")}</dt>
-              <dd>The Hack Foundation</dd>
-            </div>
-            <div>
-              <dt>EIN</dt>
-              <dd>81-2908499</dd>
-            </div>
-          </dl>
-        </div>
-        <button
-          type="button"
-          className="hcb-preview-gift"
-          aria-controls="hc-gift-receipt"
-          aria-expanded={preview}
-          onClick={() => {
-            if (preview || amountInput.current?.reportValidity()) setPreview(!preview);
-          }}
-        >
-          {preview ? t("back") : t("continue")}
-        </button>
-      </div>
-    </>
   );
 }

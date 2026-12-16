@@ -3,6 +3,7 @@ import type { LandingCopy } from "./messages";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Hero } from "./Hero";
+import { SectionNav } from "./SectionNav";
 import { ProductTour } from "./ProductTour";
 import { Fees } from "./Fees";
 import { Comparison } from "./Comparison";
@@ -13,7 +14,7 @@ export function LandingPage({ messages }: { messages: LandingCopy }) {
     <>
       <div className="hcb-landing">
         <Navbar />
-        <nav className="hcb-subnav" aria-label={t("sections")}>
+        <SectionNav label={t("sections")}>
           <div className="hcb-subnav-in">
             <a className="hcb-sub-brand" href="#apply">
               <img src="/fiscal-sponsorship/hcb.svg" alt="" />
@@ -108,7 +109,7 @@ export function LandingPage({ messages }: { messages: LandingCopy }) {
               </a>
             </div>
           </div>
-        </nav>
+        </SectionNav>
         <main id="main" tabIndex={-1}>
           <div id="hcb-landing-content">
             <article aria-label={t("label")}>
