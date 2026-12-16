@@ -1874,6 +1874,15 @@
       transparent
     );
   }
+  /* Center the opening logo before hydration. JS releases the snap for panning. */
+  @media (scripting: enabled) {
+    .hcb-logo-strip {
+      scroll-snap-type: x mandatory;
+    }
+    .hcb-logos:first-child [data-mark="coefficient"] {
+      scroll-snap-align: center;
+    }
+  }
   .hcb-logo-strip:focus-visible {
     outline: 2px solid white;
     outline-offset: 4px;

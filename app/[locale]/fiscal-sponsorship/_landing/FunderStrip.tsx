@@ -23,39 +23,38 @@ export function FunderStrip({ title }: { title: string }) {
     const row = viewport.querySelector("ul")!;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     let visible = false,
-      centered = false,
       hovering = false,
       touching = false;
     let frame = 0,
       previous = 0,
       position = 0,
       period = 0,
-      delay = 2000;
+      speed = 0;
     let timer: number | undefined;
+    // Release the initial CSS snap for free scrolling, including on touch and keyboard.
+    const box = row.getBoundingClientRect();
+    const mark = row.querySelector('[data-mark="coefficient"]')!.getBoundingClientRect();
+    const start = mark.left - box.left + (mark.width - viewport.clientWidth) / 2;
+    viewport.style.scrollSnapType = "none";
+    viewport.scrollLeft = start < 0 && !reduced.matches ? start + box.width : start;
+
     function tick(now: number) {
       const elapsed = previous ? Math.min(now - previous, 64) : 0;
       previous = now;
-      if (delay > 0) delay -= elapsed;
-      else {
-        position = (position + (35 * elapsed) / 1000) % period;
-        viewport.scrollLeft = position;
-      }
+      // Ease up to 35 px/s on first view and after each pause.
+      speed = Math.min(1, speed + elapsed / 700);
+      position = (position + (35 * speed * elapsed) / 1000) % period;
+      viewport.scrollLeft = position;
       frame = requestAnimationFrame(tick);
     }
     function sync() {
       cancelAnimationFrame(frame);
       if (!visible) return;
-      const box = row.getBoundingClientRect();
-      period = box.width;
+      period = row.getBoundingClientRect().width;
       if (!period) return;
-      if (!centered) {
-        const mark = row.querySelector('[data-mark="coefficient"]')!.getBoundingClientRect();
-        const start = mark.left - box.left + (mark.width - viewport.clientWidth) / 2;
-        viewport.scrollLeft = start < 0 && !reduced.matches ? start + period : start;
-        centered = true;
-      }
       if (reduced.matches || hovering || touching || viewport.matches(":focus-visible")) return;
       previous = 0;
+      speed = 0;
       position = viewport.scrollLeft;
       frame = requestAnimationFrame(tick);
     }
