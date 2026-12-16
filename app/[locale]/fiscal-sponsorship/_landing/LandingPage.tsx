@@ -1,3 +1,5 @@
+import { createTranslator, useLocale } from "next-intl";
+import type { LandingCopy } from "./messages";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Hero } from "./Hero";
@@ -5,29 +7,30 @@ import { ProductTour } from "./ProductTour";
 import { Fees } from "./Fees";
 import { Comparison } from "./Comparison";
 import "./landing.css";
-export function LandingPage() {
+export function LandingPage({ messages }: { messages: LandingCopy }) {
+  const t = createTranslator({ locale: useLocale(), messages: messages.nav });
   return (
     <>
       <div className="hcb-landing">
         <Navbar />
-        <nav className="hcb-subnav" aria-label="HCB sections">
+        <nav className="hcb-subnav" aria-label={t("sections")}>
           <div className="hcb-subnav-in">
             <a className="hcb-sub-brand" href="#apply">
               <img src="/fiscal-sponsorship/hcb.svg" alt="" />
               <span className="hcb-sub-word">HCB</span>
-              <span className="hcb-sub-crumb">Fiscal sponsorship</span>
+              <span className="hcb-sub-crumb">{t("crumb")}</span>
             </a>
             <div className="hcb-sub-links">
-              <a href="#how-it-works">How it works</a>
-              <a href="#organizations">Projects</a>
-              <a href="#fees">Pricing</a>
-              <a href="#comparison">Compare</a>
+              <a href="#how-it-works">{t("how")}</a>
+              <a href="#organizations">{t("projects")}</a>
+              <a href="#fees">{t("pricing")}</a>
+              <a href="#comparison">{t("compare")}</a>
               <a
                 href="https://hcb.hackclub.com/for/funders"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                For funders
+                {t("funders")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -45,7 +48,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                For AI safety
+                {t("ai")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -65,7 +68,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                AI safety
+                {t("aiShort")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -83,7 +86,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Apply
+                {t("apply")}
               </a>
               <a
                 className="hcb-sub-signin"
@@ -91,7 +94,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Sign in
+                {t("signIn")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -108,7 +111,7 @@ export function LandingPage() {
         </nav>
         <main id="main" tabIndex={-1}>
           <div id="hcb-landing-content">
-            <article aria-label="HCB fiscal sponsorship">
+            <article aria-label={t("label")}>
               <svg
                 width="0"
                 height="0"
@@ -160,13 +163,13 @@ export function LandingPage() {
                   </symbol>
                 </defs>
               </svg>
-              <Hero />
-              <ProductTour />
-              <Projects />
-              <Fees />
-              <Comparison />
-              <Questions />
-              <About />
+              <Hero copy={messages.hero} />
+              <ProductTour copy={messages.tour} />
+              <Projects copy={messages.projects} />
+              <Fees copy={messages.fees} />
+              <Comparison copy={messages.comparison} />
+              <Questions copy={messages.questions} />
+              <About copy={messages.about} />
             </article>
           </div>
         </main>
@@ -176,17 +179,15 @@ export function LandingPage() {
   );
 }
 
-function Projects() {
+function Projects({ copy }: { copy: LandingCopy["projects"] }) {
+  const t = createTranslator({ locale: useLocale(), messages: copy });
   return (
     <section className="hcb-projects" id="organizations">
       <div className="hcb-wrap">
         <div className="hcb-project-head">
           <div>
-            <h2 className="hcb-title">Funded on HCB.</h2>
-            <p className="hcb-prose">
-              Projects on HCB raise over $40 million a year, with single grants as large as $5
-              million.
-            </p>
+            <h2 className="hcb-title">{t("title")}</h2>
+            <p className="hcb-prose">{t("intro")}</p>
           </div>
           <a
             className="hcb-foot-link hcb-directory"
@@ -194,7 +195,7 @@ function Projects() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Browse all projects
+            {t("browse")}
             <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-rt" />
             </svg>
@@ -208,23 +209,17 @@ function Projects() {
             rel="noopener noreferrer"
           >
             <div className="hcb-tile-photo">
-              <img
-                src="/fiscal-sponsorship/reboot-bg.webp"
-                alt="Printed copies of Kernel magazine"
-              />
+              <img src="/fiscal-sponsorship/reboot-bg.webp" alt={t("coverAlt")} />
             </div>
             <div>
-              <span className="hcb-badge">$400K+ raised on HCB</span>
+              <span className="hcb-badge">{t("raised")}</span>
               <h3 className="hcb-tile-name">
                 Reboot
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </h3>
-              <p className="hcb-tile-sub">
-                Backed by Ford Foundation and Omidyar Network. Writers and technologists publishing{" "}
-                <i>Kernel</i> magazine.
-              </p>
+              <p className="hcb-tile-sub">{t.rich("reboot", { i: (chunks) => <i>{chunks}</i> })}</p>
             </div>
           </a>
           <a
@@ -236,21 +231,19 @@ function Projects() {
             <div className="hcb-tile-photo">
               <img
                 src="/fiscal-sponsorship/ai-security-forum-bg.webp"
-                alt="A panel at the DC AI Security Forum"
+                alt={t("panelAlt")}
                 loading="lazy"
               />
             </div>
             <div>
-              <span className="hcb-badge">Foundation-funded</span>
+              <span className="hcb-badge">{t("foundation")}</span>
               <h3 className="hcb-tile-name">
                 AI Security Forum
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </h3>
-              <p className="hcb-tile-sub">
-                Researchers and security experts convene to protect advanced AI models.
-              </p>
+              <p className="hcb-tile-sub">{t("forum")}</p>
             </div>
           </a>
           <a
@@ -262,50 +255,43 @@ function Projects() {
             <div className="hcb-tile-photo">
               <img
                 src="/fiscal-sponsorship/green-mountain-robotics-bg.webp"
-                alt="Team 9101’s robot on the field"
+                alt={t("robotAlt")}
                 loading="lazy"
               />
             </div>
             <div>
-              <span className="hcb-badge">Grant &amp; donor funded</span>
+              <span className="hcb-badge">{t("donors")}</span>
               <h3 className="hcb-tile-name">
                 Green Mountain Robotics
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </h3>
-              <p className="hcb-tile-sub">
-                Vermont high school students raise community grants and build robots for FIRST
-                competitions.
-              </p>
+              <p className="hcb-tile-sub">{t("robotics")}</p>
             </div>
           </a>
         </div>
         <div className="hcb-quotes">
           <figure className="hcb-quote">
-            <blockquote>
-              “HCB’s platform has made it possible to scale Reboot’s team and operations in a way
-              that would be otherwise impossible. The platform is extremely transparent and easy to
-              use; and the team is incredibly kind and responsive.”
-            </blockquote>
+            <blockquote>{t("jasmine")}</blockquote>
             <figcaption>
               <img alt="" src="/fiscal-sponsorship/quotes/jasmine-sun.webp" />
               <div>
                 <strong>Jasmine Sun</strong>
-                <span className="hcb-raised">$400K+ raised on HCB</span>Co-founder of{" "}
-                <a href="https://joinreboot.org/" target="_blank" rel="noopener noreferrer">
-                  Reboot
-                </a>{" "}
+                <span className="hcb-raised">{t("raised")}</span>
+                {t.rich("founder", {
+                  project: (chunks) => (
+                    <a href="https://joinreboot.org/" target="_blank" rel="noopener noreferrer">
+                      {chunks}
+                    </a>
+                  ),
+                })}{" "}
                 <span>(Ford, Omidyar)</span>
               </div>
             </figcaption>
           </figure>
           <figure className="hcb-quote">
-            <blockquote>
-              “HCB has been an excellent fiscal sponsor that we now routinely suggest to others.
-              Their platform, and especially their amazingly, weirdly speedy team, has made our work
-              a breeze.”
-            </blockquote>
+            <blockquote>{t("richard")}</blockquote>
             <figcaption>
               <img
                 alt=""
@@ -315,10 +301,14 @@ function Projects() {
               />
               <div>
                 <strong>Richard Littauer</strong>
-                <span className="hcb-raised">$1.1M+ raised on HCB</span>Co-organizer of{" "}
-                <a href="https://curioss.org/" target="_blank" rel="noopener noreferrer">
-                  CURIOSS
-                </a>{" "}
+                <span className="hcb-raised">{t("curiossRaised")}</span>
+                {t.rich("organizer", {
+                  project: (chunks) => (
+                    <a href="https://curioss.org/" target="_blank" rel="noopener noreferrer">
+                      {chunks}
+                    </a>
+                  ),
+                })}{" "}
                 <span>(Alfred P. Sloan Foundation)</span>
               </div>
             </figcaption>
@@ -329,14 +319,15 @@ function Projects() {
   );
 }
 
-function Questions() {
+function Questions({ copy }: { copy: LandingCopy["questions"] }) {
+  const t = createTranslator({ locale: useLocale(), messages: copy });
   return (
     <section className="hcb-questions" id="questions">
       <div className="hcb-wrap hcb-enquiries">
         <div>
-          <h2 className="hcb-title">Questions?</h2>
+          <h2 className="hcb-title">{t("title")}</h2>
           <p className="hcb-prose hcb-contacts">
-            Talk to our team on weekdays.
+            {t("contact")}
             <br /> <a href="mailto:hcb@hackclub.com">hcb@hackclub.com</a>
             <br /> <a href="tel:+18442372290">+1 (844) 237-2290</a>
           </p>
@@ -347,7 +338,7 @@ function Questions() {
               rel="noopener noreferrer"
               href="https://hcb.hackclub.com/for/ai-safety"
             >
-              HCB for AI safety teams
+              {t("ai")}
               <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                 <use href="#hcb-er" />
               </svg>
@@ -356,22 +347,13 @@ function Questions() {
         </div>
         <div className="hcb-faq">
           <details id="hc-fit">
-            <summary>Who can apply?</summary>
+            <summary>{t("who")}</summary>
             <div className="hcb-acc-body">
-              <p>
-                Your charitable project only needs to meet <strong>one</strong> of these criteria.
-              </p>
+              <p>{t.rich("criteria", { strong: (chunks) => <strong>{chunks}</strong> })}</p>
               <ul>
-                <li>
-                  Your annual budget is <strong>$50,000 or more</strong>.
-                </li>
-                <li>
-                  A <strong>partner funder</strong> introduced you to HCB.
-                </li>
-                <li>
-                  Teens or college students lead your project, or it serves young people. You can
-                  apply <strong>at any budget</strong>.
-                </li>
+                <li>{t.rich("budget", { strong: (chunks) => <strong>{chunks}</strong> })}</li>
+                <li>{t.rich("intro", { strong: (chunks) => <strong>{chunks}</strong> })}</li>
+                <li>{t.rich("youth", { strong: (chunks) => <strong>{chunks}</strong> })}</li>
               </ul>
               <p>
                 <a
@@ -379,87 +361,90 @@ function Questions() {
                   rel="noopener noreferrer"
                   href="https://hcb.hackclub.com/applications/new"
                 >
-                  See the application
+                  {t("application")}
                 </a>
               </p>
             </div>
           </details>
           <details>
-            <summary>Do we need our own nonprofit?</summary>
+            <summary>{t("nonprofit")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t("nonprofitBody")}</p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("grants")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t("grantsBody")}</p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("ready")}</summary>
             <div className="hcb-acc-body">
               <p>
-                No. Your project becomes part of The Hack Foundation, a 501(c)(3) nonprofit. This
-                arrangement is called Model A fiscal sponsorship. You lead the project, and we
-                handle bookkeeping and report its finances on our annual Form 990.
+                {t.rich("readyBody", {
+                  email: (chunks) => <a href="mailto:hcb@hackclub.com">{chunks}</a>,
+                })}
               </p>
             </div>
           </details>
           <details>
-            <summary>Does HCB give out grants?</summary>
+            <summary>{t("review")}</summary>
             <div className="hcb-acc-body">
               <p>
-                No. You find the funders and apply for grants. As your fiscal sponsor, The Hack
-                Foundation signs grant agreements and receives the funds on your project’s behalf.
+                {t.rich("reviewBody", {
+                  audits: (chunks) => (
+                    <a
+                      href="https://the.hackfoundation.org/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {chunks}
+                    </a>
+                  ),
+                  guide: (chunks) => (
+                    <a
+                      href="https://hcb.hackclub.com/for/funders"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {chunks}
+                    </a>
+                  ),
+                })}
               </p>
             </div>
           </details>
           <details>
-            <summary>What if our funder is ready to pay?</summary>
+            <summary>{t("spend")}</summary>
             <div className="hcb-acc-body">
-              <p>
-                Email <a href="mailto:hcb@hackclub.com">hcb@hackclub.com</a> with the funder’s name,
-                grant amount, and payment timeline. If you have a draft agreement, include it so we
-                can review the terms and coordinate payment with your funder.
-              </p>
+              <p>{t("spendBody")}</p>
             </div>
           </details>
           <details>
-            <summary>Can our funder review your finances?</summary>
+            <summary>{t("public")}</summary>
             <div className="hcb-acc-body">
               <p>
-                Yes. Share The Hack Foundation’s{" "}
-                <a href="https://the.hackfoundation.org/" target="_blank" rel="noopener noreferrer">
-                  five consecutive clean audits and Form 990s
-                </a>
-                , or send your grantmaker our{" "}
-                <a
-                  href="https://hcb.hackclub.com/for/funders"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  guide for funders
-                </a>
-                .
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>Who decides how we spend the money?</summary>
-            <div className="hcb-acc-body">
-              <p>
-                You set the budget and decide what your project needs. The Hack Foundation checks
-                that expenses support your charitable mission and follow the terms of each grant.
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>Can we make our spending public?</summary>
-            <div className="hcb-acc-body">
-              <p>
-                Yes. Turn on Transparency Mode to publish a live ledger donors and funders can
-                inspect anytime. See{" "}
-                <a href="https://hcb.hackclub.com/reboot" target="_blank" rel="noopener noreferrer">
-                  Reboot’s public ledger
-                </a>
-                , or build custom tools with the{" "}
-                <a
-                  href="https://hcb.hackclub.com/docs/api/v3"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  HCB API
-                </a>
-                .
+                {t.rich("publicBody", {
+                  ledger: (chunks) => (
+                    <a
+                      href="https://hcb.hackclub.com/reboot"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {chunks}
+                    </a>
+                  ),
+                  api: (chunks) => (
+                    <a
+                      href="https://hcb.hackclub.com/docs/api/v3"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {chunks}
+                    </a>
+                  ),
+                })}
               </p>
             </div>
           </details>
@@ -469,17 +454,15 @@ function Questions() {
   );
 }
 
-function About() {
+function About({ copy }: { copy: LandingCopy["about"] }) {
+  const t = createTranslator({ locale: useLocale(), messages: copy });
   return (
     <>
       <section className="hcb-about">
         <div className="hcb-wrap">
           <div className="hcb-about-inner">
             <div className="hcb-paperpic hcb-taped hcb-image-story">
-              <img
-                src="/assets/hero_photo9.webp"
-                alt="Teenagers gathered around a long worktable at a Hack Club event"
-              />
+              <img src="/assets/hero_photo9.webp" alt={t("photoAlt")} />
               <svg className="hcb-tag" aria-hidden="true" viewBox="0 0 155 59">
                 <rect
                   x="2"
@@ -502,26 +485,22 @@ function About() {
                 <text
                   x="60"
                   y="35"
+                  textLength="80"
+                  lengthAdjust="spacingAndGlyphs"
                   style={{ font: "700 15px var(--font-phantom)", letterSpacing: "-.45px" }}
                   fill="white"
                 >
-                  Open source
+                  {t("source")}
                 </text>
               </svg>
             </div>
             <div className="hcb-summary">
-              <h2 className="hcb-title">Run by The Hack Foundation.</h2>
-              <p className="hcb-prose">
-                HCB is operated by The Hack Foundation (EIN 81-2908499), a 501(c)(3) public charity
-                with five consecutive clean CPA audits.
-              </p>
-              <p className="hcb-prose">
-                Started at Hack Club in 2018, the same open-source platform now powers
-                multi-million-dollar research groups, publications, and student teams.
-              </p>
+              <h2 className="hcb-title">{t("title")}</h2>
+              <p className="hcb-prose">{t("foundation")}</p>
+              <p className="hcb-prose">{t("history")}</p>
               <div className="hcb-About-actions">
                 <a className="hcb-foot-link" href="/" target="_blank" rel="noopener noreferrer">
-                  Meet Hack Club
+                  {t("meet")}
                   <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                     <use href="#hcb-er" />
                   </svg>
@@ -532,7 +511,7 @@ function About() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  HCB on GitHub
+                  {t("github")}
                   <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                     <use href="#hcb-er" />
                   </svg>
@@ -542,16 +521,13 @@ function About() {
           </div>
         </div>
       </section>
-      <section className="hcb-closing" aria-label="Apply for fiscal sponsorship">
+      <section className="hcb-closing" aria-label={t("label")}>
         <div className="hcb-wrap">
           <div className="hcb-closing-inner">
             <h2 className="hcb-title">
-              <span>Apply before your</span> <span>next grant deadline.</span>
+              {t.rich("deadline", { line: (chunks) => <span>{chunks}</span> })}
             </h2>
-            <p className="hcb-prose hcb-closing-sub">
-              Tell us what you’re building and who’s funding it. We’ll help you get ready to accept
-              grants.
-            </p>
+            <p className="hcb-prose hcb-closing-sub">{t("tell")}</p>
             <div className="hcb-closing-actions">
               <a
                 className="hcb-btn"
@@ -559,7 +535,7 @@ function About() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Apply now
+                {t("apply")}
                 <svg viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-rt" />
                 </svg>
@@ -570,25 +546,25 @@ function About() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                For AI safety
+                {t("ai")}
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </a>
             </div>
-            <nav className="hcb-closing-links" aria-label="More from HCB">
+            <nav className="hcb-closing-links" aria-label={t("more")}>
               <a
                 href="https://hcb.hackclub.com/for/funders"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                For funders
+                {t("funders")}
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </a>
               <a href="/fiscal-sponsorship/open-source" target="_blank" rel="noopener noreferrer">
-                Open source
+                {t("source")}
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
@@ -598,21 +574,19 @@ function About() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                HCB API
+                {t("api")}
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </a>
               <a href="https://hcb.hackclub.com/" target="_blank" rel="noopener noreferrer">
-                Sign in
+                {t("signIn")}
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </a>
             </nav>
-            <p className="hcb-closing-legal">
-              HCB Visa® Commercial cards are powered by Stripe and issued by Celtic Bank.
-            </p>
+            <p className="hcb-closing-legal">{t("legal")}</p>
           </div>
         </div>
       </section>

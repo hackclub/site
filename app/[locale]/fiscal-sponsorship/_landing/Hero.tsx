@@ -1,4 +1,6 @@
 "use client";
+import { createTranslator, useLocale } from "next-intl";
+import type { LandingCopy } from "./messages";
 import { useEffect, useRef, type PointerEvent } from "react";
 import { useReferral } from "../useReferral";
 import { FunderStrip } from "./FunderStrip";
@@ -8,7 +10,8 @@ function openEligibility() {
   if (fit) fit.open = true;
 }
 
-export function Hero() {
+export function Hero({ copy }: { copy: LandingCopy["hero"] }) {
+  const t = createTranslator({ locale: useLocale(), messages: copy });
   const referral = useReferral();
   const timer = useRef<number | undefined>(undefined);
   useEffect(() => {
@@ -40,21 +43,18 @@ export function Hero() {
   }
 
   return (
-    <section className="hcb-hero" id="apply" aria-label="Fiscal sponsorship by Hack Club">
+    <section className="hcb-hero" id="apply" aria-label={t("label")}>
       <div className="hcb-hero-in">
         <div className="hcb-heading">
           {referral && (
             <p className="hcb-referral">
-              <strong>Referred by</strong> {referral}
+              <strong>{t("referrer")}</strong> {referral}
             </p>
           )}
           <h1>
-            <span>Raise more through</span> <span>fiscal sponsorship</span>
+            <span>{t("line1")}</span> <span>{t("line2")}</span>
           </h1>
-          <p className="hcb-lead">
-            With HCB, you can accept grants and donations without starting your own 501(c)(3)
-            nonprofit.
-          </p>
+          <p className="hcb-lead">{t("lead")}</p>
           <div className="hcb-act">
             <a
               className="hcb-btn"
@@ -62,23 +62,23 @@ export function Hero() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Apply now
+              {t("apply")}
               <svg viewBox="0 0 16 16" aria-hidden="true">
                 <use href="#hcb-rt" />
               </svg>
             </a>
             <a className="hcb-link" href="#comparison">
-              Compare options
+              {t("compare")}
               <svg className="hcb-arrow" viewBox="0 0 24 24" aria-hidden="true">
                 <use href="#hcb-arrow-down" />
               </svg>
             </a>
           </div>
           <div className="hcb-quick">
-            <a href="#fees">See pricing</a>
+            <a href="#fees">{t("pricing")}</a>
             <span aria-hidden="true">·</span>
             <a href="#hc-fit" onClick={openEligibility}>
-              Who can apply?
+              {t("eligibility")}
             </a>
           </div>
         </div>
@@ -88,7 +88,7 @@ export function Hero() {
               <img src="/fiscal-sponsorship/emburse-chip.svg" alt="" />
               <span>•••• •••• •••• 2018</span>
               <strong>
-                HACK CLUB <small>ACTIVE</small>
+                HACK CLUB <small>{t("active")}</small>
               </strong>
             </div>
           </div>
@@ -109,7 +109,7 @@ export function Hero() {
           </div>
         </div>
       </div>
-      <FunderStrip />
+      <FunderStrip title={t("funders")} />
       <a
         className="hcb-guide hcb-wrap"
         href="https://hcb.hackclub.com/for/ai-safety"
@@ -143,25 +143,25 @@ export function Hero() {
           <ellipse cx="40" cy="40" rx="16" ry="35" transform="rotate(169.41 40 40)" />
         </svg>
         <div className="hcb-guide-copy">
-          <h2>Working on AI safety?</h2>
-          <p>Grant agreements, US payroll, and global contractor payouts.</p>
+          <h2>{t("aiTitle")}</h2>
+          <p>{t("aiBody")}</p>
         </div>
         <span className="hcb-guide-cta">
-          HCB for AI safety
+          {t("aiLink")}
           <svg viewBox="0 0 16 16" aria-hidden="true">
             <use href="#hcb-er" />
           </svg>
         </span>
       </a>
       <div className="hcb-audits hcb-wrap">
-        <strong>5 clean CPA audits (FY2021 – FY2025)</strong>
+        <strong>{t("audits")}</strong>
         <a
           className="hcb-foot-link"
           href="https://the.hackfoundation.org/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Audits &amp; Form 990s
+          {t("reports")}
           <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
             <use href="#hcb-er" />
           </svg>
@@ -172,7 +172,7 @@ export function Hero() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Guide for funders
+          {t("guide")}
           <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
             <use href="#hcb-er" />
           </svg>

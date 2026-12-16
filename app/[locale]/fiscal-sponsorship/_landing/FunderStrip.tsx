@@ -16,7 +16,7 @@ const marks = [
   "omidyar",
 ] as const;
 
-export function FunderStrip() {
+export function FunderStrip({ title }: { title: string }) {
   const strip = useRef<HTMLElement>(null);
   useEffect(() => {
     const viewport = strip.current!;
@@ -120,7 +120,7 @@ export function FunderStrip() {
   return (
     <section className="hcb-proof" id="funder-ready" aria-labelledby="hc-proof-title">
       <h2 className="hcb-wrap" id="hc-proof-title">
-        These funders work with HCB.
+        {title}
       </h2>
       {/* The scrolling row must be keyboard reachable so focus pauses motion and arrow keys can pan. */}
       <section

@@ -221,6 +221,32 @@
     gap: 14px;
   }
 }
+/* Allow for longer navigation labels in translation. */
+@media (max-width: 1300px) {
+  .hcb-subnav:not(:lang(en)) .hcb-sub-crumb {
+    display: none;
+  }
+  .hcb-subnav:not(:lang(en)) .hcb-sub-links {
+    gap: 14px;
+  }
+}
+@media (max-width: 999px) {
+  .hcb-subnav:not(:lang(en)) .hcb-sub-links {
+    display: none;
+  }
+}
+@media (min-width: 450px) and (max-width: 999px) {
+  .hcb-subnav:not(:lang(en)) .hcb-sub-mob-ai {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+}
+@media (max-width: 449px) {
+  .hcb-subnav:not(:lang(en)) .hcb-sub-mob-ai {
+    display: none;
+  }
+}
 /* ── Smooth, calm accordions, crossfades & disclosure icons ──────── */
 #hcb-landing-content .hcb-choice button {
   position: relative;
@@ -1686,6 +1712,17 @@
     line-height: 0.99;
     letter-spacing: -0.012em;
   }
+  .hcb-heading h1:is(:lang(az), :lang(ru)) {
+    font-size: min(4.35cqw, 67px);
+  }
+  .hcb-heading h1:lang(hi) {
+    line-height: 1.18;
+  }
+  @container hcb-page (min-width:696px) {
+    .hcb-heading .hcb-act {
+      max-width: 53cqw;
+    }
+  }
   .hcb-heading h1 > span {
     display: block;
     white-space: nowrap;
@@ -1734,6 +1771,9 @@
   @container hcb-page (max-width:695px) {
     .hcb-heading {
       padding: calc(32cqw + 22px) 20px 48px;
+    }
+    .hcb-heading h1:is(:lang(az), :lang(ru)) {
+      font-size: min(7.9cqw, 53px);
     }
     .hcb-heading h1 {
       font-size: min(9.6cqw, 64px);
@@ -2427,9 +2467,7 @@
     font-weight: 400;
     margin-top: 3px;
   }
-  .hcb-kept small .hcb-nowrap {
-    white-space: nowrap;
-  }
+
   .hcb-kept dd {
     font-weight: 600;
     text-align: right;
@@ -2449,6 +2487,7 @@
     display: inline-block;
   }
   .hcb-kept dd small {
+    max-width: 16em;
     white-space: normal;
     font-family: var(--font-phantom);
   }
@@ -2591,7 +2630,7 @@
       margin-top: 20px;
     }
   }
-  @container results (max-width:410px) {
+  @container results (max-width:460px) {
     .hcb-kept > div {
       grid-template-columns: minmax(0, 1fr);
       gap: 8px;
@@ -2639,6 +2678,7 @@
     width: 23%;
   }
   .hcb-compare :is(th, td) {
+    overflow-wrap: anywhere;
     padding: 15px 12px;
     text-align: center;
     vertical-align: middle;
@@ -2646,6 +2686,7 @@
     text-wrap: pretty;
   }
   .hcb-compare th:first-child {
+    hyphens: auto;
     padding-left: 0;
     text-align: left;
   }

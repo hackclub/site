@@ -1,49 +1,52 @@
 "use client";
+import { createTranslator, useLocale } from "next-intl";
+import type { LandingCopy } from "./messages";
 import { useState, type CSSProperties } from "react";
 import { estimate } from "./estimate";
 import { Tip } from "./Tip";
-const dollars = new Intl.NumberFormat("en-US", {
-  style: "currency",
-  currency: "USD",
-  maximumFractionDigits: 0,
-});
-const money = (amount: number) => (amount < 0 ? "−" : "") + dollars.format(Math.abs(amount));
+import { useDollars } from "./useDollars";
+
 function Amount({ value }: { value: number }) {
+  const money = useDollars();
   return value < 0 ? <span className="is-neg">{money(value)}</span> : money(value);
 }
-function AmountRange({ values: [low, high] }: { values: readonly [number, number] }) {
+function AmountRange({
+  values: [low, high],
+  separator,
+}: {
+  values: readonly [number, number];
+  separator: string;
+}) {
   if (low === high) return <Amount value={low} />;
   return (
     <>
       <Amount value={low} />
-      {low < 0 ? " to " : " – "}
+      {low < 0 ? " " + separator + " " : " – "}
       <Amount value={high} />
     </>
   );
 }
 
-export function Fees() {
+export function Fees({ copy }: { copy: LandingCopy["fees"] }) {
+  const t = createTranslator({ locale: useLocale(), messages: copy });
   const [raised, setRaised] = useState(100000);
   const result = estimate(raised);
-  const minimum = raised === 0 ? "A minimum fee may apply even at $0." : "A minimum fee may apply.";
-
+  const money = useDollars();
+  function range([low, high]: readonly [number, number]) {
+    return low === high ? money(low) : [money(low), t("to"), money(high)].join(" ");
+  }
+  const minimum = t(raised === 0 ? "zeroMinimum" : "minimum");
   return (
     <section id="fees" className="hcb-fees">
       <div className="hcb-wrap hcb-fee-grid">
         <div className="hcb-fee-intro">
           <h2 className="hcb-title">
-            Keep more of <span>what you raise.</span>
+            {t.rich("title", { line: (chunks) => <span>{chunks}</span> })}
           </h2>
-          <p className="hcb-prose">
-            A flat 7% fee. No setup costs or monthly minimums. Covers team cards, accounting, annual
-            audits, Form 990s, and support.
-          </p>
-          <p className="hcb-notice">
-            International transfers and employer-of-record payroll are billed at cost. Outgoing
-            wires under $500 cost $25.
-          </p>
+          <p className="hcb-prose">{t("intro")}</p>
+          <p className="hcb-notice">{t("extras")}</p>
           <a className="hcb-compare-link" href="#comparison">
-            Compare all three options
+            {t("compare")}
             <svg className="hcb-arrow" viewBox="0 0 24 24" aria-hidden="true">
               <use href="#hcb-arrow-down" />
             </svg>
@@ -51,7 +54,7 @@ export function Fees() {
         </div>
         <fieldset className="hcb-calculator" aria-labelledby="hc-kept-title">
           <div className="hcb-amount">
-            <label htmlFor="hc-budget">You raise</label>
+            <label htmlFor="hc-budget">{t("raise")}</label>
             <strong id="hc-raised">{money(raised)}</strong>
           </div>
           <input
@@ -65,11 +68,12 @@ export function Fees() {
             aria-valuetext={money(raised)}
             style={{ "--progress": raised / 10000 + "%" } as CSSProperties}
           />
-          <fieldset className="hcb-presets" aria-label="Budget presets">
+          <fieldset className="hcb-presets" aria-label={t("presets")}>
             {[50000, 100000, 250000, 500000, 1000000].map((value) => (
               <button
                 key={value}
                 type="button"
+                aria-label={money(value)}
                 aria-pressed={value === raised}
                 onClick={() => setRaised(value)}
               >
@@ -77,29 +81,28 @@ export function Fees() {
               </button>
             ))}
           </fieldset>
-          <h3 id="hc-kept-title">Estimated funds kept in year one</h3>
+          <h3 id="hc-kept-title">{t("kept")}</h3>
           <dl className="hcb-kept">
             <div className="is-hcb">
               <dt>
-                HCB<small>7% flat, $0 setup</small>
+                HCB<small>{t("hcbFee")}</small>
               </dt>
               <dd id="hc-net">{money(result.hcb)}</dd>
             </div>
             <div>
               <dt>
-                Another fiscal sponsor
+                {t("other")}
                 <small>
-                  <Tip id="tip-sponsor" label="8 – 15% fee">
-                    <strong>How we estimate fiscal sponsor fees</strong>We use the ranges from
-                    Social Impact Commons (8 – 12%) and Northeastern Law (10 – 15%). Some fiscal
-                    sponsors charge a minimum annual fee even if you raise nothing.
+                  <Tip id="tip-sponsor" label={t("feeLabel")}>
+                    <strong>{t("feeTitle")}</strong>
+                    {t("feeBody")}
                   </Tip>{" "}
-                  est.
+                  {t("estimate")}
                 </small>
               </dt>
               <dd>
                 <span id="hc-other">
-                  <AmountRange values={result.other} />
+                  <AmountRange separator={t("to")} values={result.other} />
                 </span>
                 <small id="hc-minimum" className={raised === 0 ? "is-caution" : undefined}>
                   {minimum}
@@ -108,37 +111,34 @@ export function Fees() {
             </div>
             <div>
               <dt>
-                New 501(c)(3)
+                {t("newOrg")}
                 <small>
-                  <Tip id="tip-setup" label="$5k – $15k setup">
-                    <strong>What’s in the $5k – $15k setup estimate?</strong>It includes
-                    incorporation, bylaws, IRS filing fees, legal help, initial accounting,
-                    insurance, and state charity registrations.
+                  <Tip id="tip-setup" label={t("setupLabel")}>
+                    <strong>{t("setupTitle")}</strong>
+                    {t("setupBody")}
                   </Tip>{" "}
                   +{" "}
-                  <Tip id="tip-overhead" label="20 – 30% overhead">
-                    <strong>What counts as overhead?</strong>The 20 – 30% estimate covers audits,
-                    tax filings, bookkeeping, payroll, banking, insurance, and the time your team
-                    spends on administration.
+                  <Tip id="tip-overhead" label={t("overheadLabel")}>
+                    <strong>{t("overheadTitle")}</strong>
+                    {t("overheadBody")}
                   </Tip>{" "}
-                  est. · <span className="hcb-nowrap">6 – 12 mo. wait</span>
+                  {t("estimate")} · {t("wait")}
                 </small>
               </dt>
               <dd id="hc-new">
-                <AmountRange values={result.nonprofit} />
+                <AmountRange separator={t("to")} values={result.nonprofit} />
               </dd>
             </div>
           </dl>
-          <p className="hcb-fine">
-            At <span id="hc-example">{money(raised)}</span> raised, HCB’s fee is{" "}
-            <span id="hc-fee">{money(result.fee)}</span> before any wire or payroll charges. The
-            estimate for another fiscal sponsor excludes minimum fees. Negative amounts show costs
-            beyond what you raise.
-          </p>
+          <p className="hcb-fine">{t("note", { raised: money(raised), fee: money(result.fee) })}</p>
           <output className="hc-sr" aria-atomic="true">
-            For {money(raised)} raised, HCB leaves {money(result.hcb)}. Another fiscal sponsor
-            leaves <AmountRange values={result.other} />. {minimum} A new nonprofit leaves{" "}
-            <AmountRange values={result.nonprofit} />.
+            {t("summary", {
+              raised: money(raised),
+              hcb: money(result.hcb),
+              other: range(result.other),
+              minimum,
+              nonprofit: range(result.nonprofit),
+            })}
           </output>
         </fieldset>
       </div>
