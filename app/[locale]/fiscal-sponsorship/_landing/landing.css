@@ -34,12 +34,11 @@
   }
 }
 #hcb-home :is(section, details)[id] {
-  scroll-margin-top: 72px;
+  scroll-margin-top: calc(var(--hcb-nav-height) + 16px);
 }
-@media (max-width: 1023px) {
-  #hcb-home :is(section, details)[id] {
-    scroll-margin-top: 186px;
-  }
+/* Only HCB stays pinned. Keep the menu close button above the mobile overlay. */
+.hcb-landing:not(:has(.mobile-nav-overlay)) .navbar-shell {
+  position: absolute;
 }
 .hcb-landing .hcb-subnav {
   line-height: 1.2;
@@ -54,16 +53,9 @@
   position: sticky;
   top: 0;
   z-index: 950;
-  background: color-mix(in srgb, var(--page-paper) 88%, transparent);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: var(--page-paper);
   border-top: 1px solid var(--page-line);
   border-bottom: 1px solid var(--page-line);
-}
-@media (max-width: 1023px) {
-  .hcb-subnav {
-    top: 80px;
-  }
 }
 .hcb-subnav-in {
   max-width: 1540px;
@@ -230,11 +222,12 @@
   white-space: nowrap;
 }
 @media (max-width: 1023px) {
-  .hcb-subnav {
-    background: var(--page-paper);
-  }
   .hcb-subnav-in {
     padding-inline: 20px;
+  }
+}
+@media (max-width: 860px) {
+  .hcb-subnav-in {
     display: grid;
     grid-template-columns: auto 1fr;
     grid-template-rows: 48px 38px;
@@ -290,16 +283,12 @@
     display: none;
   }
 }
-/* Keep the external destinations visible on wider tablets. */
-@media (min-width: 861px) and (max-width: 1023px) {
+@media (min-width: 861px) and (max-width: 1060px) {
   .hcb-sub-crumb {
     display: none;
   }
-  .hcb-subnav:lang(en) .hcb-sub-links a:not([href^="#"]) {
-    display: inline-flex;
-  }
-  .hcb-subnav:lang(en) .hcb-sub-mob-ai {
-    display: none;
+  .hcb-sub-links {
+    gap: 14px;
   }
 }
 
@@ -2065,12 +2054,13 @@
     text-transform: uppercase;
     padding: 0 1.54em;
   }
-  .gift-counter > div,
-  .gift-counter span {
+  .gift-wheel span {
     display: block;
-    height: 1.2em;
   }
   .gift-counter {
+    display: flex;
+    align-items: flex-start;
+    line-height: 1.2;
     overflow: hidden;
     height: 1.2em;
     font-size: 2.375em;
@@ -4195,7 +4185,7 @@ html.dark #hcb-home .hcb-heading h1 {
 #hcb-home {
   --hcb-nav-height: 56px;
 }
-@media (max-width: 1023px) {
+@media (max-width: 860px) {
   #hcb-home {
     --hcb-nav-height: 88px;
   }

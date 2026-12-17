@@ -21,10 +21,10 @@ const stories = {
       fade(".gift-fee", 340);
       press(".gift-continue", 3500);
 
-      // Scroll the tabular amounts in sync with the incoming ledger entry.
-      track(".gift-counter > div", [
-        [7000, { transform: "none", easing: "steps(10, end)" }],
-        [7900, { transform: "translateY(-1000%)" }],
+      // Each full turn of the ones wheel advances the tens wheel one digit.
+      track(".gift-wheel", [
+        [7000, { transform: "none" }],
+        [7900, { transform: "translateY(calc(1.2em - 100%))" }],
       ]);
       insert(".gift-ledger", ".gift-credit", 7000);
       track(".gift-handset", [
