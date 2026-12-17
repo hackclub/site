@@ -129,7 +129,10 @@ const features = [
 type FeatureId = (typeof features)[number]["id"];
 const bodyTags = {
   ...richTags,
-  ...links({ api: "https://hcb.hackclub.com/docs/api" }),
+  ...links({
+    api: "https://hcb.hackclub.com/docs/api",
+    mcp: "https://help.hcb.hackclub.com/en/articles/19098606-how-do-i-connect-my-ai-assistant-to-hcb",
+  }),
   ledger: (chunks: ReactNode) => (
     <a
       className="hcb-foot-link fontSemibold"
