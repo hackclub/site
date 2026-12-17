@@ -310,7 +310,6 @@
   --hcb-text: color-mix(in srgb, var(--foreground) 86%, var(--background));
   --hcb-line: color-mix(in srgb, var(--foreground) 16%, var(--background));
   --hcb-link: var(--red-text);
-  --hcb-blue: #6829cd;
   --hcb-hero-copy: white;
   --radius-md: 12px;
   --radius-lg: 16px;
@@ -2469,7 +2468,7 @@
     text-align: center;
     border-radius: 0.375em;
     background: #5bc0de20;
-    color: light-dark(#2377bd, white);
+    color: light-dark(var(--info), white);
   }
   .gift-order .field--options strong {
     margin-block: 0.25em;
@@ -2830,7 +2829,7 @@
   }
   .gift-recipient strong,
   .gift-invoice .gift-person strong {
-    color: var(--hcb-ink);
+    color: light-dark(#1f2d3d, #e0e6ed);
     font-size: 1.25em;
     line-height: 1.15;
   }
@@ -2873,14 +2872,14 @@
   }
   .gift-rate-type span {
     color: white;
-    background: var(--hcb-blue);
+    background: var(--info);
   }
   .gift-terms .gift-rate .gift-input {
     display: inline-flex;
     justify-content: start;
     width: 7em;
     font-size: 1em;
-    color: var(--hcb-ink);
+    color: light-dark(#1f2d3d, #e0e6ed);
   }
   .gift-contract .gift-continue {
     width: 100%;
@@ -2892,10 +2891,12 @@
     padding: 0.5em;
   }
   .gift-task {
+    border-radius: 0.375em;
     padding: 0.65em 0.45em;
     line-height: 1.3;
   }
   .gift-task:last-child {
+    border-radius: 0;
     margin-top: 0.45em;
     border-top: 1px solid var(--gift-line);
     padding-top: 1em;
@@ -2905,9 +2906,14 @@
     color: var(--gift-muted);
     margin-top: 0.18em;
   }
-  .gift-task:nth-child(n + 3) small strong,
+  .gift-task small strong {
+    color: light-dark(#3c4858, #e0e6ed);
+  }
+  .gift-task:nth-child(n + 3) small strong {
+    color: light-dark(var(--info), #e0e6ed);
+  }
   .gift-rows u {
-    color: var(--hcb-link);
+    color: #8492a6;
   }
   .gift-task .gift-stack {
     place-items: center end;
@@ -2926,7 +2932,7 @@
     background: transparent;
   }
   .gift-done {
-    color: light-dark(#137157, #33d6a6);
+    color: var(--success);
   }
   .gift-invoice {
     max-width: 24em;
