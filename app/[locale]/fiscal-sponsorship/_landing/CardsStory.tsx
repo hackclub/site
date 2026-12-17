@@ -1,11 +1,10 @@
+import { useTranslations } from "next-intl";
 import { StoryControls } from "./StoryControls";
 export function CardsStory() {
+  const t = useTranslations("HcbLanding.tour.cards");
   return (
     <div className="gift-story">
-      <span className="gift-description">
-        A teammate issues a virtual card, spends $32 at Print Shop and replies to the charge email
-        with a receipt. The email updates to show the receipt is attached.
-      </span>
+      <span className="gift-description">{t("description")}</span>
       <div className="gift-stage" aria-hidden="true">
         <div className="gift-web gift-order">
           <div className="gift-heading">
@@ -214,7 +213,7 @@ export function CardsStory() {
           </div>
         </div>
       </div>
-      <StoryControls steps={["Issue", "Card", "Spend", "Receipt"]} />
+      <StoryControls steps={[t("step1"), t("step2"), t("step3"), t("step4")]} />
     </div>
   );
 }

@@ -1,12 +1,10 @@
+import { useTranslations } from "next-intl";
 import { StoryControls } from "./StoryControls";
 export function ContractorsStory() {
+  const t = useTranslations("HcbLanding.tour.contractors");
   return (
     <div className="gift-story">
-      <span className="gift-description">
-        Reboot offers Maya Chen $750 to illustrate a magazine cover. After Reboot signs and HCB
-        reviews the contract, Maya submits tax information, signs and adds a payout method. Reboot
-        approves her invoice and HCB pays her by ACH.
-      </span>
+      <span className="gift-description">{t("description")}</span>
       <div className="gift-stage" aria-hidden="true">
         <div className="gift-web gift-contract">
           <div className="gift-question">Recipient</div>
@@ -331,7 +329,7 @@ export function ContractorsStory() {
           </div>
         </div>
       </div>
-      <StoryControls steps={["Invite", "Setup", "Invoice", "Paid"]} />
+      <StoryControls steps={[t("step1"), t("step2"), t("step3"), t("step4")]} />
     </div>
   );
 }

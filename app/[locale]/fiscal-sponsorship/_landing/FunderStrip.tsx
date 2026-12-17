@@ -1,4 +1,5 @@
 "use client";
+import { useTranslations } from "next-intl";
 import { useRef, useEffect, useState } from "react";
 import { FUNDERS } from "@/components/fiscal-sponsorship/funders";
 
@@ -17,6 +18,7 @@ const marks = [
 ] as const;
 
 export function FunderStrip() {
+  const t = useTranslations("HcbLanding.funders");
   const [paused, setPaused] = useState(false);
   const strip = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -132,7 +134,7 @@ export function FunderStrip() {
         type="button"
         className="hcb-motion"
         onClick={() => setPaused(!paused)}
-        aria-label={paused ? "Play funder logos" : "Pause funder logos"}
+        aria-label={paused ? t("play") : t("pause")}
       >
         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
           <path d={paused ? "M3 1v14l11-7z" : "M3 2h4v12H3zm6 0h4v12H9z"} />
@@ -144,7 +146,7 @@ export function FunderStrip() {
         ref={strip}
         // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
         tabIndex={0}
-        aria-label="Funder logos"
+        aria-label={t("label")}
       >
         {[0, 1].map((index) => (
           <ul className="hcb-logos" key={index} aria-hidden={index === 1}>

@@ -1,11 +1,10 @@
+import { useTranslations } from "next-intl";
 import { StoryControls } from "./StoryControls";
 export function BooksStory() {
+  const t = useTranslations("HcbLanding.tour.books");
   return (
     <div className="gift-story">
-      <span className="gift-description">
-        Reboot enables Transparency Mode and adds a welcome message. A visitor opens the public
-        ledger and searches for Print Shop to find the $32 purchase.
-      </span>
+      <span className="gift-description">{t("description")}</span>
       <div className="gift-stage" aria-hidden="true">
         <div className="gift-web gift-settings">
           <div className="gift-question">Transparency Mode</div>
@@ -333,7 +332,7 @@ export function BooksStory() {
           </div>
         </div>
       </div>
-      <StoryControls steps={["Publish", "Books", "Search"]} />
+      <StoryControls steps={[t("step1"), t("step2"), t("step3")]} />
     </div>
   );
 }

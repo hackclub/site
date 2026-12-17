@@ -1,3 +1,4 @@
+import { useTranslations } from "next-intl";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import "./landing.css";
@@ -13,29 +14,30 @@ import { Closing } from "./Closing";
 import { SectionNav } from "./SectionNav";
 
 export function LandingPage() {
+  const t = useTranslations("HcbLanding");
   return (
     <>
       <div className="hcb-landing">
         <Navbar />
-        <SectionNav label="HCB sections">
+        <SectionNav label={t("nav.label")}>
           {" "}
           <div className="hcb-subnav-in">
             <a className="hcb-sub-brand" href="#apply">
               <img src="/fiscal-sponsorship/landing/hcb.svg" alt="" />
               <span className="hcb-sub-word">HCB</span>
-              <span className="hcb-sub-crumb">Fiscal sponsorship</span>
+              <span className="hcb-sub-crumb">{t("nav.breadcrumb")}</span>
             </a>
             <div className="hcb-sub-links">
-              <a href="#how-it-works">How it works</a>
-              <a href="#organizations">Projects</a>
-              <a href="#fees">Pricing</a>
-              <a href="#comparison">Compare</a>
+              <a href="#how-it-works">{t("nav.howItWorks")}</a>
+              <a href="#organizations">{t("nav.projects")}</a>
+              <a href="#fees">{t("nav.pricing")}</a>
+              <a href="#comparison">{t("nav.compare")}</a>
               <a
                 href="https://hcb.hackclub.com/for/funders"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                For funders
+                {t("nav.forFunders")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -53,7 +55,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                For AI safety
+                {t("nav.forAiSafety")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -73,7 +75,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                AI safety
+                {t("nav.aiSafetyShort")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -86,7 +88,7 @@ export function LandingPage() {
                 </svg>
               </a>
               <a className="hcb-sub-apply" href="https://hcb.hackclub.com/applications/new">
-                Apply
+                {t("nav.apply")}
               </a>
               <a
                 className="hcb-sub-signin"
@@ -94,7 +96,7 @@ export function LandingPage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Sign in
+                {t("nav.signIn")}
                 <svg className="hcb-sub-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <path
                     d="M3.25 12.75l9.5-9.5m-8.5 0h8.5v8.5"
@@ -162,7 +164,7 @@ export function LandingPage() {
             </defs>
           </svg>
           <div id="hcb-home">
-            <article aria-label="HCB fiscal sponsorship">
+            <article aria-label={t("pageLabel")}>
               <Hero />
               <Testimonials />
               <ProductTour />

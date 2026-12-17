@@ -1,12 +1,10 @@
+import { useTranslations } from "next-intl";
 import { StoryControls } from "./StoryControls";
 export function DonationsStory() {
+  const t = useTranslations("HcbLanding.tour.donations");
   return (
     <div className="gift-story">
-      <span className="gift-description">
-        Alex Example gives $50 to Reboot and receives an email receipt. The balance rises from
-        $1,200 to $1,250. Sam Rivera makes another $25 donation by tapping a card on the team’s
-        iPhone.
-      </span>
+      <span className="gift-description">{t("description")}</span>
       <div className="gift-stage" aria-hidden="true">
         <div className="gift-form">
           <div className="gift-tabs">
@@ -344,7 +342,7 @@ export function DonationsStory() {
           </div>
         </div>
       </div>
-      <StoryControls steps={["Donation", "Receipt", "Balance", "Card"]} />
+      <StoryControls steps={[t("step1"), t("step2"), t("step3"), t("step4")]} />
     </div>
   );
 }

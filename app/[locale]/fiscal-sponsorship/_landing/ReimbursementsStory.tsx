@@ -1,11 +1,10 @@
+import { useTranslations } from "next-intl";
 import { StoryControls } from "./StoryControls";
 export function ReimbursementsStory() {
+  const t = useTranslations("HcbLanding.tour.reimbursements");
   return (
     <div className="gift-story">
-      <span className="gift-description">
-        Reboot invites Sam Rivera to submit trip expenses. Sam uploads a hotel receipt. The team
-        approves the $128 report and HCB reimburses Sam by ACH after review.
-      </span>
+      <span className="gift-description">{t("description")}</span>
       <div className="gift-stage" aria-hidden="true">
         <div className="gift-mail">
           <img src="/fiscal-sponsorship/landing/story/icon.png" alt="" width="40" height="40" />
@@ -296,7 +295,7 @@ export function ReimbursementsStory() {
           </div>
         </div>
       </div>
-      <StoryControls steps={["Invite", "Upload", "Approve", "Paid"]} />
+      <StoryControls steps={[t("step1"), t("step2"), t("step3"), t("step4")]} />
     </div>
   );
 }
