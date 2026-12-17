@@ -348,13 +348,6 @@
     "getInTouch": "Get in touch",
     "contactEither": "High school or college credit"
   },
-  "Shop": {
-    "wordmarkAlt": "Hack Club Shop",
-    "title": "You raised a <red>Hack Clubber.</red>",
-    "body": "Every item in the Hack Club Shop is our thank-you for a donation, and every donation goes straight to the teenagers who build, ship, and dream at Hack Club.",
-    "cta": "Back a teenager →",
-    "caption": "501(c)(3) nonprofit · tax-deductible above the gift's value"
-  },
   "OpenSource": {
     "metaTitle": "Open Source — Hack Club",
     "metaDescription": "Explore our finances, code, and more.",

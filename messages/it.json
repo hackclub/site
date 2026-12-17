@@ -350,13 +350,6 @@
     "getInTouch": "Contattaci",
     "contactEither": "Crediti scolastici o universitari"
   },
-  "Shop": {
-    "wordmarkAlt": "Hack Club Shop",
-    "title": "Hai cresciuto un <red>Hack Clubber.</red>",
-    "body": "Ogni articolo dell'Hack Club Shop è il nostro ringraziamento per una donazione, e ogni donazione va direttamente ai teenager che costruiscono, pubblicano e sognano in Hack Club.",
-    "cta": "Sostieni un teenager →",
-    "caption": "Non profit 501(c)(3) · deducibile fiscalmente oltre il valore del regalo"
-  },
   "OpenSource": {
     "metaTitle": "Open source — Hack Club",
     "metaDescription": "Esplora le nostre finanze, il nostro codice e molto altro.",

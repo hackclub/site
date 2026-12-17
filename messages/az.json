@@ -351,13 +351,6 @@
     "getInTouch": "Əlaqə saxla",
     "contactEither": "Orta məktəb və ya kollec üzrə təhsil krediti"
   },
-  "Shop": {
-    "wordmarkAlt": "Hack Club mağazası",
-    "title": "Sən bir <red>Hack Clubber</red> böyütmüsən.",
-    "body": "Hack Club mağazasındakı hər əşya ianən üçün təşəkkürümüzdür. Hər ianə birbaşa Hack Club-da yaradan, layihələrini paylaşan və xəyallar quran yeniyetmələrə gedir.",
-    "cta": "Bir yeniyetməyə dəstək ol →",
-    "caption": "501(c)(3) statuslu qeyri-kommersiya təşkilatı · hədiyyənin dəyərindən artıq hissə vergidən çıxılır"
-  },
   "OpenSource": {
     "metaTitle": "Açıq mənbə — Hack Club",
     "metaDescription": "Maliyyəmizə, kodumuza və daha çoxuna bax.",
