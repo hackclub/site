@@ -310,7 +310,6 @@
   --hcb-text: color-mix(in srgb, var(--foreground) 86%, var(--background));
   --hcb-line: color-mix(in srgb, var(--foreground) 16%, var(--background));
   --hcb-link: var(--red-text);
-  --hcb-blue: #6829cd;
   --hcb-hero-copy: white;
   --radius-md: 12px;
   --radius-lg: 16px;
@@ -2873,7 +2872,7 @@
   }
   .gift-rate-type span {
     color: white;
-    background: var(--hcb-blue);
+    background: var(--info);
   }
   .gift-terms .gift-rate .gift-input {
     display: inline-flex;
