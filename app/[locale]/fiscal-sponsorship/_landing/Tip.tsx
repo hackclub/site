@@ -1,7 +1,15 @@
 "use client";
 import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 
-export function Tip({ id, label, children }: { id: string; label: string; children: ReactNode }) {
+export function Tip({
+  id,
+  label,
+  children,
+}: {
+  id: string;
+  label: ReactNode;
+  children: ReactNode;
+}) {
   const anchor = useRef<HTMLSpanElement>(null);
   const popup = useRef<HTMLSpanElement>(null);
   const [open, setOpen] = useState(false);

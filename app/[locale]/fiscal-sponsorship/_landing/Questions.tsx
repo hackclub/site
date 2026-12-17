@@ -1,18 +1,21 @@
+import { useTranslations } from "next-intl";
+import { richTags, links } from "./richTags";
 export function Questions() {
+  const t = useTranslations("HcbLanding.questions");
   return (
     <section className="hcb-questions" id="questions">
       <div className="hcb-wrap hcb-enquiries">
         <div>
-          <h2 className="hcb-title">Questions?</h2>
+          <h2 className="hcb-title">{t("title")}</h2>
           <p className="hcb-prose hcb-contacts">
-            Talk to our team on weekdays.
+            {t("contact")}
             <br />
             <a href="mailto:hcb@hackclub.com">hcb@hackclub.com</a>
             <br />
             <a href="tel:+18442372290">+1 (844) 237-2290</a>
           </p>
           <a className="hcb-secondary" href="https://hcb.hackclub.com/for/ai-safety">
-            HCB for AI safety teams
+            {t("aiSafetyLink")}
             <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-rt" />
             </svg>
@@ -20,88 +23,68 @@ export function Questions() {
         </div>
         <div className="hcb-faq">
           <details id="who-can-apply">
-            <summary>Who can apply?</summary>
+            <summary>{t("whoTitle")}</summary>
             <div className="hcb-acc-body">
-              <p>
-                Your charitable project only needs to meet <strong>one</strong> of these criteria.
-              </p>
+              <p>{t.rich("whoIntro", richTags)}</p>
               <ul>
-                <li>
-                  Your annual budget is <strong>$50,000 or more</strong>.
-                </li>
-                <li>
-                  A <strong>partner funder</strong> introduced you to HCB.
-                </li>
-                <li>
-                  Teens or college students lead your project, or it serves young people. You can
-                  apply <strong>at any budget</strong>.
-                </li>
+                <li>{t.rich("whoBudget", richTags)}</li>
+                <li>{t.rich("whoFunder", richTags)}</li>
+                <li>{t.rich("whoYouth", richTags)}</li>
               </ul>
               <p>
-                <a href="https://hcb.hackclub.com/applications/new">See the application</a>
+                <a href="https://hcb.hackclub.com/applications/new">{t("whoLink")}</a>
               </p>
             </div>
           </details>
           <details>
-            <summary>Do we need our own nonprofit?</summary>
+            <summary>{t("nonprofitTitle")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t.rich("nonprofitBody", richTags)}</p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("grantsTitle")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t("grantsBody")}</p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("readyTitle")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t.rich("readyBody", links({ email: "mailto:hcb@hackclub.com" }))}</p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("reviewTitle")}</summary>
             <div className="hcb-acc-body">
               <p>
-                No. Your project becomes part of The Hack Foundation, a{" "}
-                <span className="whitespace-nowrap">501(c)(3)</span> nonprofit. This arrangement is
-                called Model A fiscal sponsorship. You lead the project, and we handle bookkeeping
-                and report its finances on our annual Form 990.
+                {t.rich(
+                  "reviewBody",
+                  links({
+                    audits: "https://the.hackfoundation.org/",
+                    guide: "https://hcb.hackclub.com/for/funders",
+                  }),
+                )}
               </p>
             </div>
           </details>
           <details>
-            <summary>Does HCB give out grants?</summary>
+            <summary>{t("spendTitle")}</summary>
             <div className="hcb-acc-body">
-              <p>
-                No. You find the funders and apply for grants. As your fiscal sponsor, The Hack
-                Foundation signs grant agreements and receives the funds on your project’s behalf.
-              </p>
+              <p>{t("spendBody")}</p>
             </div>
           </details>
           <details>
-            <summary>What if our funder is ready to pay?</summary>
+            <summary>{t("publicTitle")}</summary>
             <div className="hcb-acc-body">
               <p>
-                Email <a href="mailto:hcb@hackclub.com">hcb@hackclub.com</a> with the funder’s name,
-                grant amount, and payment timeline. If you have a draft agreement, include it so we
-                can review the terms and coordinate payment with your funder.
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>Can our funder review your finances?</summary>
-            <div className="hcb-acc-body">
-              <p>
-                Yes. Share The Hack Foundation’s{" "}
-                <a href="https://the.hackfoundation.org/">
-                  five consecutive clean audits and Form 990s
-                </a>
-                , or send your grantmaker our{" "}
-                <a href="https://hcb.hackclub.com/for/funders">guide for funders</a>.
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>Who decides how we spend the money?</summary>
-            <div className="hcb-acc-body">
-              <p>
-                You set the budget and decide what your project needs. The Hack Foundation checks
-                that expenses support your charitable mission and follow the terms of each grant.
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>Can we make our spending public?</summary>
-            <div className="hcb-acc-body">
-              <p>
-                Yes. Turn on Transparency Mode to publish a live ledger donors and funders can
-                inspect anytime. See{" "}
-                <a href="https://hcb.hackclub.com/reboot">Reboot’s public ledger</a>, or build
-                custom tools with the <a href="https://hcb.hackclub.com/docs/api">HCB API</a>.
+                {t.rich(
+                  "publicBody",
+                  links({
+                    ledger: "https://hcb.hackclub.com/reboot",
+                    api: "https://hcb.hackclub.com/docs/api",
+                  }),
+                )}
               </p>
             </div>
           </details>

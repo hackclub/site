@@ -1,24 +1,22 @@
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { richTags } from "./richTags";
 export function Projects() {
+  const t = useTranslations("HcbLanding.projects");
   return (
     <section className="hcb-projects" id="organizations">
       <div className="hcb-wrap">
         <div className="hcb-project-head">
           <div>
-            <h2 className="hcb-title">Funded on HCB.</h2>
-            <p className="hcb-prose">
-              Projects on HCB raise over $40 million a year, with single grants as large as $5
-              million.
-            </p>
+            <h2 className="hcb-title">{t("title")}</h2>
+            <p className="hcb-prose">{t("body")}</p>
           </div>
-          <a
-            className="hcb-foot-link hcb-directory"
-            href="https://hackclub.com/fiscal-sponsorship/directory"
-          >
-            Browse all projects
+          <Link className="hcb-foot-link hcb-directory" href="/fiscal-sponsorship/directory">
+            {t("browseAll")}
             <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-rt" />
             </svg>
-          </a>
+          </Link>
         </div>
         <div className="hcb-grid">
           <a
@@ -26,23 +24,17 @@ export function Projects() {
             href="https://hcb.hackclub.com/reboot"
           >
             <div className="hcb-tile-photo">
-              <img
-                src="/fiscal-sponsorship/reboot-bg.webp"
-                alt="Printed copies of Kernel magazine"
-              />
+              <img src="/fiscal-sponsorship/reboot-bg.webp" alt={t("rebootAlt")} />
             </div>
             <div>
-              <span className="badge bg-info ml-0">$400K+ raised on HCB</span>
+              <span className="badge bg-info ml-0">{t("rebootBadge")}</span>
               <h3 className="hcb-tile-name">
                 Reboot
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </h3>
-              <p className="hcb-tile-sub">
-                A publisher of <i>Kernel</i> magazine, with backing from Ford Foundation and Omidyar
-                Network.
-              </p>
+              <p className="hcb-tile-sub">{t.rich("rebootBody", richTags)}</p>
             </div>
           </a>
           <a
@@ -50,23 +42,17 @@ export function Projects() {
             href="https://hcb.hackclub.com/ai-security-forum"
           >
             <div className="hcb-tile-photo">
-              <img
-                src="/fiscal-sponsorship/ai-security-forum-bg.webp"
-                alt="A panel at the DC AI Security Forum"
-              />
+              <img src="/fiscal-sponsorship/ai-security-forum-bg.webp" alt={t("aiSecurityAlt")} />
             </div>
             <div>
-              <span className="badge bg-info ml-0">Foundation-funded</span>
+              <span className="badge bg-info ml-0">{t("aiSecurityBadge")}</span>
               <h3 className="hcb-tile-name">
                 AI Security Forum
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </h3>
-              <p className="hcb-tile-sub">
-                A convening where researchers and security experts work to protect advanced AI
-                models.
-              </p>
+              <p className="hcb-tile-sub">{t("aiSecurityBody")}</p>
             </div>
           </a>
           <a
@@ -76,21 +62,18 @@ export function Projects() {
             <div className="hcb-tile-photo">
               <img
                 src="/fiscal-sponsorship/green-mountain-robotics-bg.webp"
-                alt="Team 9101’s robot on the field"
+                alt={t("roboticsAlt")}
               />
             </div>
             <div>
-              <span className="badge bg-info ml-0">Grant &amp; donor funded</span>
+              <span className="badge bg-info ml-0">{t("roboticsBadge")}</span>
               <h3 className="hcb-tile-name">
                 Green Mountain Robotics
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />
                 </svg>
               </h3>
-              <p className="hcb-tile-sub">
-                A Vermont high school team raising community grants to build robots for FIRST
-                competitions.
-              </p>
+              <p className="hcb-tile-sub">{t("roboticsBody")}</p>
             </div>
           </a>
         </div>

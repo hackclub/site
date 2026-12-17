@@ -1,12 +1,10 @@
+import { useTranslations } from "next-intl";
 import { StoryControls } from "./StoryControls";
 export function IntegrationsStory() {
+  const t = useTranslations("HcbLanding.tour.integrations");
   return (
     <div className="gift-story">
-      <span className="gift-description">
-        ChatGPT finds three Reboot transactions missing receipts, totaling $982. A teammate attaches
-        one receipt and asks ChatGPT to find the other two in their connected Gmail account. ChatGPT
-        matches each to a charge and confirms the upload to HCB.
-      </span>
+      <span className="gift-description">{t("description")}</span>
       <div className="gift-stage hcb-chat" aria-hidden="true">
         <div className="hcb-chat-request">
           <div className="hcb-chat-question">Which Reboot charges need receipts?</div>
@@ -194,7 +192,7 @@ export function IntegrationsStory() {
           </svg>
         </div>
       </div>
-      <StoryControls steps={["Search", "Attach", "Gmail", "Upload"]} />
+      <StoryControls steps={[t("step1"), t("step2"), t("step3"), t("step4")]} />
     </div>
   );
 }
