@@ -7,12 +7,12 @@ const visible = { opacity: 1 };
 // Times in milliseconds. A step can span several effects on the same screen.
 const stories = {
   donations: {
-    steps: [0, 4000, 7100, 10400, 14400],
-    stills: [3450, 5600, 9060, 12200],
+    steps: [0, 4000, 6400, 9150, 12950],
+    stills: [3450, 5250, 8160, 10750],
     draw({ screen, type, press, track, fade, insert }) {
       screen(".gift-form", 0, 4000);
-      screen(".gift-mail", 4000, 7100);
-      screen(".gift-device", 7100, 14400);
+      screen(".gift-mail", 4000, 6400);
+      screen(".gift-device", 6400, 12950);
       type(".gift-amount", 260, 710);
       type(".gift-name", 805, 1450);
       type(".gift-email", 1570, 2470);
@@ -23,125 +23,125 @@ const stories = {
 
       // Scroll the tabular amounts in sync with the incoming ledger entry.
       track(".gift-counter > div", [
-        [7900, { transform: "none", easing: "steps(10, end)" }],
-        [8800, { transform: "translateY(-1000%)" }],
+        [7000, { transform: "none", easing: "steps(10, end)" }],
+        [7900, { transform: "translateY(-1000%)" }],
       ]);
-      insert(".gift-ledger", ".gift-credit", 7900);
+      insert(".gift-ledger", ".gift-credit", 7000);
       track(".gift-handset", [
-        [7700, shown],
-        [8560, { transform: "translateY(3%) scale(1.13)" }],
-        [9860, { transform: "translateY(3%) scale(1.13)" }],
-        [10540, shown],
+        [6800, shown],
+        [7660, { transform: "translateY(3%) scale(1.13)" }],
+        [8610, { transform: "translateY(3%) scale(1.13)" }],
+        [9290, shown],
       ]);
       track(".gift-overview", [
-        [10200, shown],
-        [10500, { opacity: 0, transform: "translateX(-25%)" }],
+        [8950, shown],
+        [9250, { opacity: 0, transform: "translateX(-25%)" }],
       ]);
       track(".gift-process", [
-        [10200, { opacity: 0, transform: "translateX(40%)" }],
-        [10600, shown],
+        [8950, { opacity: 0, transform: "translateX(40%)" }],
+        [9350, shown],
       ]);
-      press(".gift-tap", 11100);
+      press(".gift-tap", 9650);
       track(".gift-contactless", [
-        [11400, { opacity: 0, transform: "translate(95%, -65%) rotate(24deg)" }],
-        [11900, { opacity: 1, transform: "translate(28%, -14%) rotate(13deg)" }],
-        [12180, { opacity: 1, transform: "rotate(6deg) scale(.94)" }],
-        [12450, { opacity: 1, transform: "rotate(6deg) scale(.94)" }],
-        [12900, { opacity: 0, transform: "translate(90%, -64%) rotate(22deg)" }],
+        [9950, { opacity: 0, transform: "translate(95%, -65%) rotate(24deg)" }],
+        [10450, { opacity: 1, transform: "translate(28%, -14%) rotate(13deg)" }],
+        [10730, { opacity: 1, transform: "rotate(6deg) scale(.94)" }],
+        [11000, { opacity: 1, transform: "rotate(6deg) scale(.94)" }],
+        [11450, { opacity: 0, transform: "translate(90%, -64%) rotate(22deg)" }],
       ]);
-      fade(".gift-ready", 12500, false);
-      fade(".gift-success", 12650);
+      fade(".gift-ready", 11050, false);
+      fade(".gift-success", 11200);
       track(".gift-success .gift-disc", [
-        [12650, { transform: "scale(.5)" }],
-        [13000, { transform: "scale(1.08)" }],
-        [13250, shown],
+        [11200, { transform: "scale(.5)" }],
+        [11550, { transform: "scale(1.08)" }],
+        [11800, shown],
       ]);
     },
   },
   cards: {
-    steps: [0, 3200, 6100, 9200, 13200],
-    stills: [2400, 5150, 8070, 12650],
+    steps: [0, 2220, 4300, 6900, 10570],
+    stills: [1420, 3700, 6000, 10020],
     draw({ screen, press, track, fade, insert }) {
-      screen(".gift-order", 0, 3200);
-      screen(".gift-device", 3200, 9200);
-      screen(".gift-mail", 9200, 13200);
-      press(".gift-virtual", 640);
-      fade(".gift-ring", 780);
-      press(".gift-issue", 2590);
+      screen(".gift-order", 0, 2220);
+      screen(".gift-device", 2220, 6900);
+      screen(".gift-mail", 6900, 10570);
+      press(".gift-virtual", 470);
+      fade(".gift-ring", 610);
+      press(".gift-issue", 1610);
       track(".gift-plastic", [
-        [3340, { opacity: 0, transform: "translateY(24%) rotate(-7deg)" }],
-        [4070, shown],
+        [2360, { opacity: 0, transform: "translateY(24%) rotate(-7deg)" }],
+        [3090, shown],
       ]);
       track(".gift-spend", [
-        [6050, shown],
-        [6840, { transform: "translateY(-7em)" }],
+        [4250, shown],
+        [5040, { transform: "translateY(-7em)" }],
       ]);
-      insert(".gift-history", ".gift-purchase", 6910);
+      insert(".gift-history", ".gift-purchase", 5110);
       track(".gift-handset", [
-        [6200, shown],
-        [7220, { transform: "translateY(-5%) scale(1.14)" }],
+        [4400, shown],
+        [5420, { transform: "translateY(-5%) scale(1.14)" }],
       ]);
       track(".gift-reply", [
-        [10200, { opacity: 0, transform: "translate(70%, 170%) rotate(16deg)" }],
-        [10800, { opacity: 1, transform: "translateY(36%) rotate(6deg)" }],
-        [11300, { opacity: 1, transform: "translateY(36%) rotate(6deg)" }],
-        [11800, { opacity: 0, transform: "translate(-40%, -60%) scale(.2)" }],
+        [7570, { opacity: 0, transform: "translate(70%, 170%) rotate(16deg)" }],
+        [8170, { opacity: 1, transform: "translateY(36%) rotate(6deg)" }],
+        [8670, { opacity: 1, transform: "translateY(36%) rotate(6deg)" }],
+        [9170, { opacity: 0, transform: "translate(-40%, -60%) scale(.2)" }],
       ]);
-      fade(".gift-missing", 11650, false);
+      fade(".gift-missing", 9020, false);
       track(".gift-attached", [
-        [11700, enter],
-        [12100, shown],
+        [9070, enter],
+        [9470, shown],
       ]);
     },
   },
   reimbursements: {
-    steps: [0, 3250, 7100, 10800, 14100],
-    stills: [2250, 6050, 8300, 12900],
+    steps: [0, 2190, 4980, 7910, 10920],
+    stills: [1190, 3930, 5740, 9720],
     draw({ screen, press, track, fade }) {
-      screen(".gift-mail", 0, 3250);
-      screen(".gift-report", 3250, 10800);
-      screen(".gift-paid", 10800, 14100);
-      press(".gift-mail > p u", 2640);
+      screen(".gift-mail", 0, 2190);
+      screen(".gift-report", 2190, 7910);
+      screen(".gift-paid", 7910, 10920);
+      press(".gift-mail > p u", 1580);
       track(".gift-file", [
         [
-          4200,
+          2850,
           {
             opacity: 0,
             transform: "translate(110%, -85%) rotate(15deg) scale(1.4)",
           },
         ],
-        [5000, shown],
+        [3650, shown],
       ]);
-      fade(".receipt-ticket", 4330, false);
-      press(".gift-submit", 6460);
-      fade(".gift-draft", 6890, false);
-      fade(".card__banner .gift-review", 7080);
-      press(".gift-approve", 8820);
+      fade(".receipt-ticket", 2980, false);
+      press(".gift-submit", 4340);
+      fade(".gift-draft", 4770, false);
+      fade(".card__banner .gift-review", 4960);
+      press(".gift-approve", 6140);
       track(".gift-person .gift-review, .gift-approve", [
-        [7080, hidden],
-        [7260, visible],
-        [9190, visible],
-        [9370, hidden],
+        [4960, hidden],
+        [5140, visible],
+        [6510, visible],
+        [6690, hidden],
       ]);
-      fade(".gift-pending", 9350);
+      fade(".gift-pending", 6670);
       track(".gift-paid .badge", [
-        [11100, enter],
-        [11550, shown],
+        [8210, enter],
+        [8660, shown],
       ]);
       track(".gift-payout", [
-        [11450, enter],
-        [11900, shown],
+        [8560, enter],
+        [9010, shown],
       ]);
     },
   },
   contractors: {
-    steps: [0, 4000, 9600, 12900, 16500],
-    stills: [3350, 7070, 11600, 15100],
+    steps: [0, 4000, 8230, 10400, 13640],
+    stills: [3350, 5810, 9280, 12240],
     draw({ screen, type, press, track, fade }) {
       screen(".gift-contract", 0, 4000);
-      screen(".gift-onboarding", 4000, 9600);
-      screen(".gift-invoice", 9600, 12900);
-      screen(".gift-payment", 12900, 16500);
+      screen(".gift-onboarding", 4000, 8230);
+      screen(".gift-invoice", 8230, 10400);
+      screen(".gift-payment", 10400, 13640);
 
       type(".gift-role", 280, 990);
       type(".gift-rate", 1200, 1670);
@@ -150,13 +150,34 @@ const stories = {
       press(".gift-continue", 3440);
 
       // Reboot and HCB have already signed when Maya opens the checklist.
-      for (const [index, start] of [5200, 6590, 7970].entries()) {
+      const actions = [4900, 5910, 6910];
+      for (const [index, start] of actions.entries()) {
         const row = ".gift-task:nth-child(" + (index + 3) + ")";
+        const current = index === 0 ? 4000 : actions[index - 1] + 320;
+        const highlight = { backgroundColor: "#338eda12" };
+        const clear = { backgroundColor: "transparent" };
+        track(row, [
+          [current, clear],
+          [current + 180, highlight],
+          [start + 320, highlight],
+          [start + 500, clear],
+        ]);
+        const marker =
+          index === 2
+            ? { color: "var(--info)" }
+            : { backgroundColor: "var(--info)", color: "white" };
+        track(row + " .gift-number", [
+          [
+            current,
+            { color: "#8492a6", backgroundColor: index === 2 ? "transparent" : "#8492a626" },
+          ],
+          [current + 180, marker],
+        ]);
         press(row + " .btn", start);
         fade(row + " .gift-number", start + 320, false);
         track(row + " .btn", [
-          [index === 1 ? 5520 : 4000, hidden],
-          [index === 1 ? 5710 : 4200, visible],
+          [index === 1 ? current : 4000, hidden],
+          [index === 1 ? current + 180 : 4200, visible],
           [start + 320, visible],
           [start + 500, hidden],
         ]);
@@ -166,69 +187,69 @@ const stories = {
           [start + 850, shown],
         ]);
       }
-      press(".gift-decision .bg-success", 12200);
+      press(".gift-decision .bg-success", 9700);
       track(".gift-payment .badge", [
-        [13250, enter],
-        [13700, shown],
+        [10750, enter],
+        [11200, shown],
       ]);
       track(".gift-bank", [
-        [13600, enter],
-        [14050, shown],
+        [11100, enter],
+        [11550, shown],
       ]);
     },
   },
   integrations: {
-    steps: [0, 4800, 8700, 11500, 15800],
-    stills: [3900, 8000, 11400, 13800],
+    steps: [0, 3780, 7340, 9750, 13340],
+    stills: [3200, 6640, 9650, 11790],
     draw({ screen, type, press, track, fade }) {
-      screen(".hcb-chat-request", 0, 8700);
-      screen(".hcb-chat-results", 8700, 15800);
-      fade(".hcb-chat-lookup", 650);
-      fade(".hcb-chat-ledger", 1150);
-      fade(".hcb-chat-total", 2700);
-      fade(".hcb-chat-idle", 4600, false);
+      screen(".hcb-chat-request", 0, 7340);
+      screen(".hcb-chat-results", 7340, 13340);
+      fade(".hcb-chat-lookup", 480);
+      fade(".hcb-chat-ledger", 980);
+      fade(".hcb-chat-total", 2530);
+      fade(".hcb-chat-idle", 3580, false);
       track(".hcb-chat-attachments", [
-        [4750, enter],
-        [5100, shown],
+        [3730, enter],
+        [4080, shown],
       ]);
-      fade(".hcb-chat-results .hcb-chat-activity", 9160);
+      fade(".hcb-chat-results .hcb-chat-activity", 7800);
       track(".hcb-chat-request .hcb-chat-file", [
-        [5100, enter],
-        [5500, shown],
+        [4080, enter],
+        [4480, shown],
       ]);
-      fade(".hcb-chat-working", 10200, false);
-      fade(".hcb-chat-used", 10380);
-      fade(".hcb-chat-table", 10400);
+      fade(".hcb-chat-working", 8450, false);
+      fade(".hcb-chat-used", 8630);
+      fade(".hcb-chat-table", 8650);
       for (let i = 0; i < 3; i++) {
         const row = " .hcb-chat-row:nth-child(" + (i + 2) + ")";
         track(".hcb-chat-ledger" + row, [
-          [1350 + i * 420, enter],
-          [1700 + i * 420, shown],
+          [1180 + i * 420, enter],
+          [1530 + i * 420, shown],
         ]);
         track(".hcb-chat-table" + row, [
-          [10500 + i * 280, enter],
-          [10800 + i * 280, shown],
+          [8750 + i * 280, enter],
+          [9050 + i * 280, shown],
         ]);
       }
-      type(".hcb-chat-prompt", 5550, 7800);
-      press(".hcb-chat-attachments .hcb-chat-round", 8110);
+      type(".hcb-chat-prompt", 4530, 6440);
+      press(".hcb-chat-attachments .hcb-chat-round", 6750);
       track(".hcb-chat-uploading", [
-        [11400, hidden],
-        [11600, visible],
-        [12600, visible],
-        [12780, hidden],
+        [9650, hidden],
+        [9850, visible],
+        [10590, visible],
+        [10770, hidden],
       ]);
-      fade(".hcb-chat-stop", 12600, false);
-      fade(".hcb-chat-voice, .hcb-chat-done", 12780);
-      fade(".hcb-chat-actions", 13200);
+      fade(".hcb-chat-stop", 10590, false);
+      fade(".hcb-chat-voice, .hcb-chat-done", 10770);
+      fade(".hcb-chat-actions", 11190);
     },
   },
   books: {
-    steps: [0, 4000, 7100, 10900],
-    stills: [3300, 6250, 9900],
+    steps: [0, 3500, 5600, 8800],
+    stills: [2800, 5030, 8120],
     draw({ screen, type, press, track, fade }) {
-      screen(".gift-settings", 0, 4000);
-      screen(".gift-books", 4000, 10900);
+      screen(".gift-settings", 0, 3500);
+      screen(".gift-books", 3500, 8800);
       fade(".gift-switch span", 550);
       track(".gift-switch i", [
         [550, shown],
@@ -238,22 +259,22 @@ const stories = {
         [740, enter],
         [1180, shown],
       ]);
-      type(".gift-message", 1370, 2860);
-      press(".gift-update", 3420);
+      type(".gift-message", 1290, 2580);
+      press(".gift-update", 2920);
       track(".public-message", [
-        [4220, enter],
-        [4590, shown],
+        [3720, enter],
+        [4090, shown],
       ]);
       track(".gift-table", [
-        [4520, enter],
-        [5020, shown],
+        [4020, enter],
+        [4520, shown],
       ]);
-      fade(".gift-placeholder", 7110, false);
-      type(".gift-filter", 7330, 8170);
-      fade(".gift-clear", 8240);
+      fade(".gift-placeholder", 5610, false);
+      type(".gift-filter", 5830, 6670);
+      fade(".gift-clear", 6740);
       track(".gift-match ~ div", [
-        [8240, shown],
-        [8620, exit],
+        [6740, shown],
+        [7120, exit],
       ]);
     },
   },
