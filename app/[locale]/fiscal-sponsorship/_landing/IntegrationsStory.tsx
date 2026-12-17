@@ -1,0 +1,198 @@
+import { useTranslations } from "next-intl";
+import { StoryControls } from "./StoryControls";
+export function IntegrationsStory() {
+  const t = useTranslations("HcbLanding.tour.integrations");
+  return (
+    <div className="gift-story">
+      <span className="gift-description">{t("description")}</span>
+      <div className="gift-stage hcb-chat" aria-hidden="true">
+        <div className="hcb-chat-request">
+          <div className="hcb-chat-question">Which Reboot charges need receipts?</div>
+          <div className="hcb-chat-lookup">
+            <div className="hcb-chat-activity">
+              <img src="/fiscal-sponsorship/landing/hcb.svg" alt="" /> Searched HCB transactions
+              <svg viewBox="0 0 24 24">
+                <path d="m9 6 6 6-6 6" />
+              </svg>
+            </div>
+            <div className="hcb-chat-ledger">
+              <div className="hcb-chat-row">
+                <span>Date</span>
+                <span>Merchant</span>
+                <span>Amount</span>
+              </div>
+              <div className="hcb-chat-row">
+                <span>Dec 12</span>
+                <span>Print Shop</span>
+                <span>$800</span>
+              </div>
+              <div className="hcb-chat-row">
+                <span>Dec 10</span>
+                <span>USPS</span>
+                <span>$150</span>
+              </div>
+              <div className="hcb-chat-row">
+                <span>Dec 8</span>
+                <span>Staples</span>
+                <span>$32</span>
+              </div>
+            </div>
+            <div className="hcb-chat-total">
+              These 3 charges total <strong>$982</strong>.
+            </div>
+          </div>
+          <div className="gift-stack hcb-chat-reply">
+            <div className="hcb-chat-tools hcb-chat-compose hcb-chat-idle">
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5v14" />
+              </svg>
+              <span className="hcb-chat-placeholder">Ask anything</span>
+              <svg viewBox="0 0 24 24">
+                <path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v4" />
+              </svg>
+              <svg className="hcb-chat-round" viewBox="0 0 24 24">
+                <path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4" />
+              </svg>
+            </div>
+            <div className="hcb-chat-compose hcb-chat-attachments">
+              <div className="hcb-chat-files">
+                <div className="hcb-chat-file">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6M9 17h4" />
+                  </svg>
+                  <span>
+                    printing.pdf<small>PDF</small>
+                  </span>
+                </div>
+              </div>
+              <div className="hcb-chat-prompt">
+                <span className="gift-text">
+                  <span>Here’s one. Find the rest in Gmail.</span>
+                </span>
+              </div>
+              <div className="hcb-chat-tools">
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5v14" />
+                </svg>
+                <span className="hcb-chat-app">
+                  <img src="/fiscal-sponsorship/landing/hcb.svg" alt="" /> HCB
+                </span>
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v4" />
+                </svg>
+                <svg className="hcb-chat-round" viewBox="0 0 24 24">
+                  <path d="M12 20V4m-7 7 7-7 7 7" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="hcb-chat-results">
+          <div className="hcb-chat-files">
+            <div className="hcb-chat-file">
+              <svg viewBox="0 0 24 24">
+                <path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6M9 17h4" />
+              </svg>
+              <span>
+                printing.pdf<small>PDF</small>
+              </span>
+            </div>
+          </div>
+          <div className="hcb-chat-question">Here’s one. Find the rest in Gmail.</div>
+          <div className="hcb-chat-activity">
+            <img src="/fiscal-sponsorship/landing/gmail.png" alt="" />
+            <span className="gift-stack">
+              <span className="hcb-chat-working">Searching Gmail…</span>
+              <span className="hcb-chat-used">Found 2 receipts in Gmail</span>
+            </span>
+            <svg viewBox="0 0 24 24">
+              <path d="m9 6 6 6-6 6" />
+            </svg>
+          </div>
+          <div className="hcb-chat-table">
+            <div className="hcb-chat-row">
+              <span>Source</span>
+              <span>Merchant</span>
+              <span>Amount</span>
+            </div>
+            <div className="hcb-chat-row">
+              <span>Chat</span>
+              <span>Print Shop</span>
+              <span>$800</span>
+            </div>
+            <div className="hcb-chat-row">
+              <span>Gmail</span>
+              <span>USPS</span>
+              <span>$150</span>
+            </div>
+            <div className="hcb-chat-row">
+              <span>Gmail</span>
+              <span>Staples</span>
+              <span>$32</span>
+            </div>
+          </div>
+          <div className="hcb-chat-success">
+            <div className="gift-stack hcb-chat-response">
+              <span className="hcb-chat-uploading">Uploading 3 receipts to HCB…</span>
+              <span className="hcb-chat-done">
+                I matched and uploaded <strong>all 3 receipts</strong> to Reboot’s transactions in
+                HCB.
+              </span>
+            </div>
+            <div className="hcb-chat-actions">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 9h12v12H9zM5 15H3V3h12v2" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M6 10H2v11h4zM6 10l6-8q3 0 2 4l-1 3h7q2 0 1 4l-2 8H6" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M6 14H2V3h4zM6 14l6 8q3 0 2-4l-1-3h7q2 0 1-4l-2-8H6" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M4 10a8 8 0 0 1 14-3l2 3m0-5v5h-5M20 14a8 8 0 0 1-14 3l-2-3m0 5v-5h5" />
+              </svg>
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h.1M12 12h.1M19 12h.1" />
+              </svg>
+            </div>
+          </div>
+          <div className="hcb-chat-tools hcb-chat-compose">
+            <svg viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5v14" />
+            </svg>
+            <span className="hcb-chat-placeholder">Ask anything</span>
+            <svg viewBox="0 0 24 24">
+              <path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v4" />
+            </svg>
+            <svg className="hcb-chat-round" viewBox="0 0 24 24">
+              <rect className="hcb-chat-stop" x="5" y="5" width="14" height="14" rx="2" />
+              <path className="hcb-chat-voice" d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4" />
+            </svg>
+          </div>
+        </div>
+        <div className="hcb-chat-bar">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 6q0-3 3-3h12q3 0 3 3v12q0 3-3 3H6q-3 0-3-3zM9 3v18" />
+          </svg>
+          <span>
+            ChatGPT{" "}
+            <svg viewBox="0 0 24 24">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </span>
+          <svg viewBox="0 0 24 24">
+            <path d="M12 4H6a3 3 0 0 0-3 3v11a3 3 0 0 0 3 3h11a3 3 0 0 0 3-3v-6M9 15l1-4 9-9 3 3-9 9z" />
+          </svg>
+          <svg viewBox="0 0 24 24">
+            <path d="M5 12h.1M12 12h.1M19 12h.1" />
+          </svg>
+        </div>
+      </div>
+      <StoryControls steps={[t("step1"), t("step2"), t("step3"), t("step4")]} />
+    </div>
+  );
+}

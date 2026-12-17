@@ -307,13 +307,13 @@
   {
     "name": "Manu Gurudath",
     "department": "HCB",
-    "role": "Engineering Contributor",
+    "role": "Engineering",
     "acknowledged": false,
-    "bio": "",
+    "bio": "Manu is a software engineer at HCB, helping decide how it looks, feels, and works, and building the payments infrastructure that powers it. Manu joined Hack Club in 2024 and studies Computer Science at UC Riverside.",
     "slackId": "U04C8LLPKS7",
     "email": "manu",
-    "website": "",
-    "avatar": "https://cachet.hackclub.com/users/U04C8LLPKS7/r"
+    "website": "https://bymanu.me",
+    "avatar": "https://cdn.hackclub.com/01a27a35-5e72-75d5-bae2-bd780f208756/image.png"
   },
   {
     "name": "Lilia Dostie",
@@ -667,14 +667,15 @@
   {
     "name": "Euan Ripper",
     "department": "HQ",
-    "role": "Engineering",
+    "role": "YSWS Player-Coach",
     "acknowledged": false,
     "bio": "Euan learned to code to automate a boring job at 16, He realised he loved coding and making so started to teach robotics to younger kids and now is building programs to teach kids all around the world at Hack Club",
     "bioHackFoundation": "",
     "slackId": "U06T30DNB3L",
     "email": "euan",
     "website": "",
-    "avatar": "https://i.ibb.co/nsDXYvPZ/Euan.jpg"
+    "avatar": "https://cdn.hackclub.com/01a27668-051f-730f-a877-daf05eb18c25/af26d276-d6e9-47a7-b5f4-a3e3acd6d8e9-image.png",
+    "staff": true
   },
   {
     "name": "Evan Gan",

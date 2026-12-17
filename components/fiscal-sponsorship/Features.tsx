@@ -18,87 +18,10 @@ export function Features() {
       }}
     >
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
-        <div style={{ marginBottom: "2rem" }}>
-          <h2
-            style={{
-              fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
-              fontSize: "40px",
-              fontWeight: 400,
-              color: FISCAL_COLORS.text,
-              margin: 0,
-              marginBottom: "1rem",
-              maxWidth: "55ch",
-              lineHeight: 1.2,
-            }}
-          >
-            {t("headline")}
-          </h2>
-          <p
-            style={{
-              fontSize: "20px",
-              fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-              color: FISCAL_COLORS.text,
-              margin: 0,
-              marginBottom: "1rem",
-              maxWidth: "55ch",
-              lineHeight: 1.5,
-            }}
-          >
-            {t("subtext")}
-          </p>
-        </div>
-
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-            gap: "2rem",
-            marginTop: "2rem",
-            marginBottom: "3rem",
-          }}
-        >
-          {FISCAL_FEATURES.map((feature) => (
-            <div
-              key={feature.icon}
-              style={{
-                display: "flex",
-                gap: "1rem",
-              }}
-            >
-              <div
-                style={{
-                  flexShrink: 0,
-                  width: "40px",
-                  height: "40px",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  color: FISCAL_COLORS.primary,
-                }}
-              >
-                <Icon glyph={feature.icon} size={40} />
-              </div>
-              <div>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
-                    color: FISCAL_COLORS.text,
-                    margin: 0,
-                    lineHeight: 1.375,
-                  }}
-                >
-                  <strong>{t(`${feature.icon}.name`)}</strong> {t(`${feature.icon}.body`)}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-
         <div
           style={{
             maxWidth: "680px",
-            margin: "3rem auto 0",
+            margin: "0 auto clamp(2rem, 4vw, 3rem)",
             textAlign: "center",
           }}
         >
@@ -138,6 +61,82 @@ export function Features() {
               {t("openSourceGithub")}
             </p>
           </a>
+        </div>
+
+        <div style={{ marginBottom: "2rem" }}>
+          <h2
+            style={{
+              fontFamily: FISCAL_TYPOGRAPHY.headlineFont,
+              fontSize: "40px",
+              fontWeight: 400,
+              color: FISCAL_COLORS.text,
+              margin: 0,
+              marginBottom: "1rem",
+              maxWidth: "55ch",
+              lineHeight: 1.2,
+            }}
+          >
+            {t("headline")}
+          </h2>
+          <p
+            style={{
+              fontSize: "20px",
+              fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
+              color: FISCAL_COLORS.text,
+              margin: 0,
+              marginBottom: "1rem",
+              lineHeight: 1.5,
+              textWrap: "balance",
+            }}
+          >
+            {t("subtext")}
+          </p>
+        </div>
+
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
+            gap: "2rem",
+            marginTop: "2rem",
+          }}
+        >
+          {FISCAL_FEATURES.map((feature) => (
+            <div
+              key={feature.icon}
+              style={{
+                display: "flex",
+                gap: "1rem",
+              }}
+            >
+              <div
+                style={{
+                  flexShrink: 0,
+                  width: "40px",
+                  height: "40px",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  color: FISCAL_COLORS.primary,
+                }}
+              >
+                <Icon glyph={feature.icon} size={40} />
+              </div>
+              <div>
+                <p
+                  style={{
+                    fontSize: "20px",
+                    fontFamily: FISCAL_TYPOGRAPHY.bodyFont,
+                    color: FISCAL_COLORS.text,
+                    margin: 0,
+                    lineHeight: 1.375,
+                  }}
+                >
+                  <strong>{t(`${feature.icon}.name`)}</strong> {t(`${feature.icon}.body`)}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 

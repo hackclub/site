@@ -821,15 +821,15 @@
   },
   "Hcb": {
     "metaTitle": "Fiscal Sponsorship — Hack Club",
-    "metaDescription": "Start your nonprofit with HCB: a 501(c)(3) legal entity, bank account, automatic taxes and accounting, and best-in-class software.",
-    "heroTitleLine1": "The foundation",
-    "heroTitleLine2": "of your nonprofit.",
-    "heroBody": "Start your nonprofit with The Hack Foundation's <strong>fiscal sponsorship program, HCB</strong>: a 501(c)(3) legal entity, bank account, automatic taxes & accounting, and best-in-class software.",
+    "metaDescription": "Run a charitable project under The Hack Foundation’s 501(c)(3) status. Accept donations and grants with HCB for 7% of incoming revenue, with no upfront fee.",
+    "heroTitleLine1": "Fast, high quality",
+    "heroTitleLine2": "fiscal sponsorship.",
+    "heroBody": "Become a 501(c)(3) nonprofit through HCB by Hack Club, a Model A fiscal sponsor. <br></br>Get an app, cards, payroll, DAF / foundation donations, and API.<sub>For groups with budgets from $50k-$10m+/year or youth-involved. Fee: 7%</sub>",
     "referredBy": "Referred by:",
     "applyNow": "Apply now",
-    "grantAlertTitle": "Need a fiscal sponsor for your AI safety project?",
-    "grantAlertBody": "Already funded? Email Melanie and Paul at <email></email> and we'll get you set up fast.",
-    "grantAlertCta": "Get in touch",
+    "grantAlertTitle": "Working on AI safety?",
+    "grantAlertBody": "AI safety teams funded by Coefficient Giving, SFF, Longview, and BlueDot run on HCB. Get a dedicated contact, real-time reconciliation, and global payouts. Teams raise $40M+ a year.",
+    "grantAlertCta": "Explore HCB for AI safety",
     "appStoreAlt": "Download on the App Store",
     "googlePlayAlt": "Get it on Google Play",
     "pocketTitle": "HCB in your <primary>pocket</primary>",
@@ -845,7 +845,7 @@
     "readOurStory": "Read our story",
     "installs": "{count} installs",
     "mobileMockupAlt": "HCB mobile app mockup",
-    "orgsTitle": "Powering nonprofits at every scale",
+    "orgsTitle": "Powering nonprofits at every scale.",
     "statProcessed": "processed transactions",
     "statProjects": "projects",
     "statSince": "serving nonprofits since",
@@ -865,8 +865,8 @@
     "builtByP1": "As <home>Hack Club</home> grew, we needed a way to empower our members. We currently have over 60,000 high schoolers involved in Hack Club with over 400 clubs around the world.",
     "builtByP2": "We started HCB in 2018 to support teen-led clubs and hackathons. After showing it to our educational partners, we knew we had tapped into something much larger. Today, HCB removes financial and legal barriers for thousands doing good in their community.",
     "builtByEnvironment": "As part of our commitment to the environment, funding for HCB's operations and staff will never come from the <fossil>fossil fuel industry</fossil>.",
-    "openSourceTitle": "Open source infrastructure for fiscally sponsored organizations.",
-    "openSourceBody": "HCB is open source and built in public, like many other Hack Club projects. Join us in building the infrastructure powering fiscally sponsored organizations around the world.",
+    "openSourceTitle": "Fully open source.",
+    "openSourceBody": "HCB is open source and built in public, like many other Hack Club projects.",
     "starOnGithub": "Star on GitHub",
     "readAnnouncement": "Read the announcement",
     "gourceAlt": "HCB commit history visualised with Gource",
@@ -876,6 +876,326 @@
     "avatarAlt": "{name}'s HCB avatar",
     "contactQuestions": "Questions? Email <email></email> or call <phone></phone>",
     "contactNotice": "HCB Visa® Commercial cards are powered by Stripe and issued by Celtic Bank."
+  },
+  "HcbLanding": {
+    "pageLabel": "HCB fiscal sponsorship",
+    "nav": {
+      "label": "HCB sections",
+      "breadcrumb": "Fiscal sponsorship",
+      "howItWorks": "How it works",
+      "projects": "Projects",
+      "pricing": "Pricing",
+      "compare": "Compare",
+      "forFunders": "For funders",
+      "forAiSafety": "For AI safety",
+      "aiSafetyShort": "AI safety",
+      "apply": "Apply",
+      "signIn": "Sign in"
+    },
+    "hero": {
+      "label": "Fiscal sponsorship by Hack Club",
+      "referredBy": "<b>Referred by</b> {referral}",
+      "title": "<line>Raise more through</line><line>fiscal sponsorship</line>",
+      "lead": "With HCB, you can accept grants and donations without starting your own <nowrap>501(c)(3)</nowrap> nonprofit.",
+      "apply": "Apply now",
+      "compare": "Compare options",
+      "pricing": "See pricing",
+      "whoCanApply": "Who can apply?",
+      "cardLabel": "Freeze sample card",
+      "cardActive": "ACTIVE",
+      "cardFrozen": "FROZEN",
+      "cardPrompt": "Done using this card? <action>Click to freeze.</action>",
+      "cardFrozenHint": "Frozen. Unfreeze anytime.",
+      "photoLaptopAlt": "Students working together on a laptop",
+      "photoAssembleAlt": "Hackers gathered at Assemble",
+      "photoBeachAlt": "Hack Club members greeting the camera at a beach gathering"
+    },
+    "funders": {
+      "label": "Funder logos",
+      "play": "Play funder logos",
+      "pause": "Pause funder logos"
+    },
+    "aiSafety": {
+      "title": "Working on AI safety?",
+      "body": "AI safety teams funded by Coefficient Giving, SFF, Longview, and BlueDot raise $40M+ a year on HCB. <extra>Get a dedicated contact, real-time reconciliation, and global payouts.</extra>",
+      "cta": "HCB for AI safety"
+    },
+    "audits": {
+      "summary": "Clean CPA audits (FY2021\u202f–\u202fFY2025)",
+      "auditsLink": "Audits & Form 990s",
+      "fundersLink": "Guide for funders"
+    },
+    "testimonials": {
+      "label": "What project leaders say about HCB",
+      "jasmineQuote": "“HCB’s platform has made it possible to scale Reboot’s team and operations in a way that would be otherwise impossible. The platform is extremely transparent and easy to use; and the team is incredibly kind and responsive.”",
+      "jasmineRaised": "$400K+ raised on HCB",
+      "jasmineRole": "Co-founder of <link>Reboot</link> <funders>(Ford, Omidyar)</funders>",
+      "richardQuote": "“HCB has been an excellent fiscal sponsor that we now routinely suggest to others. Their platform, and especially their amazingly, weirdly speedy team, has made our work a breeze.”",
+      "richardRaised": "$1.1M+ raised on HCB",
+      "richardRole": "Co-organizer of <link>CURIOSS</link> <funders>(Alfred P. Sloan Foundation)</funders>"
+    },
+    "tour": {
+      "title": "What HCB handles for you.",
+      "label": "HCB product tour",
+      "intro": "Your project operates under The Hack Foundation’s <nowrap>501(c)(3)</nowrap>. You decide how to spend your budget. We handle the bookkeeping, tax filings, and paperwork your funders need.",
+      "pause": "Pause animation",
+      "play": "Play animation",
+      "replay": "Replay animation",
+      "donations": {
+        "title": "Receive grants and donations",
+        "body": "<p>Share a donation page to fund a community workshop or the next issue of your magazine. Supporters can give once or monthly, and HCB emails each donor a receipt with your thank-you note. We also sign grant agreements and accept wire transfers and gifts from donor-advised funds.</p>",
+        "caption": "Sample donation to Reboot",
+        "description": "Alex Example gives $50 to Reboot and receives an email receipt. The balance rises from $1,200 to $1,250. Sam Rivera makes another $25 donation by tapping a card on the team’s iPhone.",
+        "step1": "Donation",
+        "step2": "Receipt",
+        "step3": "Balance",
+        "step4": "Card"
+      },
+      "integrations": {
+        "title": "Use the API and MCP",
+        "body": "<p>Use the <api>HCB API</api> to pull transactions into your own reports or show live fundraising totals on your website.</p><p>Use <mcp>MCP</mcp> to connect HCB to your favorite AI assistant, like Claude or ChatGPT. Upload receipts right in the chat. If you’ve connected Gmail, ask your assistant to find missing receipts in your inbox.</p>",
+        "caption": "Finding transactions and uploading receipts in ChatGPT via MCP",
+        "description": "ChatGPT finds three Reboot transactions missing receipts, totaling $982. A teammate attaches one receipt and asks ChatGPT to find the other two in their connected Gmail account. ChatGPT matches each to a charge and confirms the upload to HCB.",
+        "step1": "Search",
+        "step2": "Attach",
+        "step3": "Gmail",
+        "step4": "Upload"
+      },
+      "cards": {
+        "title": "Issue team cards",
+        "body": "<p>Give teammates physical Visa cards for workshop supplies or virtual cards for software subscriptions so they don’t have to pay out of pocket. Set a spending limit for each person. Teammates can reply to a purchase notification with a photo of the receipt.</p>",
+        "caption": "Team cards in HCB",
+        "description": "A teammate issues a virtual card, spends $32 at Print Shop and replies to the charge email with a receipt. The email updates to show the receipt is attached.",
+        "step1": "Issue",
+        "step2": "Card",
+        "step3": "Spend",
+        "step4": "Receipt"
+      },
+      "reimbursements": {
+        "title": "Reimburse volunteers",
+        "body": "<p>Send volunteers a link to upload receipts and choose how to get paid back. After you approve their expenses, HCB reviews the report, which can take up to two business days. We can then send money to US bank accounts by same-day ACH if we meet the cutoff.</p>",
+        "caption": "Reimbursing a volunteer for a hotel stay",
+        "description": "Reboot invites Sam Rivera to submit trip expenses. Sam uploads a hotel receipt. The team approves the $128 report and HCB reimburses Sam by ACH after review.",
+        "step1": "Invite",
+        "step2": "Upload",
+        "step3": "Approve",
+        "step4": "Paid"
+      },
+      "contractors": {
+        "title": "Pay contractors",
+        "body": "<p>Set a rate and sign the agreement. HCB reviews it and invites your contractor to submit a tax form, sign and choose how to get paid. You approve their invoices. We pay them by ACH, check, wire or Wise and send a 1099 when required.</p>",
+        "caption": "Paying an illustrator for Reboot’s winter cover",
+        "description": "Reboot offers Maya Chen $750 to illustrate a magazine cover. After Reboot signs and HCB reviews the contract, Maya submits tax information, signs and adds a payout method. Reboot approves her invoice and HCB pays her by ACH.",
+        "step1": "Invite",
+        "step2": "Setup",
+        "step3": "Invoice",
+        "step4": "Paid"
+      },
+      "books": {
+        "title": "Share your books",
+        "body": "<p>Turn on Transparency Mode to let anyone see where your funding goes. Visitors can search your transactions and see amounts, merchant names, and memos without signing in. <ledger>See Reboot’s public books</ledger></p>",
+        "caption": "A sample public ledger in Transparency Mode",
+        "description": "Reboot enables Transparency Mode and adds a welcome message. A visitor opens the public ledger and searches for Print Shop to find the $32 purchase.",
+        "step1": "Publish",
+        "step2": "Books",
+        "step3": "Search"
+      }
+    },
+    "projects": {
+      "title": "Funded on HCB.",
+      "body": "Projects on HCB raise over $40 million a year, with single grants as large as $5 million.",
+      "browseAll": "Browse all projects",
+      "rebootAlt": "Printed copies of Kernel magazine",
+      "rebootBadge": "$400K+ raised on HCB",
+      "rebootBody": "A publisher of <i>Kernel</i> magazine, with backing from Ford Foundation and Omidyar Network.",
+      "aiSecurityAlt": "A panel at the DC AI Security Forum",
+      "aiSecurityBadge": "Foundation-funded",
+      "aiSecurityBody": "A convening where researchers and security experts work to protect advanced AI models.",
+      "roboticsAlt": "Team 9101’s robot on the field",
+      "roboticsBadge": "Grant & donor funded",
+      "roboticsBody": "A Vermont high school team raising community grants to build robots for FIRST competitions."
+    },
+    "fees": {
+      "title": "Keep more of <line>what you raise.</line>",
+      "body": "A flat 7% fee. No setup costs or monthly minimums. Covers team cards, accounting, annual audits, Form 990s, and support.",
+      "notice": "International transfers and employer-of-record payroll are billed at cost.",
+      "compareLink": "Compare all three options",
+      "ifYouRaise": "If you raise",
+      "presetsLabel": "Budget presets",
+      "presetThousands": "${amount}k",
+      "presetMillions": "${amount}M",
+      "yearOneCost": "Year-one cost",
+      "range": "{low}\u202f–\u202f{high}",
+      "rangeNegative": "{low} to {high}",
+      "varies": "Varies",
+      "youKeep": "You keep {amount}",
+      "net": "Net {amount}",
+      "minimumAtZero": "Minimum fees may apply even at $0.",
+      "minimumMayApply": "A minimum fee may apply.",
+      "hcbDetail": "<tip>7% flat</tip>· $0 setup",
+      "sponsorName": "Another fiscal sponsor",
+      "sponsorDetail": "<tip>8\u202f–\u202f15% fee</tip> est.",
+      "nonprofitName": "New 501(c)(3)",
+      "nonprofitDetail": "<setup>Setup</setup>+<overhead>annual costs</overhead>",
+      "fineprint": "Nonprofit estimates include $1,000–$6,000 in startup costs even if you raise nothing. Sponsor estimates exclude any minimum fee."
+    },
+    "tips": {
+      "hcbTitle": "What does the 7% cover?",
+      "hcbBody": "A flat 7% fee. No setup costs or monthly minimums. Covers team cards, accounting, annual audits, Form 990s, and support. International transfers and employer-of-record payroll are billed at cost.",
+      "sponsorTitle": "How we estimate fiscal sponsor fees",
+      "sponsorBody": "With Model A sponsorship, your project is part of the fiscal sponsor’s nonprofit. The sponsorship fee estimate combines a <survey>2023 survey of fiscal sponsors</survey><range>(8\u202f–\u202f12%)</range> and <guide>Northeastern Law’s guide</guide><range>(10\u202f–\u202f15%)</range>.",
+      "sponsorMinimum": "Some fiscal sponsors charge a minimum annual fee even if you raise nothing.",
+      "setupTitle": "What does it cost to get started?",
+      "setupBody": "The <irs>IRS charges</irs> $600 for Form 1023 or $275 for Form 1023-EZ. Add state incorporation fees and about $1,250–$5,000 if you hire an attorney.",
+      "overheadTitle": "What affects annual costs?",
+      "overheadRange": "The low end assumes your team keeps its own books. The high end includes outside accounting and an audit, which some funders require.",
+      "overheadCosts": "<bookkeeping>Bookkeeping</bookkeeping> starts around $5,700 a year. Median premiums for <insurance>general liability and D&O insurance</insurance> total about $1,300 a year.",
+      "overheadFilings": "Budget for Form 990 preparation, state charity registration and any CPA review or audit a state or funder requires. HCB’s 7% includes <processing>card processing</processing> (typically 2.9% + 30¢).",
+      "waitTitle": "How long does IRS approval take?",
+      "waitBody": "The <irs>IRS</irs> decides 80% of Form 1023 applications within 191 days. If you qualify for Form 1023-EZ, it usually takes just a few weeks."
+    },
+    "comparison": {
+      "title": "How HCB compares.",
+      "body": "On your first day with HCB, you can publish a donation page, issue team cards, and send a funder five years of audits from The Hack Foundation.",
+      "gettingStarted": "Getting started",
+      "colSponsor": "Another fiscal sponsor",
+      "colNonprofit": "New nonprofit",
+      "included": "Included",
+      "varies": "Varies",
+      "yourTeam": "Your team",
+      "noneYet": "None yet",
+      "timeLabel": "Time to accept grants",
+      "timeHcb": "Days",
+      "timeSponsor": "<range>4\u202f–\u202f8+</range> weeks",
+      "timeNonprofit": "About 6 months (IRS)",
+      "startupLabel": "Startup costs",
+      "startupNonprofit": "$1k–$6k est.",
+      "feesLabel": "Fees or overhead",
+      "feesHcb": "7% flat",
+      "feesSponsor": "8\u202f–\u202f15% est.",
+      "feesSponsorNote": "Minimum may apply",
+      "feesNonprofit": "Varies by size",
+      "teamGroup": "What your team gets",
+      "toolsLabel": "Cards, dashboard & donation pages",
+      "toolsNonprofit": "Your software",
+      "bookkeepingLabel": "Bookkeeping & tax filing",
+      "payrollLabel": "Payroll & contractor payments",
+      "signsLabel": "Who signs grant agreements?",
+      "signsSponsor": "Fiscal sponsor",
+      "fundersGroup": "What funders can review",
+      "auditLabel": "Audit history",
+      "auditHcb": "5 clean years",
+      "form990Label": "Form 990 filings",
+      "form990Hcb": "Public",
+      "largestLabel": "Largest past grant",
+      "largestHcb": "$5M"
+    },
+    "questions": {
+      "title": "Questions?",
+      "contact": "Talk to our team on weekdays.",
+      "aiSafetyLink": "HCB for AI safety teams",
+      "whoTitle": "Who can apply?",
+      "whoIntro": "Your charitable project only needs to meet <b>one</b> of these criteria.",
+      "whoBudget": "Your annual budget is <b>$50,000 or more</b>.",
+      "whoFunder": "A <b>partner funder</b> introduced you to HCB.",
+      "whoYouth": "Teens or college students lead your project, or it serves young people. You can apply <b>at any budget</b>.",
+      "whoLink": "See the application",
+      "nonprofitTitle": "Do we need our own nonprofit?",
+      "nonprofitBody": "No. Your project becomes part of The Hack Foundation, a <nowrap>501(c)(3)</nowrap> nonprofit. This arrangement is called Model A fiscal sponsorship. You lead the project, and we handle bookkeeping and report its finances on our annual Form 990.",
+      "grantsTitle": "Does HCB give out grants?",
+      "grantsBody": "No. You find the funders and apply for grants. As your fiscal sponsor, The Hack Foundation signs grant agreements and receives the funds on your project’s behalf.",
+      "readyTitle": "What if our funder is ready to pay?",
+      "readyBody": "Email <email>hcb@hackclub.com</email> with the funder’s name, grant amount, and payment timeline. If you have a draft agreement, include it so we can review the terms and coordinate payment with your funder.",
+      "reviewTitle": "Can our funder review your finances?",
+      "reviewBody": "Yes. Share The Hack Foundation’s <audits>five consecutive clean audits and Form 990s</audits>, or send your grantmaker our <guide>guide for funders</guide>.",
+      "spendTitle": "Who decides how we spend the money?",
+      "spendBody": "You set the budget and decide what your project needs. The Hack Foundation checks that expenses support your charitable mission and follow the terms of each grant.",
+      "publicTitle": "Can we make our spending public?",
+      "publicBody": "Yes. Turn on Transparency Mode to publish a live ledger donors and funders can inspect anytime. See <ledger>Reboot’s public ledger</ledger>, or build custom tools with the <api>HCB API</api>."
+    },
+    "about": {
+      "photoAlt": "Teenagers gathered around a long worktable at a Hack Club event",
+      "title": "Run by The Hack Foundation.",
+      "body": "HCB is operated by The Hack Foundation (EIN 81-2908499), a <nowrap>501(c)(3)</nowrap> public charity with five consecutive clean CPA audits.",
+      "history": "Started at Hack Club in 2018, the same open-source platform now powers multi-million-dollar research groups, publications, and student teams.",
+      "meetLink": "Meet Hack Club",
+      "githubLink": "HCB on GitHub"
+    },
+    "closing": {
+      "label": "Apply for fiscal sponsorship",
+      "title": "Apply before your next grant deadline.",
+      "body": "Tell us what you’re building and who’s funding it. We’ll help you get ready to accept grants.",
+      "apply": "Apply now",
+      "talk": "Talk to our team"
+    }
+  },
+  "HcbFunderReadiness": {
+    "title": "Your funders already know and work with us.",
+    "subhead": "Teams on HCB raise $40M+ a year, with single grants up to $5M.",
+    "auditsLink": "Form 990s & audits",
+    "fundersLink": "For funders",
+    "logosAriaLabel": "Foundations and donor-advised funds whose grants have reached teams on HCB",
+    "fact1Title": "5 years of clean audits",
+    "fact1Body": "Five consecutive unmodified CPA audits (FY2021\u2011FY2025), ready for any foundation's due diligence.",
+    "fact2Title": "Take any check, any size",
+    "fact2Body": "Our public support base lets us receive single grants up to $50M+ via foundations, DAFs, wires, and stock without tipping IRS limits.",
+    "fact3Title": "Start raising this week",
+    "fact3Body": "Onboard in days instead of waiting months for a 501(c)(3), with grant agreements and funder paperwork turned around fast.",
+    "jasmineQuote": "HCB’s platform has made it possible to scale Reboot’s team and operations in a way that would be otherwise impossible. The platform is extremely transparent and easy to use; and the team is incredibly kind and responsive.",
+    "jasmineName": "Jasmine Sun",
+    "jasmineRaised": "$400K+ raised on HCB",
+    "jasmineRole": "Co-founder of <reboot>Reboot</reboot> (<ford>Ford</ford>, <omidyar>Omidyar</omidyar>) · Author of <nyt>\"Silicon Valley Is Bracing for a Permanent Underclass\"</nyt> (NYT) · Guest on <ezra>The Ezra Klein Show</ezra>",
+    "richardQuote": "HCB has been an excellent fiscal sponsor that we now routinely suggest to others. Their platform, and especially their amazingly, weirdly speedy team, has made our work a breeze. Cannot recommend enough.",
+    "richardName": "Richard Littauer",
+    "richardRaised": "$1.1M+ raised on HCB",
+    "richardRole": "Co-organizer of <curioss>CURIOSS</curioss> (<sloan>Alfred P. Sloan Foundation</sloan>) · Host of <sustain>Sustain OSS</sustain>"
+  },
+  "HcbFees": {
+    "title": "One simple, transparent fee:",
+    "rate": "7% of revenue.",
+    "subhead": "No setup fees, monthly minimums, or hidden card, legal, or audit charges.",
+    "missionTitle": "Good for good.",
+    "missionCovers": "Your fee covers bank fees, real-time ledger reconciliation, annual 990, annual audit, engineering, and fast, high-quality support.",
+    "missionNonprofit": "Hack Club is a nonprofit that, outside of HCB, runs free, high-quality STEM training programs for teens ages 13-18.",
+    "photoAlt": "Students learning JavaScript together on laptops at Hack Club Solstice",
+    "photoCaption": "Students learning JavaScript at Solstice, a Hack Club Day of Service workshop with the Boys & Girls Club of Lake County.",
+    "colCategory": "Category",
+    "colHcb": "HCB",
+    "colTraditional": "Traditional sponsors",
+    "colDiy": "Your own 501(c)(3)",
+    "rows": {
+      "cost": {
+        "label": "Cost",
+        "hcb": "7% flat, $0 min",
+        "traditional": "8-14% + minimums",
+        "diy": "$5k-$15k + 20-30% overhead"
+      },
+      "time": {
+        "label": "Time to start",
+        "hcb": "Days",
+        "traditional": "4-8+ weeks",
+        "diy": "6-12 months (Form 1023)"
+      },
+      "software": {
+        "label": "Tools & cards",
+        "hcb": "Live app, Visa cards & API",
+        "traditional": "Monthly PDFs & email",
+        "diy": "DIY bank, cards & payroll"
+      },
+      "compliance": {
+        "label": "Audits & 990",
+        "hcb": "Included (5 clean audits)",
+        "traditional": "Included",
+        "diy": "Hire CPA & lawyers"
+      },
+      "mission": {
+        "label": "Where fees go",
+        "hcb": "Hack Club, 501(c)(3)",
+        "traditional": "Overhead or for-profit co.",
+        "diy": "Vendors & admin"
+      }
+    },
+    "footnote": "International transfers and EOR payroll at provider cost. Outgoing wires under $500 cost $25."
   },
   "HcbDirectory": {
     "metaTitle": "Organization Directory | Hack Club",
@@ -1169,14 +1489,14 @@
     "learnMore": "Learn more"
   },
   "HcbFeatures": {
-    "headline": "Powerful financial tools built by our nonprofit, for yours.",
-    "subtext": "Since day one, we've built beautiful, self-serve software to empower you to raise and spend money without administrative hassle. We're also open source!",
-    "transparencyMode": "See <em>Reboot</em>'s finances in Transparency Mode",
-    "openSourceGithub": "See our open source on GitHub",
+    "headline": "What does HCB handle?",
+    "subtext": "You decide how to run your project. The Hack Foundation oversees charitable spending and handles accounting and tax reporting. Your team uses HCB to manage the money day to day.",
+    "transparencyMode": "See <em>Reboot</em>'s finances in Transparency mode",
+    "openSourceGithub": "See our open-source code on GitHub",
     "laptopAlt": "HCB dashboard shown in a laptop",
     "bank-account": {
       "name": "Receive foundation grants",
-      "body": "with tax-deductible 501(c)(3) status."
+      "body": "through The Hack Foundation as your fiscal sponsor."
     },
     "card": {
       "name": "Issue physical & virtual debit cards",
@@ -1195,20 +1515,20 @@
       "body": "to your team and optionally, public."
     },
     "docs": {
-      "name": "We file all your taxes",
-      "body": "automatically, including Form 990."
+      "name": "Simplify tax reporting",
+      "body": "with your project included in The Hack Foundation’s Form 990."
     },
     "admin": {
-      "name": "Pay team members",
-      "body": "with built-in payroll."
+      "name": "Pay U.S. employees",
+      "body": "through HCB payroll."
     },
     "support": {
       "name": "Accept donations of any size",
       "body": "with a custom, embeddable online form."
     },
     "leader": {
-      "name": "Get 24-hour support",
-      "body": "on weekdays with a dedicated point of contact."
+      "name": "Get weekday support",
+      "body": "from the HCB team by email or phone."
     }
   },
   "HcbCategories": {

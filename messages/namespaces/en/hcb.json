@@ -1,33 +1,20 @@
 {
   "Hcb": {
     "metaTitle": "Fiscal Sponsorship — Hack Club",
-    "metaDescription": "Start your nonprofit with HCB: a 501(c)(3) legal entity, bank account, automatic taxes and accounting, and best-in-class software.",
-    "heroTitleLine1": "The foundation",
-    "heroTitleLine2": "of your nonprofit.",
-    "heroBody": "Start your nonprofit with The Hack Foundation's <strong>fiscal sponsorship program, HCB</strong>: a 501(c)(3) legal entity, bank account, automatic taxes & accounting, and best-in-class software.",
+    "metaDescription": "Run a charitable project under The Hack Foundation’s 501(c)(3) status. Accept donations and grants with HCB for 7% of incoming revenue, with no upfront fee.",
+    "heroTitleLine1": "Fast, high quality",
+    "heroTitleLine2": "fiscal sponsorship.",
+    "heroBody": "Become a 501(c)(3) nonprofit through HCB by Hack Club, a Model A fiscal sponsor. <br></br>Get an app, cards, payroll, DAF / foundation donations, and API.<sub>For groups with budgets from $50k-$10m+/year or youth-involved. Fee: 7%</sub>",
     "referredBy": "Referred by:",
     "applyNow": "Apply now",
-    "grantAlertTitle": "Need a fiscal sponsor for your AI safety project?",
-    "grantAlertBody": "Already funded? Email Melanie and Paul at <email></email> and we'll get you set up fast.",
-    "grantAlertCta": "Get in touch",
+    "grantAlertTitle": "Working on AI safety?",
+    "grantAlertBody": "AI safety teams funded by Coefficient Giving, SFF, Longview, and BlueDot raise $40M+ a year on HCB. Get a dedicated contact, real-time reconciliation, and global payouts.",
+    "grantAlertCta": "HCB for AI safety",
     "appStoreAlt": "Download on the App Store",
     "googlePlayAlt": "Get it on Google Play",
-    "pocketTitle": "HCB in your <primary>pocket</primary>",
-    "pocketBody": "The official mobile app lets you manage your organization's finances, issue cards, and more!",
-    "pocketFeatureSpendingTitle": "See your organization's spending",
-    "pocketFeatureSpendingBody": "Stay up to date on your organization's balance and transactions.",
-    "pocketFeatureTapTitle": "Accept Tap to Pay donations",
-    "pocketFeatureTapBody": "No extra hardware required! Tap any card against your phone.",
-    "pocketFeatureCardsTitle": "Issue, manage, and add cards",
-    "pocketFeatureCardsBody": "Add cards to Apple Wallet and Google Wallet directly.",
-    "pocketFeatureReceiptsTitle": "Upload receipts the easy way",
-    "pocketFeatureReceiptsBody": "Quickly snap a photo or upload a file!",
-    "readOurStory": "Read our story",
-    "installs": "{count} installs",
-    "mobileMockupAlt": "HCB mobile app mockup",
-    "orgsTitle": "Powering nonprofits at every scale",
+    "orgsTitle": "Powering nonprofits at every scale.",
     "statProcessed": "processed transactions",
-    "statProjects": "projects",
+    "statProjects": "organizations",
     "statSince": "serving nonprofits since",
     "seeMoreOrgs": "See more organizations",
     "feesTitle": "One simple, transparent fee:",
@@ -40,13 +27,13 @@
     "noSubscriptionFees": "No subscription fees.",
     "noCheckDepositFees": "No check deposit fees.",
     "noCreditCardProcessingFees": "No credit card processing fees.",
-    "builtByTitle": "Built by Hack Club",
+    "builtByTitle": "Built by Hack Club.",
     "builtByCollageAlt": "Thousands of teenagers attend Hack Club events like this",
     "builtByP1": "As <home>Hack Club</home> grew, we needed a way to empower our members. We currently have over 60,000 high schoolers involved in Hack Club with over 400 clubs around the world.",
     "builtByP2": "We started HCB in 2018 to support teen-led clubs and hackathons. After showing it to our educational partners, we knew we had tapped into something much larger. Today, HCB removes financial and legal barriers for thousands doing good in their community.",
     "builtByEnvironment": "As part of our commitment to the environment, funding for HCB's operations and staff will never come from the <fossil>fossil fuel industry</fossil>.",
-    "openSourceTitle": "Open source infrastructure for fiscally sponsored organizations.",
-    "openSourceBody": "HCB is open source and built in public, like many other Hack Club projects. Join us in building the infrastructure powering fiscally sponsored organizations around the world.",
+    "openSourceTitle": "Fully open source.",
+    "openSourceBody": "HCB is open source and built in public, like many other Hack Club projects.",
     "starOnGithub": "Star on GitHub",
     "readAnnouncement": "Read the announcement",
     "gourceAlt": "HCB commit history visualised with Gource",
@@ -57,13 +44,81 @@
     "contactQuestions": "Questions? Email <email></email> or call <phone></phone>",
     "contactNotice": "HCB Visa® Commercial cards are powered by Stripe and issued by Celtic Bank."
   },
+  "HcbFunderReadiness": {
+    "title": "Your funders already know and work with us.",
+    "subhead": "Teams on HCB raise $40M+ a year, with single grants up to $5M.",
+    "auditsLink": "Form 990s & audits",
+    "fundersLink": "For funders",
+    "logosAriaLabel": "Foundations and donor-advised funds whose grants have reached teams on HCB",
+    "fact1Title": "5 years of clean audits",
+    "fact1Body": "Five consecutive unmodified CPA audits (FY2021\u2011FY2025), ready for any foundation's due diligence.",
+    "fact2Title": "Take any check, any size",
+    "fact2Body": "Our public support base lets us receive single grants up to $50M+ via foundations, DAFs, wires, and stock without tipping IRS limits.",
+    "fact3Title": "Start raising this week",
+    "fact3Body": "Onboard in days instead of waiting months for a 501(c)(3), with grant agreements and funder paperwork turned around fast.",
+    "jasmineQuote": "HCB’s platform has made it possible to scale Reboot’s team and operations in a way that would be otherwise impossible. The platform is extremely transparent and easy to use; and the team is incredibly kind and responsive.",
+    "jasmineName": "Jasmine Sun",
+    "jasmineRaised": "$400K+ raised on HCB",
+    "jasmineRole": "Co-founder of <reboot>Reboot</reboot> (<ford>Ford</ford>, <omidyar>Omidyar</omidyar>) · Author of <nyt>\"Silicon Valley Is Bracing for a Permanent Underclass\"</nyt> (NYT) · Guest on <ezra>The Ezra Klein Show</ezra>",
+    "richardQuote": "HCB has been an excellent fiscal sponsor that we now routinely suggest to others. Their platform, and especially their amazingly, weirdly speedy team, has made our work a breeze. Cannot recommend enough.",
+    "richardName": "Richard Littauer",
+    "richardRaised": "$1.1M+ raised on HCB",
+    "richardRole": "Co-organizer of <curioss>CURIOSS</curioss> (<sloan>Alfred P. Sloan Foundation</sloan>) · Host of <sustain>Sustain OSS</sustain>"
+  },
+  "HcbFees": {
+    "title": "One simple, transparent fee:",
+    "rate": "7% of revenue.",
+    "subhead": "No setup fees, monthly minimums, or hidden card, legal, or audit charges.",
+    "missionTitle": "Good for good.",
+    "missionCovers": "Your fee covers bank fees, real-time ledger reconciliation, annual 990, annual audit, engineering, and fast, high-quality support.",
+    "missionNonprofit": "Hack Club is a nonprofit that, outside of HCB, runs free, high-quality STEM training programs for teens ages 13-18.",
+    "photoAlt": "Students learning JavaScript together on laptops at Hack Club Solstice",
+    "photoCaption": "Students learning JavaScript at Solstice, a Hack Club Day of Service workshop with the Boys & Girls Club of Lake County.",
+    "colCategory": "Category",
+    "colHcb": "HCB",
+    "colTraditional": "Traditional sponsors",
+    "colDiy": "Your own 501(c)(3)",
+    "rows": {
+      "cost": {
+        "label": "Cost",
+        "hcb": "7% flat, $0 min",
+        "traditional": "8-14% + minimums",
+        "diy": "$5k-$15k + 20-30% overhead"
+      },
+      "time": {
+        "label": "Time to start",
+        "hcb": "Days",
+        "traditional": "4-8+ weeks",
+        "diy": "6-12 months (Form 1023)"
+      },
+      "software": {
+        "label": "Tools & cards",
+        "hcb": "Live app, Visa cards & API",
+        "traditional": "Monthly PDFs & email",
+        "diy": "DIY bank, cards & payroll"
+      },
+      "compliance": {
+        "label": "Audits & 990",
+        "hcb": "Included (5 clean audits)",
+        "traditional": "Included",
+        "diy": "Hire CPA & lawyers"
+      },
+      "mission": {
+        "label": "Where fees go",
+        "hcb": "Hack Club, 501(c)(3)",
+        "traditional": "Overhead or for-profit co.",
+        "diy": "Vendors & admin"
+      }
+    },
+    "footnote": "International transfers and EOR payroll at provider cost. Outgoing wires under $500 cost $25."
+  },
   "HcbDirectory": {
-    "metaTitle": "Organization Directory | Hack Club",
+    "metaTitle": "Organization Directory – Hack Club",
     "metaDescription": "Discover the amazing organizations and projects using HCB for fiscal sponsorship.",
     "metaBrowseAll": "Browse the organizations building on HCB.",
     "metaBrowseCategory": "Browse HCB organizations in the {category} category.",
-    "metaInRegion": "{category} in {region} | Hack Club",
-    "metaDirectoryInRegion": "Organization Directory in {region} | Hack Club",
+    "metaInRegion": "{category} in {region} – Hack Club",
+    "metaDirectoryInRegion": "Organization Directory in {region} – Hack Club",
     "metaBrowseRegion": "Browse HCB organizations across {region}.",
     "metaBrowseCategoryRegion": "Browse HCB organizations in {category} across {region}.",
     "title": "Organization Directory",
@@ -82,9 +137,9 @@
     "regions": "Regions",
     "filterByCategory": "Filter by category",
     "filterByRegion": "Filter by region",
-    "climateMetaTitle": "Climate Organizations | Hack Club",
+    "climateMetaTitle": "Climate Organizations – Hack Club",
     "climateMetaDescription": "Climate-focused organizations using HCB to accelerate environmental action and sustainability initiatives.",
-    "climateMetaInRegion": "Climate Organizations in {region} | Hack Club",
+    "climateMetaInRegion": "Climate Organizations in {region} – Hack Club",
     "climateMetaBrowseRegion": "Discover climate-focused organizations in {region}.",
     "climateTitle": "Climate Organizations",
     "climateTitleInRegion": "Climate in {region}",
@@ -93,7 +148,7 @@
     "noClimateBody": "Try a different search term or region."
   },
   "HcbFirst": {
-    "metaTitle": "Financial Toolkit for FIRST Teams | HCB",
+    "metaTitle": "Financial Toolkit for FIRST Teams – HCB",
     "metaDescription": "HCB is the ultimate booster club for FRC, FTC, and FLL teams to receive grants, fundraise, make purchases, and much more.",
     "heroTitle": "The ultimate booster club for <highlight>FRC, FTC, and FLL teams</highlight>.",
     "badgeNonprofit": "Nonprofit status",
@@ -134,7 +189,7 @@
     "seeOurFinances": "See our finances."
   },
   "HcbDI": {
-    "metaTitle": "Destination Imagination Team Fundraising and Finances | HCB",
+    "metaTitle": "Destination Imagination Team Fundraising and Finances – HCB",
     "metaDescription": "Let your Destination Imagination team take tax-deductible donations through a 501(c)(3), and pay for tournaments and Global Finals with team debit cards.",
     "ogImageAlt": "The Destination Imagination and HCB logos above the words: The financial home for Destination Imagination teams. Below is an HCB donation goal bar.",
     "logoAlt": "Destination Imagination",
@@ -325,7 +380,7 @@
     "applyNow": "Apply now"
   },
   "HcbOpenSource": {
-    "metaTitle": "HCB is now open source! | Hack Club",
+    "metaTitle": "HCB is now open source! – Hack Club",
     "metaDescription": "The Hack Foundation's fiscal sponsorship platform's codebase is now publicly available under the AGPL license and we're continuing to encourage transparency amongst nonprofits.",
     "metaImageAlt": "HCB is now open source!",
     "heroTitle": "<hcb>HCB</hcb> is now open source!",
@@ -349,14 +404,14 @@
     "learnMore": "Learn more"
   },
   "HcbFeatures": {
-    "headline": "Powerful financial tools built by our nonprofit, for yours.",
-    "subtext": "Since day one, we've built beautiful, self-serve software to empower you to raise and spend money without administrative hassle. We're also open source!",
-    "transparencyMode": "See <em>Reboot</em>'s finances in Transparency Mode",
-    "openSourceGithub": "See our open source on GitHub",
+    "headline": "What does HCB handle?",
+    "subtext": "You decide how to run your project. The Hack Foundation oversees charitable spending and handles accounting and tax reporting. Your team uses HCB to manage the money day to day.",
+    "transparencyMode": "See <em>Reboot</em>'s finances in Transparency mode",
+    "openSourceGithub": "See our open-source code on GitHub",
     "laptopAlt": "HCB dashboard shown in a laptop",
     "bank-account": {
       "name": "Receive foundation grants",
-      "body": "with tax-deductible 501(c)(3) status."
+      "body": "through The Hack Foundation as your fiscal sponsor."
     },
     "card": {
       "name": "Issue physical & virtual debit cards",
@@ -375,20 +430,20 @@
       "body": "to your team and optionally, public."
     },
     "docs": {
-      "name": "We file all your taxes",
-      "body": "automatically, including Form 990."
+      "name": "Simplify tax reporting",
+      "body": "with your project included in The Hack Foundation’s Form 990."
     },
     "admin": {
-      "name": "Pay team members",
-      "body": "with built-in payroll."
+      "name": "Pay U.S. employees",
+      "body": "through HCB payroll."
     },
     "support": {
       "name": "Accept donations of any size",
       "body": "with a custom, embeddable online form."
     },
     "leader": {
-      "name": "Get 24-hour support",
-      "body": "on weekdays with a dedicated point of contact."
+      "name": "Get weekday support",
+      "body": "from the HCB team by email or phone."
     }
   },
   "HcbCategories": {
