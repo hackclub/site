@@ -1654,6 +1654,17 @@
     "avatar": "https://cdn.hackclub.com/01a0e05a-8d9a-7fda-9995-a64cf8a05095/Untitled32_20260717184910.png"
   },
   {
+    "name": "Kat Wang",
+    "department": "HCB",
+    "role": "Media Associate",
+    "acknowledged": false,
+    "bio": "Kat is based in Canada and particularly enjoys working on media-related projects at HCB. Outside of media, she spends her time creating games, drawing, playing musical instruments, and singing.",
+    "slackId": "U08H34LLQQJ",
+    "email": "kat",
+    "website": "https://kat.wang/",
+    "avatar": "https://cdn.hackclub.com/01a285dc-79af-7823-bca1-a3199d639237/IMG_7835.jpg"
+  },
+  {
     "name": "Karo",
     "department": "HQ",
     "role": "Events & Programs",
