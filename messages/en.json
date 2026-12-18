@@ -1105,11 +1105,12 @@
     },
     "about": {
       "photoAlt": "Teenagers gathered around a long worktable at a Hack Club event",
-      "title": "Run by Hack Club.",
-      "body": "Hack Club started HCB in 2018 to help teens run hackathons. Today, research groups, publications, and student teams use the same open-source platform.",
-      "mission": "Hack Club founder Zach Latta calls this a <ghostty>“good-for-good” trade</ghostty>. Your 7% fee goes to Hack Club, a nonprofit. It helps pay for accounting and legal services shared across HCB projects and supports free coding programs for teens.",
+      "title": "Good for good.",
+      "body": "Hack Club runs HCB. We’re a nonprofit that helps teens learn to code through free clubs and hackathons.",
+      "mission": "Your 7% fee covers your share of the accounting and legal services we provide across HCB projects. It also helps keep our programs free for teens.",
       "meetLink": "Meet Hack Club",
-      "githubLink": "HCB on GitHub"
+      "githubLink": "HCB on GitHub",
+      "ghosttyLink": "Why Ghostty chose HCB"
     },
     "closing": {
       "label": "Apply for fiscal sponsorship",

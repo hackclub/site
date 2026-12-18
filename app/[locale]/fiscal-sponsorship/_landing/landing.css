@@ -3426,7 +3426,6 @@
     font-size: var(--hcb-small);
     line-height: 1.4;
   }
-  .hcb-about .hcb-prose a,
   .hcb-enquiries .hcb-prose a,
   .hcb-faq p a {
     color: var(--hcb-link);
