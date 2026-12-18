@@ -13,7 +13,10 @@ export function Testimonials() {
               <strong>Jasmine Sun</strong>
               <span className="hcb-raised">{t("jasmineRaised")}</span>{" "}
               {t.rich("jasmineRole", {
-                ...links({ link: "https://joinreboot.org/" }),
+                ...links({
+                  link: "https://joinreboot.org/",
+                  nyt: "https://www.nytimes.com/2026/04/30/opinion/ai-labor-work-force-silicon-valley.html",
+                }),
                 funders: (chunks) => <span>{chunks}</span>,
               })}
             </div>

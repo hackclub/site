@@ -13,7 +13,7 @@ export function About() {
           <div className="hcb-summary">
             <h2 className="hcb-title">{t("title")}</h2>
             <p className="hcb-prose">{t.rich("body", richTags)}</p>
-            <p className="hcb-prose">{t("history")}</p>
+            <p className="hcb-prose">{t.rich("mission", richTags)}</p>
             <div className="hcb-about-actions">
               <Link className="hcb-foot-link" href="/">
                 {t("meetLink")}

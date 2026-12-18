@@ -923,7 +923,7 @@
       "label": "What project leaders say about HCB",
       "jasmineQuote": "“HCB’s platform has made it possible to scale Reboot’s team and operations in a way that would be otherwise impossible. The platform is extremely transparent and easy to use; and the team is incredibly kind and responsive.”",
       "jasmineRaised": "$400K+ raised on HCB",
-      "jasmineRole": "Co-founder of <link>Reboot</link> <funders>(Ford, Omidyar)</funders>",
+      "jasmineRole": "Co-founder of <link>Reboot</link> <funders>(Ford, Omidyar)</funders> · Author of <nyt>“Silicon Valley Is Bracing for a Permanent Underclass”</nyt> in The New York Times",
       "richardQuote": "“HCB has been an excellent fiscal sponsor that we now routinely suggest to others. Their platform, and especially their amazingly, weirdly speedy team, has made our work a breeze.”",
       "richardRaised": "$1.1M+ raised on HCB",
       "richardRole": "Co-organizer of <link>CURIOSS</link> <funders>(Alfred P. Sloan Foundation)</funders>"
@@ -997,7 +997,7 @@
     },
     "projects": {
       "title": "Funded on HCB.",
-      "body": "Projects on HCB raise over $40 million a year, with single grants as large as $5 million.",
+      "body": "Projects on HCB raise over $40 million a year.",
       "browseAll": "Browse all projects",
       "rebootAlt": "Printed copies of Kernel magazine",
       "rebootBadge": "$400K+ raised on HCB",
@@ -1074,15 +1074,11 @@
       "toolsNonprofit": "Your software",
       "bookkeepingLabel": "Bookkeeping & tax filing",
       "payrollLabel": "Payroll & contractor payments",
-      "signsLabel": "Who signs grant agreements?",
-      "signsSponsor": "Fiscal sponsor",
       "fundersGroup": "What funders can review",
       "auditLabel": "Audit history",
       "auditHcb": "5 clean years",
       "form990Label": "Form 990 filings",
-      "form990Hcb": "Public",
-      "largestLabel": "Largest past grant",
-      "largestHcb": "$5M"
+      "form990Hcb": "Public"
     },
     "questions": {
       "title": "Questions?",
@@ -1109,9 +1105,9 @@
     },
     "about": {
       "photoAlt": "Teenagers gathered around a long worktable at a Hack Club event",
-      "title": "Run by The Hack Foundation.",
-      "body": "HCB is operated by The Hack Foundation (EIN 81-2908499), a <nowrap>501(c)(3)</nowrap> public charity with five consecutive clean CPA audits.",
-      "history": "Started at Hack Club in 2018, the same open-source platform now powers multi-million-dollar research groups, publications, and student teams.",
+      "title": "Run by Hack Club.",
+      "body": "Hack Club started HCB in 2018 to help teens run hackathons. Today, research groups, publications, and student teams use the same open-source platform.",
+      "mission": "<b>Good for good.</b> Hack Club is a nonprofit that helps teens learn to code for free by building projects with friends.",
       "meetLink": "Meet Hack Club",
       "githubLink": "HCB on GitHub"
     },
