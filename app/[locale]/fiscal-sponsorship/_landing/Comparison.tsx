@@ -135,7 +135,9 @@ export function Comparison() {
             <tr>
               <th scope="row">{t("auditLabel")}</th>
               <td>
-                <a href="https://the.hackfoundation.org/">{t("auditHcb")}</a>
+                <a href="https://the.hackfoundation.org/" target="_blank" rel="noopener noreferrer">
+                  {t("auditHcb")}
+                </a>
               </td>
               <td>{t("varies")}</td>
               <td>{t("noneYet")}</td>
@@ -143,7 +145,9 @@ export function Comparison() {
             <tr>
               <th scope="row">{t("form990Label")}</th>
               <td>
-                <a href="https://the.hackfoundation.org/">{t("form990Hcb")}</a>
+                <a href="https://the.hackfoundation.org/" target="_blank" rel="noopener noreferrer">
+                  {t("form990Hcb")}
+                </a>
               </td>
               <td>{t("varies")}</td>
               <td>{t("noneYet")}</td>

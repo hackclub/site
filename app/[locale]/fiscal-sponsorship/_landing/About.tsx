@@ -21,7 +21,12 @@ export function About() {
                   <use href="#hcb-er" />
                 </svg>
               </Link>
-              <a className="hcb-foot-link" href="https://github.com/hackclub/hcb">
+              <a
+                className="hcb-foot-link"
+                href="https://github.com/hackclub/hcb"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {t("githubLink")}
                 <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
                   <use href="#hcb-er" />

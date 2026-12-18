@@ -14,7 +14,12 @@ export function Questions() {
             <br />
             <a href="tel:+18442372290">+1 (844) 237-2290</a>
           </p>
-          <a className="hcb-secondary" href="https://hcb.hackclub.com/for/ai-safety">
+          <a
+            className="hcb-secondary"
+            href="https://hcb.hackclub.com/for/ai-safety"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {t("aiSafetyLink")}
             <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-rt" />
@@ -32,7 +37,13 @@ export function Questions() {
                 <li>{t.rich("whoYouth", richTags)}</li>
               </ul>
               <p>
-                <a href="https://hcb.hackclub.com/applications/new">{t("whoLink")}</a>
+                <a
+                  href="https://hcb.hackclub.com/applications/new"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t("whoLink")}
+                </a>
               </p>
             </div>
           </details>
