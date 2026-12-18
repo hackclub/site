@@ -62,6 +62,7 @@
     "safeguarding": "Safeguarding Policy",
     "privacy": "Privacy & Terms",
     "copyright": "© {year} Hack Club. Registered under",
+    "language": "Language",
     "hackFoundation": "The Hack Foundation",
     "nonprofit": ", a 501(c)(3) nonprofit (EIN: 81-2908499).",
     "commit": "Commit {sha}",

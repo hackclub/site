@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import { useTranslations } from "next-intl";
 import { Icon } from "./Icon";
 import { ThemeToggle } from "./ThemeToggle";
+import { LocaleSwitcher } from "./LocaleSwitcher";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 
@@ -281,13 +282,17 @@ export function Footer() {
             hackclub/site
           </a>
         </p>
-        <ThemeToggle variant="footer" />
+        <div style={{ display: "flex", alignItems: "center", gap: 24, flexWrap: "wrap" }}>
+          <LocaleSwitcher />
+          <ThemeToggle variant="footer" />
+        </div>
       </div>
 
       <style>{`
         .footer-link:hover, .footer-link:focus-visible,
         .footer-social-link:hover, .footer-social-link:focus-visible,
-        .footer-theme-toggle:hover, .footer-theme-toggle:focus-visible { opacity: 1 !important; }
+        .footer-theme-toggle:hover, .footer-theme-toggle:focus-visible,
+        .footer-locale-switcher:hover, .footer-locale-switcher:focus-within { opacity: 1 !important; }
 
         .site-footer-illustration--dark { display: none !important; }
         html.dark:not([data-theme-lock="light"]) .site-footer-illustration--light { display: none !important; }

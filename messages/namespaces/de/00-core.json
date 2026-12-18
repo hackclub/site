@@ -61,6 +61,7 @@
     "safeguarding": "Schutzrichtlinie",
     "privacy": "Datenschutz und Nutzungsbedingungen",
     "copyright": "© {year} Hack Club. Registriert unter",
+    "language": "Sprache",
     "hackFoundation": "The Hack Foundation",
     "nonprofit": ", eine gemeinnützige Organisation gemäß 501(c)(3) (EIN: 81-2908499).",
     "commit": "Commit {sha}",
