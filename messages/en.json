@@ -1105,9 +1105,9 @@
     },
     "about": {
       "photoAlt": "Teenagers gathered around a long worktable at a Hack Club event",
-      "title": "Run by Hack Club.",
-      "body": "We’re a nonprofit that helps teens learn to code through free clubs and hackathons. We built HCB in 2018 and have been developing it in the open ever since.",
-      "mission": "<b>Good for good.</b> Your 7% fee covers shared accounting, legal, and compliance costs across HCB projects and helps keep our programs free for teens.",
+      "title": "Good for good.",
+      "body": "Hack Club runs HCB. We’re a nonprofit that helps teens learn to code through free clubs and hackathons.",
+      "mission": "Your 7% fee covers your share of the accounting and legal services we provide across HCB projects. It also helps keep our programs free for teens.",
       "meetLink": "Meet Hack Club",
       "githubLink": "HCB on GitHub"
     },
