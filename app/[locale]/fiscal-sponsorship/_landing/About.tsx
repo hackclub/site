@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { richTags } from "./richTags";
 
 export function About() {
   const t = useTranslations("HcbLanding.about");
@@ -12,7 +13,7 @@ export function About() {
           </div>
           <div className="hcb-summary">
             <h2 className="hcb-title">{t("title")}</h2>
-            <p className="hcb-prose">{t("body")}</p>
+            <p className="hcb-prose">{t.rich("body", richTags)}</p>
             <p className="hcb-prose">{t("mission")}</p>
             <div className="hcb-about-actions">
               <Link className="hcb-foot-link" href="/">

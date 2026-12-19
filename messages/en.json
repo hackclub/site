@@ -1106,7 +1106,7 @@
     "about": {
       "photoAlt": "Teenagers gathered around a long worktable at a Hack Club event",
       "title": "Good for good.",
-      "body": "Hack Club runs HCB. We’re a nonprofit that helps teens learn to code through free clubs and hackathons.",
+      "body": "HCB is operated by Hack Club <nowrap>(EIN 81-2908499)</nowrap>, a <nowrap>501(c)(3)</nowrap> nonprofit that helps teens learn to code through free clubs and hackathons.",
       "mission": "Your 7% fee covers your share of the accounting and legal services we provide across HCB projects. It also helps keep our programs free for teens.",
       "meetLink": "Meet Hack Club",
       "githubLink": "HCB on GitHub"
