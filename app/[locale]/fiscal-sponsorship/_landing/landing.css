@@ -4001,6 +4001,10 @@
     line-height: 1.45;
     color: #fff;
   }
+  .hcb-closing-actions .hcb-foot-link {
+    font-weight: 700;
+    color: white;
+  }
   .hcb-closing .hcb-closing-actions {
     margin-top: 26px;
     display: flex;
@@ -4048,7 +4052,10 @@
   width: 100%;
   height: 100%;
   transform: none;
-  mask: linear-gradient(transparent, white 40%);
+  mask:
+    linear-gradient(transparent, white 40%),
+    radial-gradient(ellipse 460px 68% at 50% 50%, transparent 66%, white);
+  mask-composite: intersect;
   background:
     linear-gradient(90deg, var(--grid-pink) 1px, transparent 1px),
     linear-gradient(var(--grid-pink) 1px, transparent 1px);
