@@ -4117,14 +4117,14 @@ html.dark #hcb-home .hcb-heading h1 {
 #hcb-home :is(.hcb-tile, .hcb-calculator) {
   background: var(--background);
   border-radius: 20px;
-  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border);
 }
 #hcb-home .hcb-tile {
   padding: clamp(14px, 1.5vw, 20px);
-  transition: box-shadow 0.2s;
+  transition: border-color 0.2s;
 }
 #hcb-home .hcb-tile:hover {
-  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.25);
+  border-color: var(--hcb-muted);
 }
 #hcb-home .hcb-tile .badge {
   display: inline-block;
