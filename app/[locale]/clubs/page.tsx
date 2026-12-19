@@ -173,7 +173,7 @@ export default async function ClubPage({ params }: Props) {
             <div className={styles["clubs-actions"]}>
               <a
                 className={`${styles["clubs-button"]} ${styles["clubs-button-red"]} cta-btn`}
-                href="https://apply.hackclub.com"
+                href="https://clubs.hackclub.com/apply"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -672,7 +672,7 @@ export default async function ClubPage({ params }: Props) {
           </h2>
           <a
             className={`${styles["clubs-button"]} ${styles["clubs-button-red"]} cta-btn`}
-            href="https://apply.hackclub.com"
+            href="https://clubs.hackclub.com/apply"
             target="_blank"
             rel="noreferrer"
           >
