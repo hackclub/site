@@ -448,11 +448,11 @@
     /* .hcb-hero-in clips at 76% of this box; fade out fully before that edge. */
     mask:
       linear-gradient(90deg, transparent, #000 8% 92%, transparent),
-      linear-gradient(transparent 29%, #000 51% 68%, transparent 75%),
+      linear-gradient(transparent 18%, #000 47% 68%, transparent 75%),
       url("/fiscal-sponsorship/landing/hero-grid.svg") center/contain no-repeat;
     mask-composite: intersect;
     /* Keep the illustration outside the centered copy and action links. */
-    background: radial-gradient(ellipse 390px 95% at 50% 30%, transparent 70%, currentColor);
+    background: radial-gradient(ellipse 350px 64% at 50% 28%, transparent 70%, currentColor 96%);
     color: #fff2f5aa;
   }
   @container hcb-page (max-width:695px) {
