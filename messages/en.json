@@ -947,7 +947,7 @@
       },
       "integrations": {
         "title": "Use the API and MCP",
-        "body": "<p>Use the <api>HCB API</api> to pull transactions into your own reports or show live fundraising totals on your website.</p><p>Use <mcp>MCP</mcp> to connect HCB to your favorite AI assistant, like Claude or ChatGPT. Upload receipts right in the chat. If you’ve connected Gmail, ask your assistant to find missing receipts in your inbox.</p>",
+        "body": "<p>Use the <api>HCB API</api> to pull transactions into your own reports or show live fundraising totals on your website.</p><p>Use <mcp>our MCP</mcp> to connect HCB to your favorite AI assistant, like Claude or ChatGPT. Upload receipts right in the chat. If you’ve connected Gmail, ask your assistant to find missing receipts in your inbox.</p>",
         "caption": "Finding transactions and uploading receipts in ChatGPT via MCP",
         "description": "ChatGPT finds three Reboot transactions missing receipts, totaling $982. A teammate attaches one receipt and asks ChatGPT to find the other two in their connected Gmail account. ChatGPT matches each to a charge and confirms the upload to HCB.",
         "step1": "Search",
