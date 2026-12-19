@@ -22,17 +22,11 @@ import startLogo from "./assets/start.svg";
 import creature1 from "./assets/creature1.avif";
 import bobaLogo from "./assets/boba.webp";
 import bobaOrph from "./assets/bobaOrph.avif";
-import fuseLogo from "./assets/fusering.svg";
-import fuseRingBackground from "./assets/fuseringBG.avif";
 import sprigBackground from "./assets/sprigBG.avif";
 import sprigLogo from "./assets/sprig.svg";
 import terminalCraftLogo from "./assets/terminalcraft.webp";
 import swirlLogo from "./assets/swirl.svg";
 import swirlIcon from "./assets/icecream.svg";
-import toppingsLogo from "./assets/toppings.avif";
-import parrot from "./assets/parrot.gif";
-import wafflesLogo from "./assets/waffles.svg";
-import downscaleLogo from "./assets/downscale.avif";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -470,27 +464,6 @@ export default async function ClubPage({ params }: Props) {
                 </li>
                 <li style={{ display: "contents" }}>
                   <a
-                    href="https://fusering.hackclub.com"
-                    target="_blank"
-                    rel="noreferrer"
-                    className={`${styles["clubs-project"]} ${styles["clubs-project-fusering"]}`}
-                  >
-                    <Image
-                      src={fuseRingBackground}
-                      alt=""
-                      fill
-                      sizes="275px"
-                      className={styles["clubs-project-background"]}
-                    />
-                    <div className={styles["clubs-project-content"]}>
-                      <Image src={fuseLogo} alt="" className={styles["clubs-project-logo"]} />
-                      <h3>FuseRing</h3>
-                      <p>{t("fuseringBody")}</p>
-                    </div>
-                  </a>
-                </li>
-                <li style={{ display: "contents" }}>
-                  <a
                     href="https://sprig.hackclub.com"
                     target="_blank"
                     rel="noreferrer"
@@ -545,52 +518,6 @@ export default async function ClubPage({ params }: Props) {
                         alt=""
                         className={styles["clubs-project-icon-swirl"]}
                       />
-                    </div>
-                  </a>
-                </li>
-                <li style={{ display: "contents" }}>
-                  <a
-                    href="https://toppings.hackclub.com"
-                    target="_blank"
-                    rel="noreferrer"
-                    className={`${styles["clubs-project"]} ${styles["clubs-project-toppings"]}`}
-                  >
-                    <div className={styles["clubs-project-content"]}>
-                      <Image src={toppingsLogo} alt="" className={styles["clubs-project-logo"]} />
-                      <p>{t("toppingsBody")}</p>
-                      <Image
-                        src={parrot}
-                        alt=""
-                        unoptimized
-                        className={styles["clubs-project-icon-toppings"]}
-                      />
-                    </div>
-                  </a>
-                </li>
-                <li style={{ display: "contents" }}>
-                  <a
-                    href="https://waffles.hackclub.com"
-                    target="_blank"
-                    rel="noreferrer"
-                    className={`${styles["clubs-project"]} ${styles["clubs-project-waffles"]}`}
-                  >
-                    <div className={styles["clubs-project-content"]}>
-                      <Image src={wafflesLogo} alt="" className={styles["clubs-project-logo"]} />
-                      <h3>Waffles</h3>
-                      <p>{t("wafflesBody")}</p>
-                    </div>
-                  </a>
-                </li>
-                <li style={{ display: "contents" }}>
-                  <a
-                    href="https://downscale.hackclub.com"
-                    target="_blank"
-                    rel="noreferrer"
-                    className={`${styles["clubs-project"]} ${styles["clubs-project-downscale"]}`}
-                  >
-                    <div className={styles["clubs-project-content"]}>
-                      <Image src={downscaleLogo} alt="" className={styles["clubs-project-logo"]} />
-                      <p>{t("downscaleBody")}</p>
                     </div>
                   </a>
                 </li>
