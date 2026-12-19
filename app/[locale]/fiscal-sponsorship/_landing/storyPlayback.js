@@ -22,9 +22,19 @@ const stories = {
       press(".gift-continue", 3500);
 
       // Each full turn of the ones wheel advances the tens wheel one digit.
+      const settled = 7900;
       track(".gift-wheel", [
         [7000, { transform: "none" }],
-        [7900, { transform: "translateY(calc(1.2em - 100%))" }],
+        [settled, { transform: "translateY(calc(1.2em - 100%))" }],
+      ]);
+      // Render the settled amount on one baseline, independent of wheel rounding.
+      track(".gift-roll", [
+        [settled, visible],
+        [settled, hidden],
+      ]);
+      track(".gift-settled", [
+        [settled, hidden],
+        [settled, visible],
       ]);
       insert(".gift-ledger", ".gift-credit", 7000);
       track(".gift-handset", [

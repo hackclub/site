@@ -2057,9 +2057,17 @@
   .gift-wheel span {
     display: block;
   }
-  .gift-counter {
+  .gift-roll {
     display: flex;
     align-items: flex-start;
+  }
+  .gift-settled {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+  }
+  .gift-counter {
+    position: relative;
     line-height: 1.2;
     overflow: hidden;
     height: 1.2em;

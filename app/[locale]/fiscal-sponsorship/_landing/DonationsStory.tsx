@@ -118,15 +118,18 @@ export function DonationsStory() {
                 <div className="gift-box gift-balance">
                   <div>Account Balance</div>
                   <div className="gift-counter">
-                    $1,2
-                    {[5, 50].map((steps) => (
-                      <div className="gift-wheel" key={steps}>
-                        {Array.from({ length: steps + 1 }, (_, i) => (
-                          <span key={i}>{i % 10}</span>
-                        ))}
-                      </div>
-                    ))}
-                    .00
+                    <div className="gift-roll">
+                      $1,2
+                      {[5, 50].map((steps) => (
+                        <div className="gift-wheel" key={steps}>
+                          {Array.from({ length: steps + 1 }, (_, i) => (
+                            <span key={i}>{i % 10}</span>
+                          ))}
+                        </div>
+                      ))}
+                      .00
+                    </div>
+                    <div className="gift-settled">$1,250.00</div>
                   </div>
                   <svg viewBox="0 0 350 140">
                     <defs>
