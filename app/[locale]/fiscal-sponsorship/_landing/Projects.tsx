@@ -22,6 +22,8 @@ export function Projects() {
           <a
             className="hcb-tile card card--hover link-reset"
             href="https://hcb.hackclub.com/reboot"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <div className="hcb-tile-photo">
               <img src="/fiscal-sponsorship/reboot-bg.webp" alt={t("rebootAlt")} />
@@ -40,6 +42,8 @@ export function Projects() {
           <a
             className="hcb-tile card card--hover link-reset"
             href="https://hcb.hackclub.com/ai-security-forum"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <div className="hcb-tile-photo">
               <img src="/fiscal-sponsorship/ai-security-forum-bg.webp" alt={t("aiSecurityAlt")} />
@@ -58,6 +62,8 @@ export function Projects() {
           <a
             className="hcb-tile card card--hover link-reset"
             href="https://hcb.hackclub.com/green-mountain-robotics"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <div className="hcb-tile-photo">
               <img

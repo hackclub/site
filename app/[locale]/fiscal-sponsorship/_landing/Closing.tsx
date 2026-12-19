@@ -7,7 +7,12 @@ export function Closing() {
         <h2 className="hcb-title">{t("title")}</h2>
         <p className="hcb-prose hcb-closing-sub">{t("body")}</p>
         <div className="hcb-closing-actions">
-          <a className="btn bg-primary gap-2" href="https://hcb.hackclub.com/applications/new">
+          <a
+            className="btn bg-primary gap-2"
+            href="https://hcb.hackclub.com/applications/new"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {t("apply")}
             <svg viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-rt" />

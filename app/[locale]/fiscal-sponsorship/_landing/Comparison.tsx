@@ -125,12 +125,6 @@ export function Comparison() {
               <td>{t("varies")}</td>
               <td>{t("yourTeam")}</td>
             </tr>
-            <tr>
-              <th scope="row">{t("signsLabel")}</th>
-              <td>{t("signsSponsor")}</td>
-              <td>{t("signsSponsor")}</td>
-              <td>{t("yourTeam")}</td>
-            </tr>
           </tbody>
           <tbody>
             <tr className="hcb-group">
@@ -141,7 +135,9 @@ export function Comparison() {
             <tr>
               <th scope="row">{t("auditLabel")}</th>
               <td>
-                <a href="https://the.hackfoundation.org/">{t("auditHcb")}</a>
+                <a href="https://the.hackfoundation.org/" target="_blank" rel="noopener noreferrer">
+                  {t("auditHcb")}
+                </a>
               </td>
               <td>{t("varies")}</td>
               <td>{t("noneYet")}</td>
@@ -149,14 +145,10 @@ export function Comparison() {
             <tr>
               <th scope="row">{t("form990Label")}</th>
               <td>
-                <a href="https://the.hackfoundation.org/">{t("form990Hcb")}</a>
+                <a href="https://the.hackfoundation.org/" target="_blank" rel="noopener noreferrer">
+                  {t("form990Hcb")}
+                </a>
               </td>
-              <td>{t("varies")}</td>
-              <td>{t("noneYet")}</td>
-            </tr>
-            <tr>
-              <th scope="row">{t("largestLabel")}</th>
-              <td>{t("largestHcb")}</td>
               <td>{t("varies")}</td>
               <td>{t("noneYet")}</td>
             </tr>

@@ -12,7 +12,14 @@ export function links<Name extends string>(hrefs: Record<Name, string>) {
   return Object.fromEntries(
     Object.entries<string>(hrefs).map(([name, href]) => [
       name,
-      (chunks: ReactNode) => <a href={href}>{chunks}</a>,
+      (chunks: ReactNode) =>
+        /^https?:\/\//.test(href) ? (
+          <a href={href} target="_blank" rel="noopener noreferrer">
+            {chunks}
+          </a>
+        ) : (
+          <a href={href}>{chunks}</a>
+        ),
     ]),
   ) as Record<Name, (chunks: ReactNode) => ReactNode>;
 }

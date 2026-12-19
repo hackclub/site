@@ -153,7 +153,12 @@ export function ProductTour() {
   const [expanded, setExpanded] = useState(true);
   const demo = useRef<HTMLElement>(null);
   useEffect(() => {
-    const stops = Array.from(demo.current!.querySelectorAll(".gift-story"), storyPlayback);
+    const stops = Array.from(demo.current!.querySelectorAll(".gift-story"), (root, index) =>
+      storyPlayback(root, () => {
+        setActive(features[(index + 1) % features.length].id);
+        setExpanded(true);
+      }),
+    );
     return () => stops.forEach((stop) => stop());
   }, []);
   function select(id: FeatureId) {
@@ -221,9 +226,7 @@ export function ProductTour() {
               ))}
             </figure>
             <div className="hcb-mini-foot">
-              <span aria-live="polite" id="hc-demo-caption">
-                {t(`${active}.caption`)}
-              </span>
+              <span id="hc-demo-caption">{t(`${active}.caption`)}</span>
             </div>
           </div>
         </div>

@@ -22,9 +22,19 @@ const stories = {
       press(".gift-continue", 3500);
 
       // Each full turn of the ones wheel advances the tens wheel one digit.
+      const settled = 7900;
       track(".gift-wheel", [
         [7000, { transform: "none" }],
-        [7900, { transform: "translateY(calc(1.2em - 100%))" }],
+        [settled, { transform: "translateY(calc(1.2em - 100%))" }],
+      ]);
+      // Render the settled amount on one baseline, independent of wheel rounding.
+      track(".gift-roll", [
+        [settled, visible],
+        [settled, hidden],
+      ]);
+      track(".gift-settled", [
+        [settled, hidden],
+        [settled, visible],
       ]);
       insert(".gift-ledger", ".gift-credit", 7000);
       track(".gift-handset", [
@@ -282,11 +292,10 @@ const stories = {
 
 // Every track shares one Web Animations timeline. Create the effects only
 // once the panel is visible, and seek them together for the static steps.
-export function storyPlayback(root) {
+export function storyPlayback(root, onFinish) {
   const { steps, stills, draw } = stories[root.parentElement.dataset.img];
   const duration = steps.at(-1);
   const animations = [];
-  const opening = root.querySelector(".gift-stage > :first-child");
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const toggle = root.querySelector("[data-toggle]");
   const replay = root.querySelector("[data-replay]");
@@ -303,15 +312,9 @@ export function storyPlayback(root) {
       ...frame,
     }));
     keys.unshift({ ...keys[0], offset: 0 });
+    keys.push({ ...keys.at(-1), offset: 1 });
     root.querySelectorAll(selector).forEach((node) => {
-      // Reset the opening screen's fields while it is still out of view.
-      const loop = [...keys];
-      if (node !== opening && opening.contains(node)) {
-        const reset = (duration - 400) / duration;
-        loop.push({ ...keys.at(-1), offset: reset }, { ...keys[0], offset: reset });
-      }
-      loop.push({ ...loop.at(-1), offset: 1 });
-      const animation = node.animate(loop, { duration, iterations: Infinity });
+      const animation = node.animate(keys, { duration, fill: "forwards" });
       animation.pause();
       animations.push(animation);
     });
@@ -325,8 +328,8 @@ export function storyPlayback(root) {
             [start - 250, enter],
             [start + 340, shown],
           ];
-    frames.push([end - 320, shown], [end - 60, exit]);
-    if (start === 0) frames.push([duration - 280, enter], [duration, shown]);
+    // Hold the last screen through the crossfade to the next feature.
+    if (end < duration) frames.push([end - 320, shown], [end - 60, exit]);
     track(selector, frames);
   }
 
@@ -393,6 +396,8 @@ export function storyPlayback(root) {
         [steps[i + 1], { transform: "scaleX(1)" }],
       ]);
     });
+    // All tracks share a duration, so only one should advance the tour.
+    animations[0].addEventListener("finish", sync, options);
     seek(reduced.matches ? 0 : undefined);
   }
   buttons.forEach((button, i) => {
@@ -416,6 +421,10 @@ export function storyPlayback(root) {
     const active = inView && !document.hidden && !root.closest("[inert]");
     if (active && !animations.length) initialize();
     const play = active && !paused && !reduced.matches;
+    if (play && animations[0].currentTime >= duration) {
+      onFinish();
+      return;
+    }
     for (const animation of animations) {
       if (play) animation.play();
       else animation.pause();
@@ -423,7 +432,7 @@ export function storyPlayback(root) {
     toggle.setAttribute("aria-label", paused ? toggle.dataset.play : toggle.dataset.pause);
     toggle.dataset.paused = String(paused);
   }
-  function preference() {
+  function restart() {
     paused = false;
     if (reduced.matches) seek(0);
     else seek();
@@ -447,19 +456,22 @@ export function storyPlayback(root) {
     },
     options,
   );
-  reduced.addEventListener("change", preference, options);
+  reduced.addEventListener("change", restart, options);
   document.addEventListener("visibilitychange", sync, options);
   const observer = new IntersectionObserver(([entry]) => {
     inView = entry.isIntersecting;
     sync();
   });
   observer.observe(root);
-  const active = new MutationObserver(sync);
+  const active = new MutationObserver(() => {
+    if (root.parentElement.inert) sync();
+    else restart();
+  });
   active.observe(root.parentElement, {
     attributes: true,
     attributeFilter: ["inert"],
   });
-  preference();
+  restart();
   return () => {
     events.abort();
     active.disconnect();

@@ -451,7 +451,8 @@
       linear-gradient(transparent 29%, #000 51% 68%, transparent 75%),
       url("/fiscal-sponsorship/landing/hero-grid.svg") center/contain no-repeat;
     mask-composite: intersect;
-    background: radial-gradient(ellipse 32% 55% at 50% 23%, transparent 63%, currentColor 81%);
+    /* Keep the illustration outside the centered copy and action links. */
+    background: radial-gradient(ellipse 390px 95% at 50% 30%, transparent 70%, currentColor);
     color: #fff2f5aa;
   }
   @container hcb-page (max-width:695px) {
@@ -2057,9 +2058,17 @@
   .gift-wheel span {
     display: block;
   }
-  .gift-counter {
+  .gift-roll {
     display: flex;
     align-items: flex-start;
+  }
+  .gift-settled {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+  }
+  .gift-counter {
+    position: relative;
     line-height: 1.2;
     overflow: hidden;
     height: 1.2em;

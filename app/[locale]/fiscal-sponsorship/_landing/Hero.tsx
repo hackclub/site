@@ -54,7 +54,12 @@ export function Hero() {
           <h1 className="headline">{t.rich("hero.title", richTags)}</h1>
           <p className="hcb-lead">{t.rich("hero.lead", richTags)}</p>
           <div className="hcb-act">
-            <a className="btn bg-primary gap-2" href="https://hcb.hackclub.com/applications/new">
+            <a
+              className="btn bg-primary gap-2"
+              href="https://hcb.hackclub.com/applications/new"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {t("hero.apply")}
               <svg viewBox="0 0 16 16" aria-hidden="true">
                 <use href="#hcb-rt" />
@@ -164,6 +169,8 @@ export function Hero() {
       <a
         className="hcb-guide hcb-wrap card card--hover link-reset"
         href="https://hcb.hackclub.com/for/ai-safety"
+        target="_blank"
+        rel="noopener noreferrer"
       >
         <svg
           className="hcb-orbit"
@@ -191,13 +198,23 @@ export function Hero() {
       </a>
       <div className="hcb-audits hcb-wrap">
         <strong>{t("audits.summary")}</strong>
-        <a className="hcb-foot-link" href="https://the.hackfoundation.org/">
+        <a
+          className="hcb-foot-link"
+          href="https://the.hackfoundation.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           {t("audits.auditsLink")}
           <svg className="hcb-ext" viewBox="0 0 16 16" aria-hidden="true">
             <use href="#hcb-er" />
           </svg>
         </a>
-        <a className="hcb-foot-link" href="https://hcb.hackclub.com/for/funders">
+        <a
+          className="hcb-foot-link"
+          href="https://hcb.hackclub.com/for/funders"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           {t("audits.fundersLink")}
           <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
             <use href="#hcb-rt" />

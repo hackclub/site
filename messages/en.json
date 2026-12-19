@@ -923,7 +923,7 @@
       "label": "What project leaders say about HCB",
       "jasmineQuote": "“HCB’s platform has made it possible to scale Reboot’s team and operations in a way that would be otherwise impossible. The platform is extremely transparent and easy to use; and the team is incredibly kind and responsive.”",
       "jasmineRaised": "$400K+ raised on HCB",
-      "jasmineRole": "Co-founder of <link>Reboot</link> <funders>(Ford, Omidyar)</funders>",
+      "jasmineRole": "Co-founder of <link>Reboot</link> <funders>(Ford, Omidyar)</funders> · Author of <nyt>“Silicon Valley Is Bracing for a Permanent Underclass”</nyt> in The New York Times",
       "richardQuote": "“HCB has been an excellent fiscal sponsor that we now routinely suggest to others. Their platform, and especially their amazingly, weirdly speedy team, has made our work a breeze.”",
       "richardRaised": "$1.1M+ raised on HCB",
       "richardRole": "Co-organizer of <link>CURIOSS</link> <funders>(Alfred P. Sloan Foundation)</funders>"
@@ -947,7 +947,7 @@
       },
       "integrations": {
         "title": "Use the API and MCP",
-        "body": "<p>Use the <api>HCB API</api> to pull transactions into your own reports or show live fundraising totals on your website.</p><p>Use <mcp>MCP</mcp> to connect HCB to your favorite AI assistant, like Claude or ChatGPT. Upload receipts right in the chat. If you’ve connected Gmail, ask your assistant to find missing receipts in your inbox.</p>",
+        "body": "<p>Use the <api>HCB API</api> to pull transactions into your own reports or show live fundraising totals on your website.</p><p>Use <mcp>our MCP</mcp> to connect HCB to your favorite AI assistant, like Claude or ChatGPT. Upload receipts right in the chat. If you’ve connected Gmail, ask your assistant to find missing receipts in your inbox.</p>",
         "caption": "Finding transactions and uploading receipts in ChatGPT via MCP",
         "description": "ChatGPT finds three Reboot transactions missing receipts, totaling $982. A teammate attaches one receipt and asks ChatGPT to find the other two in their connected Gmail account. ChatGPT matches each to a charge and confirms the upload to HCB.",
         "step1": "Search",
@@ -997,7 +997,7 @@
     },
     "projects": {
       "title": "Funded on HCB.",
-      "body": "Projects on HCB raise over $40 million a year, with single grants as large as $5 million.",
+      "body": "Projects on HCB raise over $40 million a year.",
       "browseAll": "Browse all projects",
       "rebootAlt": "Printed copies of Kernel magazine",
       "rebootBadge": "$400K+ raised on HCB",
@@ -1074,15 +1074,11 @@
       "toolsNonprofit": "Your software",
       "bookkeepingLabel": "Bookkeeping & tax filing",
       "payrollLabel": "Payroll & contractor payments",
-      "signsLabel": "Who signs grant agreements?",
-      "signsSponsor": "Fiscal sponsor",
       "fundersGroup": "What funders can review",
       "auditLabel": "Audit history",
       "auditHcb": "5 clean years",
       "form990Label": "Form 990 filings",
-      "form990Hcb": "Public",
-      "largestLabel": "Largest past grant",
-      "largestHcb": "$5M"
+      "form990Hcb": "Public"
     },
     "questions": {
       "title": "Questions?",
@@ -1109,9 +1105,9 @@
     },
     "about": {
       "photoAlt": "Teenagers gathered around a long worktable at a Hack Club event",
-      "title": "Run by The Hack Foundation.",
-      "body": "HCB is operated by The Hack Foundation (EIN 81-2908499), a <nowrap>501(c)(3)</nowrap> public charity with five consecutive clean CPA audits.",
-      "history": "Started at Hack Club in 2018, the same open-source platform now powers multi-million-dollar research groups, publications, and student teams.",
+      "title": "Good for good.",
+      "body": "HCB is operated by Hack Club <nowrap>(EIN 81-2908499)</nowrap>, a <nowrap>501(c)(3)</nowrap> nonprofit that helps teens learn to code through free clubs and hackathons.",
+      "mission": "Your 7% fee covers your share of the accounting and legal services we provide across HCB projects. It also helps keep our programs free for teens.",
       "meetLink": "Meet Hack Club",
       "githubLink": "HCB on GitHub"
     },

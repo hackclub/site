@@ -87,7 +87,12 @@ export function LandingPage() {
                   />
                 </svg>
               </a>
-              <a className="hcb-sub-apply" href="https://hcb.hackclub.com/applications/new">
+              <a
+                className="hcb-sub-apply"
+                href="https://hcb.hackclub.com/applications/new"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {t("nav.apply")}
               </a>
               <a
