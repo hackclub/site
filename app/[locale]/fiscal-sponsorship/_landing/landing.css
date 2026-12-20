@@ -448,11 +448,13 @@
     /* .hcb-hero-in clips at 76% of this box; fade out fully before that edge. */
     mask:
       linear-gradient(90deg, transparent, #000 8% 92%, transparent),
-      linear-gradient(transparent 29%, #000 51% 68%, transparent 75%),
+      linear-gradient(transparent 18%, #000 47% 70%, transparent 76%),
       url("/fiscal-sponsorship/landing/hero-grid.svg") center/contain no-repeat;
     mask-composite: intersect;
     /* Keep the illustration outside the centered copy and action links. */
-    background: radial-gradient(ellipse 390px 95% at 50% 30%, transparent 70%, currentColor);
+    background:
+      radial-gradient(ellipse 350px 64% at 50% 28%, transparent 70%, currentColor 96%),
+      radial-gradient(ellipse 340px 6% at 50% 76%, currentColor 55%, transparent);
     color: #fff2f5aa;
   }
   @container hcb-page (max-width:695px) {
@@ -4001,6 +4003,10 @@
     line-height: 1.45;
     color: #fff;
   }
+  .hcb-closing-actions .hcb-foot-link {
+    font-weight: 700;
+    color: white;
+  }
   .hcb-closing .hcb-closing-actions {
     margin-top: 26px;
     display: flex;
@@ -4048,7 +4054,10 @@
   width: 100%;
   height: 100%;
   transform: none;
-  mask: linear-gradient(transparent, white 40%);
+  mask:
+    linear-gradient(transparent, white 40%),
+    radial-gradient(ellipse 460px 68% at 50% 50%, transparent 66%, white);
+  mask-composite: intersect;
   background:
     linear-gradient(90deg, var(--grid-pink) 1px, transparent 1px),
     linear-gradient(var(--grid-pink) 1px, transparent 1px);
@@ -4117,14 +4126,14 @@ html.dark #hcb-home .hcb-heading h1 {
 #hcb-home :is(.hcb-tile, .hcb-calculator) {
   background: var(--background);
   border-radius: 20px;
-  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border);
 }
 #hcb-home .hcb-tile {
   padding: clamp(14px, 1.5vw, 20px);
-  transition: box-shadow 0.2s;
+  transition: border-color 0.2s;
 }
 #hcb-home .hcb-tile:hover {
-  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.25);
+  border-color: var(--hcb-muted);
 }
 #hcb-home .hcb-tile .badge {
   display: inline-block;

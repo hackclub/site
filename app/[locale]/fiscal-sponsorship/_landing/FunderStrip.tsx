@@ -12,9 +12,9 @@ const marks = [
   "hewlett",
   "coefficient",
   "gates",
-  "schmidt",
   "ford",
   "omidyar",
+  "schmidt",
 ] as const;
 
 export function FunderStrip() {

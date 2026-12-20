@@ -18,7 +18,7 @@ export function Closing() {
               <use href="#hcb-rt" />
             </svg>
           </a>
-          <a className="hcb-foot-link fontBold" href="mailto:hcb@hackclub.com">
+          <a className="hcb-foot-link" href="mailto:hcb@hackclub.com">
             {t("talk")}
             <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-er" />
