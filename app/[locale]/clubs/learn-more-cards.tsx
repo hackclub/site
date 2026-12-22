@@ -14,7 +14,7 @@ type Decor = { photos: string[]; stickers: string[] };
 type Faq = { q: string; a: ReactNode };
 
 const applyLink = (chunks: ReactNode) => (
-  <a href="https://apply.hackclub.com" target="_blank" rel="noreferrer">
+  <a href="https://https://clubs.hackclub.com/apply" target="_blank" rel="noreferrer">
     {chunks}
   </a>
 );
@@ -264,7 +264,7 @@ export function LearnMoreCards({ styles }: { styles: Styles }) {
               </div>
 
               <a
-                href="https://apply.hackclub.com"
+                href="https://https://clubs.hackclub.com/apply"
                 target="_blank"
                 rel="noreferrer"
                 className={`${styles["clubs-modal-cta"]} cta-btn`}
