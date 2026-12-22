@@ -180,7 +180,7 @@ export function DonorsSection({ minimal }: { minimal?: boolean } = {}) {
           >
             <Image
               src={donor.src}
-              alt="Donor logo"
+              alt={t("donorsLogoAlt")}
               width={donor.width}
               height={donor.height}
               className={donor.invert ? "donor-logo-image--invert" : undefined}
