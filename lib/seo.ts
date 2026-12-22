@@ -7,6 +7,37 @@ export const SITE_DESCRIPTION =
   "Hack Club is the world's largest nonprofit movement of teenagers making cool projects.";
 export const SITE_URL = "https://hackclub.com";
 
+export const HACK_CLUB_ORGANIZATION = {
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#organization`,
+  name: SITE_NAME,
+  logo: "https://assets.hackclub.com/flag-standalone.png",
+  sameAs: [
+    "https://twitter.com/hackclub",
+    "https://github.com/hackclub",
+    "https://www.youtube.com/c/HackClubHQ",
+    "https://www.instagram.com/starthackclub",
+    "https://en.wikipedia.org/wiki/Hack_Club",
+    "https://www.wikidata.org/wiki/Q98127305",
+  ],
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "212 Battery St",
+    addressLocality: "Burlington",
+    addressRegion: "VT",
+    postalCode: "05401",
+    addressCountry: "US",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "general inquiries",
+    email: "team@hackclub.com",
+    telephone: "+1-855-625-4225",
+    areaServed: "Worldwide",
+    availableLanguage: "English",
+  },
+};
+
 type PageMetadataInput = {
   title: string;
   description: string;

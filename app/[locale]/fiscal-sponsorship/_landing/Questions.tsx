@@ -27,6 +27,12 @@ export function Questions() {
           </a>
         </div>
         <div className="hcb-faq">
+          <details>
+            <summary>{t("whatTitle")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t.rich("whatBody", richTags)}</p>
+            </div>
+          </details>
           <details id="who-can-apply">
             <summary>{t("whoTitle")}</summary>
             <div className="hcb-acc-body">
@@ -45,6 +51,18 @@ export function Questions() {
                   {t("whoLink")}
                 </a>
               </p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("adultTitle")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t.rich("adultBody", richTags)}</p>
+            </div>
+          </details>
+          <details>
+            <summary>{t("aiTitle")}</summary>
+            <div className="hcb-acc-body">
+              <p>{t.rich("aiBody", links({ guide: "https://hcb.hackclub.com/for/ai-safety" }))}</p>
             </div>
           </details>
           <details>

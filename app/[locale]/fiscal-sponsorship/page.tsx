@@ -3,6 +3,7 @@ import { landingLocales } from "./_landing/locales";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import FiscalSponsorshipPageClient from "./FiscalSponsorshipPageClient";
+import { buildHcbJsonLd, serializeJsonLd } from "@/lib/hcb-json-ld";
 import { buildPageMetadata } from "@/lib/seo";
 
 type Props = {
@@ -23,9 +24,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FiscalSponsorshipPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return landingLocales.some((enabled) => enabled === locale) ? (
-    <LandingPage />
-  ) : (
-    <FiscalSponsorshipPageClient />
+  if (!landingLocales.some((enabled) => enabled === locale)) return <FiscalSponsorshipPageClient />;
+
+  const meta = await getTranslations({ locale, namespace: "Hcb" });
+  const landing = await getTranslations({ locale, namespace: "HcbLanding" });
+  const jsonLd = buildHcbJsonLd({
+    locale,
+    title: meta("metaTitle"),
+    description: meta("metaDescription"),
+    message: (key) => landing.raw(key),
+  });
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+      />
+      <LandingPage />
+    </>
   );
 }

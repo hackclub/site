@@ -95,26 +95,15 @@ const nextConfig: NextConfig = {
         destination: "https://slack.hackclub.com",
         permanent: true,
       },
+      // HCB used to live at /bank, and old links to it are still out there.
+      { source: "/first", destination: "/fiscal-sponsorship/first", permanent: true },
       {
-        source: "/first",
-        destination: "/bank/first/",
-        permanent: false,
+        source: "/bank/:program(frc|ftc|fll)",
+        destination: "/fiscal-sponsorship/first",
+        permanent: true,
       },
-      {
-        source: "/bank/frc",
-        destination: "/bank/first/",
-        permanent: false,
-      },
-      {
-        source: "/bank/ftc",
-        destination: "/bank/first/",
-        permanent: false,
-      },
-      {
-        source: "/bank/fll",
-        destination: "/bank/first/",
-        permanent: false,
-      },
+      { source: "/bank", destination: "/fiscal-sponsorship", permanent: true },
+      { source: "/bank/:path*", destination: "/fiscal-sponsorship/:path*", permanent: true },
       {
         source: "/wom",
         destination: "/winter",

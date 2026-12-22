@@ -1,8 +1,10 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { getTranslations } from "next-intl/server";
+import { landingLocales } from "@/app/[locale]/fiscal-sponsorship/_landing/locales";
 import { renderNotFoundMarkdown, renderPageMarkdown } from "@/lib/agent-markdown";
 import { AGENT_ROUTES, findAgentRoute, normalizeRoutePath } from "@/lib/agent-routes";
 import { agentDiscoveryLinks, markdownAlternateLink, mergeVary } from "@/lib/content-negotiation";
+import { renderHcbMarkdown } from "@/lib/hcb-markdown";
 import { loadMarkdownContent } from "@/lib/i18n-content";
 import { requestLocale, requestOrigin } from "@/lib/request-context";
 
@@ -70,9 +72,16 @@ export async function GET(
   }
 
   const t = await getTranslations({ locale, namespace: route.namespace });
-  const body = route.contentSlug
-    ? loadMarkdownContent(route.contentSlug, locale).content
-    : undefined;
+  let body: string | undefined;
+  if (route.contentSlug) {
+    body = loadMarkdownContent(route.contentSlug, locale).content;
+  } else if (
+    route.path === "/fiscal-sponsorship" &&
+    landingLocales.some((enabled) => enabled === locale)
+  ) {
+    const landing = await getTranslations({ locale, namespace: "HcbLanding" });
+    body = renderHcbMarkdown((key) => landing.raw(key), `${origin}${route.path}`);
+  }
 
   return markdownResponse(
     renderPageMarkdown({
