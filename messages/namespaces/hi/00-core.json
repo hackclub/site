@@ -16,7 +16,10 @@
     "startNow": "अभी शुरू करें",
     "viewSource": "सोर्स कोड देखें",
     "pauseCarousel": "ऑटो स्क्रॉल होने वाले प्रोजेक्ट्स कैरोसेल को रोकें",
-    "playCarousel": "ऑटो स्क्रॉल होने वाले प्रोजेक्ट्स कैरोसेल को चलाएँ"
+    "playCarousel": "ऑटो स्क्रॉल होने वाले प्रोजेक्ट्स कैरोसेल को चलाएँ",
+    "videoPlayer": "वीडियो प्लेयर",
+    "closeVideo": "वीडियो बंद करें",
+    "playVideo": "{title} चलाएँ"
   },
   "Nav": {
     "about": "हमारे बारे में",
@@ -138,7 +141,12 @@
     "donorsDell": "माइकल डेल (डेल के सीईओ)",
     "donorsAMD": "डॉ. लिसा सू (AMD की सीईओ)",
     "donorsShopify": "टोबी लुत्के (शॉपिफ़ाई के सीईओ)",
-    "donorsGithub": "टॉम प्रेस्टन-वर्नर (गिटहब के सह-संस्थापक)"
+    "donorsGithub": "टॉम प्रेस्टन-वर्नर (गिटहब के सह-संस्थापक)",
+    "donorsLogoAlt": "दाता लोगो",
+    "projectTryItOut": "आज़माकर देखें",
+    "projectFrom": " ({country} से)",
+    "projectFor": " हैक क्लब {programName} के लिए",
+    "projectAttribution": "<bold>{person}</bold>{age}{country} ने{program} <bold>{projectName}</bold> बनाया।"
   },
   "NotFound": {
     "title": "हमें यह पेज नहीं मिला।",
@@ -151,7 +159,15 @@
     "agentLinksLlms": "llms.txt — इस साइट के हर पेज का इंडेक्स",
     "agentLinksSitemap": "sitemap.xml — हर कैनोनिकल URL",
     "agentLinksOpenapi": "openapi.json — पब्लिक JSON API",
-    "agentLinksMarkdown": "किसी भी पेज को Markdown के रूप में हेडर Accept: text/markdown के साथ फ़ेच किया जा सकता है"
+    "agentLinksMarkdown": "किसी भी पेज को Markdown के रूप में हेडर Accept: text/markdown के साथ फ़ेच किया जा सकता है",
+    "gameTriggerAria": "स्टीकर रन खोलने के लिए 404 पर तीन बार टैप करें",
+    "gameSledDestroyed": "स्लेज टूट गया",
+    "gameInstructions": "दाईं ओर के स्लेज को चलाएँ। अपने माउस, उंगली या तीर कुंजियों से ऊपर-नीचे जाएँ। किसी स्टीकर से टकराए बिना जितना हो सके उतनी देर टिके रहें!",
+    "gameScore": "स्कोर",
+    "gameLostScore": "स्कोर: {score}। अगली बार शुभकामनाएँ!",
+    "gameExit": "बाहर निकलें",
+    "gameStart": "दौड़ शुरू करें",
+    "gamePlayAgain": "फिर से खेलें"
   },
   "Brand": {
     "metaTitle": "ब्रांड — हैक क्लब",

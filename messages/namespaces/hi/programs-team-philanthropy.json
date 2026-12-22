@@ -51,7 +51,10 @@
     "footerSlackAfter": ", जहाँ नए इवेंट्स की घोषणा होती रहती है।",
     "footerEditBefore": "आप",
     "footerEditLink": "यहाँ किसी इवेंट को एडिट",
-    "footerEditAfter": " भी कर सकते हैं।"
+    "footerEditAfter": " भी कर सकते हैं।",
+    "eventEditor": "इवेंट एडिटर",
+    "eventsApi": "इवेंट्स API",
+    "rssFeed": "RSS फ़ीड"
   },
   "Team": {
     "metaTitle": "टीम — हैक क्लब",

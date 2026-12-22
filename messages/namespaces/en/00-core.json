@@ -16,7 +16,10 @@
     "startNow": "Start now",
     "viewSource": "View source code",
     "pauseCarousel": "Pause auto-scrolling projects carousel",
-    "playCarousel": "Play auto-scrolling projects carousel"
+    "playCarousel": "Play auto-scrolling projects carousel",
+    "videoPlayer": "Video player",
+    "closeVideo": "Close video",
+    "playVideo": "Play {title}"
   },
   "Nav": {
     "about": "About",
@@ -138,7 +141,12 @@
     "donorsDell": "Michael Dell (CEO of Dell)",
     "donorsAMD": "Dr. Lisa Su (CEO of AMD)",
     "donorsShopify": "Tobi Lutke (CEO of Shopify)",
-    "donorsGithub": "Tom Preston-Werner (Cofounder of GitHub)"
+    "donorsGithub": "Tom Preston-Werner (Cofounder of GitHub)",
+    "donorsLogoAlt": "Donor logo",
+    "projectTryItOut": "Try it out",
+    "projectFrom": " from {country}",
+    "projectFor": " for Hack Club {programName}",
+    "projectAttribution": "<bold>{person}</bold>{age}{country} made <bold>{projectName}</bold>{program}."
   },
   "NotFound": {
     "title": "We couldn't find this page.",
@@ -151,7 +159,15 @@
     "agentLinksLlms": "llms.txt — an index of every page on this site",
     "agentLinksSitemap": "sitemap.xml — every canonical URL",
     "agentLinksOpenapi": "openapi.json — the public JSON API",
-    "agentLinksMarkdown": "Any page can be fetched as Markdown with the header Accept: text/markdown"
+    "agentLinksMarkdown": "Any page can be fetched as Markdown with the header Accept: text/markdown",
+    "gameTriggerAria": "Tap the 404 three times to open Sticker Run",
+    "gameSledDestroyed": "Sled destroyed",
+    "gameInstructions": "Pilot the sled on the right. Move up and down with your mouse, finger, or arrow keys. Survive as long as you can without crashing into a sticker!",
+    "gameScore": "Score",
+    "gameLostScore": "Score: {score}. Better luck next time!",
+    "gameExit": "Exit",
+    "gameStart": "Start run",
+    "gamePlayAgain": "Play again"
   },
   "Brand": {
     "metaTitle": "Brand — Hack Club",
