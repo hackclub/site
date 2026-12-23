@@ -3,7 +3,8 @@ import { landingLocales } from "./_landing/locales";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import FiscalSponsorshipPageClient from "./FiscalSponsorshipPageClient";
-import { buildHcbJsonLd, serializeJsonLd } from "@/lib/hcb-json-ld";
+import { JsonLd } from "@/components/JsonLd";
+import { buildHcbJsonLd, buildHcbSubpageJsonLd } from "@/lib/hcb-json-ld";
 import { buildPageMetadata } from "@/lib/seo";
 
 type Props = {
@@ -24,9 +25,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FiscalSponsorshipPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  if (!landingLocales.some((enabled) => enabled === locale)) return <FiscalSponsorshipPageClient />;
-
   const meta = await getTranslations({ locale, namespace: "Hcb" });
+  if (!landingLocales.some((enabled) => enabled === locale)) {
+    // The earlier page has no FAQ or product tour to describe, so this covers the basics.
+    const basics = buildHcbSubpageJsonLd({
+      locale,
+      path: "/fiscal-sponsorship",
+      title: meta("metaTitle"),
+      description: meta("metaDescription"),
+    });
+    return (
+      <>
+        <JsonLd data={basics} />
+        <FiscalSponsorshipPageClient />
+      </>
+    );
+  }
+
   const landing = await getTranslations({ locale, namespace: "HcbLanding" });
   const jsonLd = buildHcbJsonLd({
     locale,
@@ -36,10 +51,7 @@ export default async function FiscalSponsorshipPage({ params }: Props) {
   });
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <LandingPage />
     </>
   );

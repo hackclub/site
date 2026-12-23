@@ -7,7 +7,11 @@ import { Icon } from "@/components/Icon";
 import { Link } from "@/i18n/navigation";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { JsonLd } from "@/components/JsonLd";
+import { buildHcbSubpageJsonLd, HCB_ENTITY } from "@/lib/hcb-json-ld";
 import { buildPageMetadata } from "@/lib/seo";
+
+const IMAGE = "https://cdn.hackclub.com/019c76b8-802d-74e1-9980-f509a8d9bfd6/I2o1xg.png";
 import { ThemeLock } from "@/components/ThemeToggle";
 
 const AUTHORS = [
@@ -49,7 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: t("metaTitle"),
     description: t("metaDescription"),
     canonical: "/fiscal-sponsorship/open-source",
-    image: "https://cdn.hackclub.com/019c76b8-802d-74e1-9980-f509a8d9bfd6/I2o1xg.png",
+    image: IMAGE,
     imageAlt: t("metaImageAlt"),
     locale,
   });
@@ -113,9 +117,40 @@ export default async function OpenSourcePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("HcbOpenSource");
+  const jsonLd = buildHcbSubpageJsonLd({
+    locale,
+    path: "/fiscal-sponsorship/open-source",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    breadcrumb: t("titleSr"),
+    nodes: ({ pageUrl, organization }) => [
+      {
+        "@type": "BlogPosting",
+        "@id": `${pageUrl}#post`,
+        headline: t("titleSr"),
+        description: t("metaDescription"),
+        datePublished: "2025-03-29",
+        image: IMAGE,
+        inLanguage: locale,
+        author: AUTHORS.map(({ name }) => ({ "@type": "Person", name })),
+        publisher: organization,
+        mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
+        about: [
+          HCB_ENTITY,
+          {
+            "@type": "SoftwareSourceCode",
+            name: "HCB",
+            codeRepository: "https://github.com/hackclub/hcb",
+            license: "https://www.gnu.org/licenses/agpl-3.0.html",
+          },
+        ],
+      },
+    ],
+  });
 
   return (
     <>
+      <JsonLd data={jsonLd} />
       <ThemeLock />
       <div className="open-source-announcement-page">
         <header className="announcement-header">

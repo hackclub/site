@@ -1206,8 +1206,8 @@
     "footnote": "International transfers and EOR payroll at provider cost. Outgoing wires under $500 cost $25."
   },
   "HcbDirectory": {
-    "metaTitle": "Organization Directory | Hack Club",
-    "metaDescription": "Discover the amazing organizations and projects using HCB for fiscal sponsorship.",
+    "metaTitle": "Directory of Organizations on HCB | Hack Club",
+    "metaDescription": "Browse the nonprofits, open-source projects, hackathons, robotics teams, and community groups that use HCB, Hack Club’s fiscal sponsorship platform.",
     "metaBrowseAll": "Browse the organizations building on HCB.",
     "metaBrowseCategory": "Browse HCB organizations in the {category} category.",
     "metaInRegion": "{category} in {region} | Hack Club",
@@ -1440,8 +1440,8 @@
     "badgeCards": "Team debit cards"
   },
   "HcbMobile": {
-    "metaTitle": "HCB Mobile is here! — Hack Club",
-    "metaDescription": "Manage your HCB organizations on the go. Issue cards, view transactions, and more!",
+    "metaTitle": "HCB Mobile for iOS and Android | HCB",
+    "metaDescription": "Run your nonprofit’s finances from your phone with HCB Mobile for iOS and Android. Check balances, issue cards, upload receipts, and take tap-to-pay donations.",
     "metaImageAlt": "HCB Mobile is here!",
     "heroTitle": "<hcb>HCB</hcb> Mobile is here!",
     "heroSubtitle": "Manage your HCB organizations on the go. Issue cards, view transactions, and more!",

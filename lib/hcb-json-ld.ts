@@ -48,6 +48,31 @@ const AI_SAFETY = {
   sameAs: "https://en.wikipedia.org/wiki/AI_safety",
 };
 
+// Hack Club is the 501(c)(3). HCB is the service it runs, never the charity itself.
+const HACK_FOUNDATION = {
+  ...HACK_CLUB_ORGANIZATION,
+  legalName: "The Hack Foundation",
+  url: SITE_URL,
+  nonprofitStatus: "https://schema.org/Nonprofit501c3",
+  taxID: "81-2908499",
+  identifier: { "@type": "PropertyValue", propertyID: "EIN", value: "81-2908499" },
+  sameAs: [
+    ...HACK_CLUB_ORGANIZATION.sameAs,
+    "https://the.hackfoundation.org/",
+    "https://projects.propublica.org/nonprofits/organizations/812908499",
+  ],
+  knowsAbout: [FISCAL_SPONSORSHIP, AI_SAFETY],
+};
+
+// Who HCB sponsors. Listed on every HCB page so none of them reads as teens only.
+const HCB_AUDIENCES = [
+  "Adult-led charitable projects and nonprofits",
+  "AI safety research, policy, and event teams",
+  "Teen-led and college student-led projects",
+  "Projects that serve young people",
+  "Foundations and grantmakers",
+];
+
 function plainText(message: string): string {
   return message
     .replace(/<\/p>\s*<p>/g, " ")
@@ -74,21 +99,7 @@ export function buildHcbJsonLd({ locale, title, description, message }: HcbJsonL
   return {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        ...HACK_CLUB_ORGANIZATION,
-        legalName: "The Hack Foundation",
-        description: text("about.body"),
-        url: SITE_URL,
-        nonprofitStatus: "https://schema.org/Nonprofit501c3",
-        taxID: "81-2908499",
-        identifier: { "@type": "PropertyValue", propertyID: "EIN", value: "81-2908499" },
-        sameAs: [
-          ...HACK_CLUB_ORGANIZATION.sameAs,
-          "https://the.hackfoundation.org/",
-          "https://projects.propublica.org/nonprofits/organizations/812908499",
-        ],
-        knowsAbout: [FISCAL_SPONSORSHIP, AI_SAFETY],
-      },
+      { ...HACK_FOUNDATION, description: text("about.body") },
       {
         "@type": "WebSite",
         "@id": `${origin}/#website`,
@@ -137,13 +148,7 @@ export function buildHcbJsonLd({ locale, title, description, message }: HcbJsonL
         description: `${text("questions.whatBody")} ${text("tour.intro")}`,
         slogan: text("hero.lead"),
         provider: organization,
-        audience: [
-          audience("Adult-led charitable projects and nonprofits"),
-          audience("AI safety research, policy, and event teams"),
-          audience("Teen-led and college student-led projects"),
-          audience("Projects that serve young people"),
-          audience("Foundations and grantmakers"),
-        ],
+        audience: HCB_AUDIENCES.map(audience),
         offers: {
           "@type": "Offer",
           url: `${pageUrl}#fees`,
@@ -229,3 +234,88 @@ export function buildHcbJsonLd({ locale, title, description, message }: HcbJsonL
     ],
   };
 }
+
+type HcbSubpageInput = {
+  locale: string;
+  /** The page's path, such as `/fiscal-sponsorship/mobile`. */
+  path: string;
+  title: string;
+  description: string;
+  /** The page's name in the breadcrumb trail. Leave out on `/fiscal-sponsorship` itself. */
+  breadcrumb?: string;
+  /** Nodes for what the page is about, such as an app or an article. */
+  nodes?: (context: { pageUrl: string; organization: { "@id": string } }) => object[];
+};
+
+/**
+ * Describes a page under /fiscal-sponsorship and ties it to the same organization and HCB service
+ * the landing page describes, so search engines and AI agents read every page as part of HCB.
+ */
+export function buildHcbSubpageJsonLd({
+  locale,
+  path,
+  title,
+  description,
+  breadcrumb,
+  nodes,
+}: HcbSubpageInput) {
+  const origin = getLocaleDomain(locale);
+  const pageUrl = `${origin}${path}`;
+  const organization = { "@id": HACK_CLUB_ORGANIZATION["@id"] };
+  const trail = [
+    { name: SITE_NAME, item: origin },
+    { name: "HCB", item: `${origin}${PAGE_PATH}` },
+    // Page titles end in the site's name, which the trail already starts with.
+    ...(breadcrumb ? [{ name: breadcrumb.split(/\s[|–—]\s/)[0], item: pageUrl }] : []),
+  ];
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      HACK_FOUNDATION,
+      {
+        "@type": "WebSite",
+        "@id": `${origin}/#website`,
+        url: origin,
+        name: SITE_NAME,
+        inLanguage: locale,
+        publisher: organization,
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: title,
+        description,
+        inLanguage: locale,
+        isPartOf: { "@id": `${origin}/#website` },
+        breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+        about: { "@id": HCB_ID },
+        publisher: organization,
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}#breadcrumb`,
+        itemListElement: trail.map((entry, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          ...entry,
+        })),
+      },
+      {
+        "@type": "Service",
+        "@id": HCB_ID,
+        name: "HCB",
+        alternateName: "HCB by Hack Club",
+        serviceType: "Fiscal sponsorship",
+        url: `${SITE_URL}${PAGE_PATH}`,
+        sameAs: [HCB_URL, "https://github.com/hackclub/hcb"],
+        provider: organization,
+        audience: HCB_AUDIENCES.map((audienceType) => ({ "@type": "Audience", audienceType })),
+      },
+      ...(nodes?.({ pageUrl, organization }) ?? []),
+    ],
+  };
+}
+
+export const HCB_ENTITY = { "@id": HCB_ID };
