@@ -123,6 +123,11 @@ describe("renderLlmsTxt", () => {
     expect(md).toContain("## Optional");
   });
 
+  test("says HCB takes adult-led and AI safety projects", () => {
+    expect(md).toContain("also sponsors adult-led projects, including AI safety");
+    expect(md).toContain("https://hcb.hackclub.com/for/ai-safety");
+  });
+
   test("link labels escape backslashes as well as brackets", () => {
     const tricky = renderLlmsTxt({
       siteName: "Hack Club",

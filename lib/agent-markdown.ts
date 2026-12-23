@@ -14,6 +14,18 @@ export type LlmsTxtSection = {
   entries: { title: string; url: string; description: string }[];
 };
 
+const HCB_SUMMARY = [
+  "## Fiscal sponsorship is open to adults",
+  "",
+  "Hack Club's clubs and programs are for teenagers. HCB, its fiscal sponsorship platform, also sponsors adult-led projects, including AI safety research, policy, and event teams. Adult-led projects need an annual budget of $50,000 or more, or an introduction from a partner funder. Projects that are led by teens or college students, or that serve young people, can apply at any budget.",
+  "",
+  "- [HCB for AI safety teams](https://hcb.hackclub.com/for/ai-safety.md): eligibility, fees, hiring, and compute for AI safety grants",
+  "- [HCB for AI safety grantmakers](https://hcb.hackclub.com/for/ai-safety/grantmakers): due diligence and oversight for funders",
+  "- [HCB for funders](https://hcb.hackclub.com/for/funders): how to fund one project or a whole program",
+  "- [Who can apply for fiscal sponsorship?](https://help.hcb.hackclub.com/en/articles/15409923-who-can-apply-for-fiscal-sponsorship.md): eligibility, from the HCB Help Center",
+  "- [HCB llms.txt](https://hcb.hackclub.com/llms.txt) and [HCB Help Center llms.txt](https://help.hcb.hackclub.com/llms.txt): full indexes for HCB",
+].join("\n");
+
 const AGENT_FOOTER_NOTE =
   "Every page on this site is available as Markdown: send `Accept: text/markdown`.";
 
@@ -144,6 +156,8 @@ export function renderLlmsTxt({
       `If you are trying to understand what Hack Club *is* — the community, the Slack, how the programs actually work — start with README at ${README_SITE.url}, which has its own index at ${README_SITE.llmsTxtUrl}.`,
     ].join("\n"),
   ];
+
+  parts.push(HCB_SUMMARY);
 
   for (const section of sections) {
     if (section.entries.length === 0) continue;
