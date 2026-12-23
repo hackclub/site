@@ -33,6 +33,17 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // These pages now live on hackclub.com. Redirect so search engines drop the old copies.
+      {
+        source: '/fiscal-sponsorship/about/',
+        destination: 'https://hackclub.com/fiscal-sponsorship',
+        permanent: true
+      },
+      {
+        source: '/fiscal-sponsorship/:path*',
+        destination: 'https://hackclub.com/fiscal-sponsorship/:path*',
+        permanent: true
+      },
       {
         source: '/bank/:path*',
         destination: '/hcb/:path*',
