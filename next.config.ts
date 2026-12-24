@@ -65,6 +65,11 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: "/fiscal-sponsorship/mobile-app",
+        destination: "/fiscal-sponsorship/mobile",
+        permanent: true,
+      },
+      {
         source: "/hcb",
         destination: "/fiscal-sponsorship",
         permanent: true,
@@ -246,10 +251,6 @@ const nextConfig: NextConfig = {
       {
         source: "/:path(.*)\\.md",
         destination: "/api/markdown/:path",
-      },
-      {
-        source: "/fiscal-sponsorship/mobile-app/",
-        destination: "/fiscal-sponsorship/mobile/",
       },
       {
         source: "/sponsorship",
