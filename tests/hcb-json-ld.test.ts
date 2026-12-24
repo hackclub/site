@@ -1,7 +1,12 @@
 import { expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { landingLocales } from "../app/[locale]/fiscal-sponsorship/_landing/locales";
-import { buildHcbJsonLd, HCB_FAQ, serializeJsonLd } from "../lib/hcb-json-ld";
+import {
+  buildHcbJsonLd,
+  buildHcbSubpageJsonLd,
+  HCB_FAQ,
+  serializeJsonLd,
+} from "../lib/hcb-json-ld";
 
 type Node = Record<string, unknown>;
 
@@ -57,4 +62,53 @@ test("JSON-LD says HCB takes adult-led and AI safety projects", async () => {
 
 test("serialized JSON-LD cannot close its script tag", () => {
   expect(serializeJsonLd({ name: "</script>" })).toBe('{"name":"\\u003c/script>"}');
+});
+
+test("HCB subpages describe the same organization and service as the landing page", async () => {
+  const landing = (await build("en"))["@graph"] as Node[];
+  const subpage = buildHcbSubpageJsonLd({
+    locale: "en",
+    path: "/fiscal-sponsorship/mobile",
+    title: "HCB Mobile for iOS and Android | HCB",
+    description: "Description",
+    breadcrumb: "HCB Mobile for iOS and Android | HCB",
+    nodes: ({ pageUrl, organization }) => [
+      { "@type": "MobileApplication", "@id": `${pageUrl}#ios`, publisher: organization },
+    ],
+  })["@graph"] as Node[];
+
+  const ids = subpage.map((node) => node["@id"]);
+  expect(new Set(ids).size).toBe(ids.length);
+  for (const id of references(subpage)) expect(ids).toContain(id);
+
+  const shared = (graph: Node[], type: string) => graph.find((node) => node["@type"] === type);
+  for (const type of ["Organization", "Service"]) {
+    expect(shared(subpage, type)?.["@id"]).toBe(shared(landing, type)?.["@id"] as string);
+  }
+  expect(JSON.stringify(shared(subpage, "Service"))).toContain("Adult-led");
+  const trail = shared(subpage, "BreadcrumbList")?.itemListElement as { name: string }[];
+  expect(trail.map(({ name }) => name)).toEqual([
+    "Hack Club",
+    "HCB",
+    "HCB Mobile for iOS and Android",
+  ]);
+});
+
+test("the HCB landing page has a two-step breadcrumb in locales on the earlier page", () => {
+  const graph = buildHcbSubpageJsonLd({
+    locale: "de",
+    path: "/fiscal-sponsorship",
+    title: "Title",
+    description: "Description",
+  })["@graph"] as Node[];
+  const trail = graph.find((node) => node["@type"] === "BreadcrumbList")?.itemListElement;
+  expect(trail).toEqual([
+    { "@type": "ListItem", position: 1, name: "Hack Club", item: "https://de.hackclub.com" },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "HCB",
+      item: "https://de.hackclub.com/fiscal-sponsorship",
+    },
+  ]);
 });

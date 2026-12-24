@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import DirectoryPageClient from "../DirectoryPageClient";
+import { JsonLd } from "@/components/JsonLd";
+import { buildHcbSubpageJsonLd } from "@/lib/hcb-json-ld";
 import { buildPageMetadata } from "@/lib/seo";
 import { fetchHCBOrganizations } from "@/lib/fiscal-sponsorship-data";
 
@@ -25,5 +27,18 @@ export default async function DirectoryPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const organizations = await fetchHCBOrganizations();
-  return <DirectoryPageClient organizations={organizations} />;
+  const t = await getTranslations({ locale, namespace: "HcbDirectory" });
+  const jsonLd = buildHcbSubpageJsonLd({
+    locale,
+    path: "/fiscal-sponsorship/directory",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    breadcrumb: t("metaTitle"),
+  });
+  return (
+    <>
+      <JsonLd data={jsonLd} />
+      <DirectoryPageClient organizations={organizations} />
+    </>
+  );
 }

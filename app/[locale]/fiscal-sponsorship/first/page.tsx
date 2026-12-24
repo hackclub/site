@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FirstPageClient } from "./FirstPageClient";
+import { JsonLd } from "@/components/JsonLd";
+import { buildHcbSubpageJsonLd } from "@/lib/hcb-json-ld";
 import { buildPageMetadata } from "@/lib/seo";
 
 type Props = {
@@ -22,5 +24,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <FirstPageClient />;
+  const t = await getTranslations({ locale, namespace: "HcbFirst" });
+  const jsonLd = buildHcbSubpageJsonLd({
+    locale,
+    path: "/fiscal-sponsorship/first",
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    breadcrumb: t("metaTitle"),
+  });
+  return (
+    <>
+      <JsonLd data={jsonLd} />
+      <FirstPageClient />
+    </>
+  );
 }
