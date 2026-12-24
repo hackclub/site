@@ -12,6 +12,7 @@ import { Questions } from "./Questions";
 import { About } from "./About";
 import { Closing } from "./Closing";
 import { SectionNav } from "./SectionNav";
+import { HcbLink } from "../HcbLink";
 
 export function LandingPage() {
   const t = useTranslations("HcbLanding");
@@ -32,7 +33,7 @@ export function LandingPage() {
               <a href="#organizations">{t("nav.projects")}</a>
               <a href="#fees">{t("nav.pricing")}</a>
               <a href="#comparison">{t("nav.compare")}</a>
-              <a
+              <HcbLink
                 href="https://hcb.hackclub.com/for/funders"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -48,8 +49,8 @@ export function LandingPage() {
                     fill="none"
                   />
                 </svg>
-              </a>
-              <a
+              </HcbLink>
+              <HcbLink
                 className="is-ai"
                 href="https://hcb.hackclub.com/for/ai-safety"
                 target="_blank"
@@ -66,10 +67,10 @@ export function LandingPage() {
                     fill="none"
                   />
                 </svg>
-              </a>
+              </HcbLink>
             </div>
             <div className="hcb-sub-end">
-              <a
+              <HcbLink
                 className="hcb-sub-mob-ai"
                 href="https://hcb.hackclub.com/for/ai-safety"
                 target="_blank"
@@ -86,15 +87,15 @@ export function LandingPage() {
                     fill="none"
                   />
                 </svg>
-              </a>
-              <a
+              </HcbLink>
+              <HcbLink
                 className="hcb-sub-apply"
                 href="https://hcb.hackclub.com/applications/new"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 {t("nav.apply")}
-              </a>
+              </HcbLink>
               <a
                 className="hcb-sub-signin"
                 href="https://hcb.hackclub.com/"

@@ -1,14 +1,18 @@
 "use client";
 import { useEffect, useSyncExternalStore } from "react";
-const subscribeReferral = () => () => {};
-const getReferralSnapshot = () => {
-  const params = new URLSearchParams(window.location.search);
-  return params.get("referral") || params.get("tub_program");
+import { getHcbRefFromSearch, getReferralFromSearch } from "./referral";
+
+const subscribeLocation = (onStoreChange: () => void) => {
+  window.addEventListener("popstate", onStoreChange);
+  return () => window.removeEventListener("popstate", onStoreChange);
 };
+
+const getReferralSnapshot = () => getReferralFromSearch(window.location.search);
+const getHcbRefSnapshot = () => getHcbRefFromSearch(window.location.search);
 
 export function useReferral() {
   const referralParam = useSyncExternalStore<string | null>(
-    subscribeReferral,
+    subscribeLocation,
     getReferralSnapshot,
     () => null,
   );
@@ -20,4 +24,8 @@ export function useReferral() {
   }, [referralParam]);
 
   return referralParam;
+}
+
+export function useHcbRef() {
+  return useSyncExternalStore<string | null>(subscribeLocation, getHcbRefSnapshot, () => null);
 }

@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { richTags, links } from "./richTags";
+import { HcbLink } from "../HcbLink";
 export function Questions() {
   const t = useTranslations("HcbLanding.questions");
   return (
@@ -14,7 +15,7 @@ export function Questions() {
             <br />
             <a href="tel:+18442372290">+1 (844) 237-2290</a>
           </p>
-          <a
+          <HcbLink
             className="hcb-secondary"
             href="https://hcb.hackclub.com/for/ai-safety"
             target="_blank"
@@ -24,7 +25,7 @@ export function Questions() {
             <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
               <use href="#hcb-rt" />
             </svg>
-          </a>
+          </HcbLink>
         </div>
         <div className="hcb-faq">
           <details>
@@ -43,13 +44,13 @@ export function Questions() {
                 <li>{t.rich("whoYouth", richTags)}</li>
               </ul>
               <p>
-                <a
+                <HcbLink
                   href="https://hcb.hackclub.com/applications/new"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   {t("whoLink")}
-                </a>
+                </HcbLink>
               </p>
             </div>
           </details>
@@ -62,7 +63,19 @@ export function Questions() {
           <details>
             <summary>{t("aiTitle")}</summary>
             <div className="hcb-acc-body">
-              <p>{t.rich("aiBody", links({ guide: "https://hcb.hackclub.com/for/ai-safety" }))}</p>
+              <p>
+                {t.rich("aiBody", {
+                  guide: (chunks) => (
+                    <HcbLink
+                      href="https://hcb.hackclub.com/for/ai-safety"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {chunks}
+                    </HcbLink>
+                  ),
+                })}
+              </p>
             </div>
           </details>
           <details>
@@ -87,13 +100,20 @@ export function Questions() {
             <summary>{t("reviewTitle")}</summary>
             <div className="hcb-acc-body">
               <p>
-                {t.rich(
-                  "reviewBody",
-                  links({
+                {t.rich("reviewBody", {
+                  ...links({
                     audits: "https://the.hackfoundation.org/",
-                    guide: "https://hcb.hackclub.com/for/funders",
                   }),
-                )}
+                  guide: (chunks) => (
+                    <HcbLink
+                      href="https://hcb.hackclub.com/for/funders"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {chunks}
+                    </HcbLink>
+                  ),
+                })}
               </p>
             </div>
           </details>
