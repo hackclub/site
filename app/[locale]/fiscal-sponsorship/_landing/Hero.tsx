@@ -112,7 +112,7 @@ export function Hero() {
               <img src="/fiscal-sponsorship/landing/emburse-chip.svg" alt="" />
               <span className="hcb-card-number">•••• •••• •••• 4242</span>
               <strong>
-                HACK CLUB <small>{t("hero.cardActive")}</small>
+                {t("hero.cardName")} <small>{t("hero.cardActive")}</small>
                 <small>{t("hero.cardFrozen")}</small>
               </strong>
               <span className="hcb-card-caption" aria-hidden="true">

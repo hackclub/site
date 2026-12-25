@@ -908,6 +908,7 @@
       "pricing": "See pricing",
       "whoCanApply": "Who can apply?",
       "cardLabel": "Freeze sample card",
+      "cardName": "YOUR ORGANIZATION",
       "cardActive": "ACTIVE",
       "cardFrozen": "FROZEN",
       "cardPrompt": "Done using this card? <action>Click to freeze.</action>",
