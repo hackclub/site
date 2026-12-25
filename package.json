@@ -32,7 +32,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
