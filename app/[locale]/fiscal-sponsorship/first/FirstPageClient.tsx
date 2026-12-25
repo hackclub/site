@@ -9,6 +9,8 @@ import { Footer } from "@/components/Footer";
 import { ThemeLock } from "@/components/ThemeToggle";
 import { Icon } from "@/components/Icon";
 import { FISCAL_COLORS, FISCAL_TYPOGRAPHY } from "@/components/fiscal-sponsorship/constants";
+import { withHcbRef } from "../referral";
+import { useHcbRef } from "../useReferral";
 
 type HCBStats = {
   transactions_volume?: number;
@@ -595,6 +597,7 @@ function TestimonialCard({
 
 export function FirstPageClient() {
   const t = useTranslations("HcbFirst");
+  const hcbRef = useHcbRef();
   const [stats, setStats] = useState<HCBStats>({});
 
   useEffect(() => {
@@ -1010,7 +1013,7 @@ export function FirstPageClient() {
               }}
             >
               <a
-                href="https://hcb.hackclub.com/applications/new"
+                href={withHcbRef("https://hcb.hackclub.com/applications/new", hcbRef)}
                 target="_blank"
                 rel="noreferrer"
                 style={{

@@ -4,6 +4,7 @@ import { richTags } from "./richTags";
 
 import { useState, useEffect, useRef, type PointerEvent } from "react";
 import { useReferral } from "../useReferral";
+import { HcbLink } from "../HcbLink";
 import { FunderStrip } from "./FunderStrip";
 
 function openEligibility() {
@@ -54,7 +55,7 @@ export function Hero() {
           <h1 className="headline">{t.rich("hero.title", richTags)}</h1>
           <p className="hcb-lead">{t.rich("hero.lead", richTags)}</p>
           <div className="hcb-act">
-            <a
+            <HcbLink
               className="btn bg-primary gap-2"
               href="https://hcb.hackclub.com/applications/new"
               target="_blank"
@@ -64,7 +65,7 @@ export function Hero() {
               <svg viewBox="0 0 16 16" aria-hidden="true">
                 <use href="#hcb-rt" />
               </svg>
-            </a>
+            </HcbLink>
             <a className="hcb-link" href="#comparison">
               {t("hero.compare")}
               <svg className="hcb-arrow" viewBox="0 0 24 24" aria-hidden="true">
@@ -166,7 +167,7 @@ export function Hero() {
         </div>
       </div>
       <FunderStrip />{" "}
-      <a
+      <HcbLink
         className="hcb-guide hcb-wrap card card--hover link-reset"
         href="https://hcb.hackclub.com/for/ai-safety"
         target="_blank"
@@ -195,7 +196,7 @@ export function Hero() {
             <use href="#hcb-rt" />
           </svg>
         </span>
-      </a>
+      </HcbLink>
       <div className="hcb-audits hcb-wrap">
         <strong>{t("audits.summary")}</strong>
         <a
@@ -209,7 +210,7 @@ export function Hero() {
             <use href="#hcb-er" />
           </svg>
         </a>
-        <a
+        <HcbLink
           className="hcb-foot-link"
           href="https://hcb.hackclub.com/for/funders"
           target="_blank"
@@ -219,7 +220,7 @@ export function Hero() {
           <svg className="hcb-arrow" viewBox="0 0 16 16" aria-hidden="true">
             <use href="#hcb-rt" />
           </svg>
-        </a>
+        </HcbLink>
       </div>
     </section>
   );

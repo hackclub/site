@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { FISCAL_COLORS, FISCAL_TYPOGRAPHY } from "./constants";
 import { FUNDERS, PROOF_FUNDER_LOGOS } from "./funders";
+import { withHcbRef } from "@/app/[locale]/fiscal-sponsorship/referral";
+import { useHcbRef } from "@/app/[locale]/fiscal-sponsorship/useReferral";
 
 type QuoteItem = {
   key: "jasmine" | "richard";
@@ -47,6 +49,7 @@ const ROLE_LINKS = {
 
 export function FunderReadiness() {
   const t = useTranslations("HcbFunderReadiness");
+  const hcbRef = useHcbRef();
 
   return (
     <section id="funder-ready" className="fr-section">
@@ -61,7 +64,7 @@ export function FunderReadiness() {
               {t("auditsLink")} <span aria-hidden="true">→</span>
             </a>
             <a
-              href="https://hcb.hackclub.com/for/funders"
+              href={withHcbRef("https://hcb.hackclub.com/for/funders", hcbRef)}
               target="_blank"
               rel="noopener noreferrer"
             >

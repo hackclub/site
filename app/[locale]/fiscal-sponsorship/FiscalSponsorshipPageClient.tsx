@@ -2,7 +2,8 @@
 
 import typography from "./typography.module.css";
 import Image from "next/image";
-import { useReferral } from "./useReferral";
+import { useHcbRef, useReferral } from "./useReferral";
+import { withHcbRef } from "./referral";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Navbar } from "@/components/Navbar";
@@ -27,10 +28,11 @@ const FEATURED_ORGANIZATIONS = MOCK_ORGANIZATIONS;
 
 function AiSafetyCallout() {
   const t = useTranslations("Hcb");
+  const hcbRef = useHcbRef();
 
   return (
     <div className="callout">
-      <a href="https://hcb.hackclub.com/for/ai-safety">
+      <a href={withHcbRef("https://hcb.hackclub.com/for/ai-safety", hcbRef)}>
         <div>
           <h2>{t("grantAlertTitle")}</h2>
           <p>{t("grantAlertBody")}</p>
@@ -287,6 +289,7 @@ function BuiltByHackClub() {
 export default function FiscalSponsorshipPage() {
   const t = useTranslations("Hcb");
   const referralParam = useReferral();
+  const hcbRef = useHcbRef();
 
   return (
     <>
@@ -409,7 +412,7 @@ export default function FiscalSponsorshipPage() {
                 }}
               >
                 <a
-                  href="https://hcb.hackclub.com/applications/new"
+                  href={withHcbRef("https://hcb.hackclub.com/applications/new", hcbRef)}
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
@@ -432,7 +435,7 @@ export default function FiscalSponsorshipPage() {
                   {t("applyNow")}
                 </a>
                 <a
-                  href="https://hcb.hackclub.com/for/funders"
+                  href={withHcbRef("https://hcb.hackclub.com/for/funders", hcbRef)}
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
@@ -657,7 +660,7 @@ export default function FiscalSponsorshipPage() {
               textAlign: "center",
             }}
           >
-            <a href="https://hcb.hackclub.com/applications/new">
+            <a href={withHcbRef("https://hcb.hackclub.com/applications/new", hcbRef)}>
               <button
                 style={{
                   backgroundColor: "white",
