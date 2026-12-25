@@ -1089,7 +1089,7 @@
       "payrollLabel": "Payroll & contractor payments",
       "fundersGroup": "What funders can review",
       "auditLabel": "Audit history",
-      "auditHcb": "5 clean years",
+      "auditHcb": "5 years, all clean",
       "form990Label": "Form 990 filings",
       "form990Hcb": "Public"
     },
