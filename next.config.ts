@@ -55,6 +55,18 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: "/fiscal-sponsorship",
+        has: [
+          {
+            type: "query",
+            key: "referral",
+            value: "aisafetyfunding",
+          },
+        ],
+        destination: "https://hcb.hackclub.com/for/ai-safety",
+        permanent: false,
+      },
+      {
         source: "/fiscal-sponsorship/apply",
         destination: "https://hcb.hackclub.com/applications/new",
         permanent: false,
