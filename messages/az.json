@@ -16,7 +16,10 @@
     "startNow": "İndi başla",
     "viewSource": "Mənbə koduna bax",
     "pauseCarousel": "Layihələrin avtomatik sürüşməsini dayandır",
-    "playCarousel": "Layihələrin avtomatik sürüşməsini başlat"
+    "playCarousel": "Layihələrin avtomatik sürüşməsini başlat",
+    "videoPlayer": "Video pleyer",
+    "closeVideo": "Videonu bağla",
+    "playVideo": "{title} videosunu oynat"
   },
   "Nav": {
     "about": "Haqqında",
@@ -138,7 +141,12 @@
     "donorsDell": "Michael Dell (Dell-in baş icraçı direktoru)",
     "donorsAMD": "Dr. Lisa Su (AMD-nin baş icraçı direktoru)",
     "donorsShopify": "Tobi Lutke (Shopify-ın baş icraçı direktoru)",
-    "donorsGithub": "Tom Preston-Werner (GitHub-ın həmtəsisçisi)"
+    "donorsGithub": "Tom Preston-Werner (GitHub-ın həmtəsisçisi)",
+    "donorsLogoAlt": "Donor loqosu",
+    "projectTryItOut": "Sınayın",
+    "projectFrom": " ({country})",
+    "projectFor": " Hack Club {programName} üçün",
+    "projectAttribution": "<bold>{person}</bold>{age}{country}{program} <bold>{projectName}</bold> hazırladı."
   },
   "NotFound": {
     "title": "Bu səhifəni tapa bilmədik.",
@@ -151,7 +159,15 @@
     "agentLinksLlms": "llms.txt — bu saytdakı bütün səhifələrin siyahısı",
     "agentLinksSitemap": "sitemap.xml — bütün kanonik URL-lər",
     "agentLinksOpenapi": "openapi.json — ictimai JSON API",
-    "agentLinksMarkdown": "İstənilən səhifəni Accept: text/markdown başlığı ilə Markdown kimi almaq olar"
+    "agentLinksMarkdown": "İstənilən səhifəni Accept: text/markdown başlığı ilə Markdown kimi almaq olar",
+    "gameTriggerAria": "Sticker Run oyununu açmaq üçün 404 üzərinə üç dəfə toxunun",
+    "gameSledDestroyed": "Xizək məhv oldu",
+    "gameInstructions": "Sağdakı xizəyi idarə edin. Siçan, barmaq və ya ox düymələri ilə yuxarı və aşağı hərəkət edin. Stikerə çırpılmadan bacardığınız qədər sağ qalın!",
+    "gameScore": "Xal",
+    "gameLostScore": "Xal: {score}. Növbəti dəfə uğurlar!",
+    "gameExit": "Çıxış",
+    "gameStart": "Başla",
+    "gamePlayAgain": "Yenidən oyna"
   },
   "Brand": {
     "metaTitle": "Brend — Hack Club",
@@ -1285,7 +1301,10 @@
     "footerSlackAfter": " icmasında müzakirə edir. Burada daim yeni tədbirlər elan olunur.",
     "footerEditBefore": "Həmçinin",
     "footerEditLink": "burada tədbiri redaktə edə bilərsən",
-    "footerEditAfter": "."
+    "footerEditAfter": ".",
+    "eventEditor": "Tədbir redaktoru",
+    "eventsApi": "Tədbirlər API",
+    "rssFeed": "RSS lenti"
   },
   "Team": {
     "metaTitle": "Komanda — Hack Club",

@@ -16,7 +16,10 @@
     "startNow": "Jetzt starten",
     "viewSource": "Quellcode anzeigen",
     "pauseCarousel": "Automatisch scrollendes Projektkarussell anhalten",
-    "playCarousel": "Automatisch scrollendes Projektkarussell starten"
+    "playCarousel": "Automatisch scrollendes Projektkarussell starten",
+    "videoPlayer": "Videoplayer",
+    "closeVideo": "Video schließen",
+    "playVideo": "{title} abspielen"
   },
   "Nav": {
     "about": "Über uns",
@@ -136,14 +139,27 @@
     "donorsDell": "Michael Dell (CEO von Dell)",
     "donorsAMD": "Dr. Lisa Su (CEO von AMD)",
     "donorsShopify": "Tobi Lutke (CEO von Shopify)",
-    "donorsGithub": "Tom Preston-Werner (Mitbegründer von GitHub)"
+    "donorsGithub": "Tom Preston-Werner (Mitbegründer von GitHub)",
+    "donorsLogoAlt": "Spender-Logo",
+    "projectTryItOut": "Ausprobieren",
+    "projectFrom": " aus {country}",
+    "projectFor": " für Hack Club {programName}",
+    "projectAttribution": "<bold>{person}</bold>{age}{country} hat <bold>{projectName}</bold>{program} gemacht."
   },
   "NotFound": {
     "title": "Wir konnten diese Seite nicht finden.",
     "body": "Geh zurück zur Startseite oder entdecke unsere Programme. Wir haben die Website kürzlich aktualisiert, deshalb sind ein paar Dinge umgezogen. Wenn du denkst, dass hier etwas fehlen sollte, sag uns Bescheid und eröffne ein Issue in unserem",
     "github": "GitHub-Repo",
     "goHome": "Nach Hause gehen",
-    "explorePrograms": "Programme entdecken"
+    "explorePrograms": "Programme entdecken",
+    "gameTriggerAria": "Tippe dreimal auf die 404, um Sticker Run zu öffnen",
+    "gameSledDestroyed": "Schlitten zerstört",
+    "gameInstructions": "Steuere den Schlitten rechts. Bewege ihn mit Maus, Finger oder Pfeiltasten hoch und runter. Überlebe so lange wie möglich, ohne in einen Sticker zu krachen!",
+    "gameScore": "Punkte",
+    "gameLostScore": "Punkte: {score}. Beim nächsten Mal klappt’s besser!",
+    "gameExit": "Beenden",
+    "gameStart": "Starten",
+    "gamePlayAgain": "Nochmal spielen"
   },
   "Brand": {
     "metaTitle": "Marke – Hack Club",
@@ -1085,7 +1101,10 @@
     "footerSlackAfter": ", wo ständig neue Veranstaltungen angekündigt werden.",
     "footerEditBefore": "Du kannst auch",
     "footerEditLink": "hier ein Event bearbeiten",
-    "footerEditAfter": "."
+    "footerEditAfter": ".",
+    "eventEditor": "Event-Editor",
+    "eventsApi": "Events-API",
+    "rssFeed": "RSS-Feed"
   },
   "Team": {
     "metaTitle": "Team – Hack Club",

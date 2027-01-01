@@ -16,7 +16,10 @@
     "startNow": "Inizia adesso",
     "viewSource": "Vedi il codice sorgente",
     "pauseCarousel": "Metti in pausa lo scorrimento automatico del carosello di progetti",
-    "playCarousel": "Riprendi lo scorrimento automatico del carosello di progetti"
+    "playCarousel": "Riprendi lo scorrimento automatico del carosello di progetti",
+    "videoPlayer": "Lettore video",
+    "closeVideo": "Chiudi video",
+    "playVideo": "Riproduci {title}"
   },
   "Nav": {
     "about": "Chi siamo",
@@ -137,7 +140,12 @@
     "donorsDell": "Michael Dell (CEO di Dell)",
     "donorsAMD": "Dott.ssa Lisa Su (CEO di AMD)",
     "donorsShopify": "Tobi Lutke (CEO di Shopify)",
-    "donorsGithub": "Tom Preston-Werner (cofondatore di GitHub)"
+    "donorsGithub": "Tom Preston-Werner (cofondatore di GitHub)",
+    "donorsLogoAlt": "Logo del donatore",
+    "projectTryItOut": "Provalo",
+    "projectFrom": " da {country}",
+    "projectFor": " per Hack Club {programName}",
+    "projectAttribution": "<bold>{person}</bold>{age}{country} ha creato <bold>{projectName}</bold>{program}."
   },
   "NotFound": {
     "title": "Non siamo riusciti a trovare questa pagina.",
@@ -150,7 +158,15 @@
     "agentLinksLlms": "llms.txt — un indice di tutte le pagine di questo sito",
     "agentLinksSitemap": "sitemap.xml — tutti gli URL canonici",
     "agentLinksOpenapi": "openapi.json — l’API JSON pubblica",
-    "agentLinksMarkdown": "Qualsiasi pagina può essere richiesta in formato Markdown con l’intestazione Accept: text/markdown"
+    "agentLinksMarkdown": "Qualsiasi pagina può essere richiesta in formato Markdown con l’intestazione Accept: text/markdown",
+    "gameTriggerAria": "Tocca il 404 tre volte per aprire Sticker Run",
+    "gameSledDestroyed": "Slitta distrutta",
+    "gameInstructions": "Pilota la slitta a destra. Muoviti su e giù con il mouse, il dito o i tasti freccia. Sopravvivi il più a lungo possibile senza schiantarti contro uno sticker!",
+    "gameScore": "Punteggio",
+    "gameLostScore": "Punteggio: {score}. Più fortuna la prossima volta!",
+    "gameExit": "Esci",
+    "gameStart": "Inizia",
+    "gamePlayAgain": "Gioca ancora"
   },
   "Brand": {
     "metaTitle": "Brand — Hack Club",
@@ -1123,7 +1139,10 @@
     "footerSlackAfter": ", dove vengono annunciati continuamente nuovi eventi.",
     "footerEditBefore": "Puoi anche",
     "footerEditLink": "modificare un evento qui",
-    "footerEditAfter": "."
+    "footerEditAfter": ".",
+    "eventEditor": "Editor eventi",
+    "eventsApi": "API eventi",
+    "rssFeed": "Feed RSS"
   },
   "Team": {
     "metaTitle": "Team — Hack Club",
