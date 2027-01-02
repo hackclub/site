@@ -1,11 +1,15 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import { BtnArrowSvg } from "@/components/landing/btn-arrow";
-import { useBannerScrim } from "@/components/programs/useBannerScrim";
-import { accentOnScrim } from "@/lib/banner-scrim";
 
 // Keeps light text legible over busy background images.
-export const TEXT_SHADOW = "0 1px 3px rgba(0, 0, 0, 0.6)";
+export const TEXT_SHADOW = [
+  "1px 1px 1px rgba(0, 0, 0, 0.8)",
+  "-1px 1px 1px rgba(0, 0, 0, 0.8)",
+  "1px -1px 1px rgba(0, 0, 0, 0.8)",
+  "-1px -1px 1px rgba(0, 0, 0, 0.8)",
+  "0 2px 6px rgba(0, 0, 0, 0.6)",
+].join(", ");
 
 export type ProgramCardVisualProps = {
   name: string;
@@ -63,8 +67,6 @@ export function ProgramCardVisual({
   fillHeight = true,
 }: ProgramCardVisualProps) {
   const shadow = textShadow ? TEXT_SHADOW : undefined;
-  const scrim = useBannerScrim(bgImageUrl, textColor);
-  const channelColor = accentOnScrim(accentColor, textColor, scrim);
   const buttonStyle = {
     position: "relative",
     zIndex: 1,
@@ -149,13 +151,6 @@ export function ProgramCardVisual({
             objectFit: "cover",
             pointerEvents: "none",
           }}
-        />
-      )}
-
-      {scrim && (
-        <div
-          aria-hidden="true"
-          style={{ position: "absolute", inset: 0, background: scrim, pointerEvents: "none" }}
         />
       )}
 
@@ -280,7 +275,7 @@ export function ProgramCardVisual({
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                color: channelColor,
+                color: accentColor,
                 textDecoration: "none",
                 display: "inline-block",
                 whiteSpace: "nowrap",
@@ -291,7 +286,7 @@ export function ProgramCardVisual({
           ) : (
             <span
               style={{
-                color: channelColor,
+                color: accentColor,
                 display: "inline-block",
                 whiteSpace: "nowrap",
               }}

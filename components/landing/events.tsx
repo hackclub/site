@@ -9,8 +9,6 @@ import { selectFeaturedEvents } from "../../lib/events";
 import { parseLocalDate } from "../../lib/programs";
 import { BtnArrow } from "./btn-arrow";
 import { TEXT_SHADOW } from "../programs/ProgramCardVisual";
-import { useBannerScrim } from "../programs/useBannerScrim";
-import { accentOnScrim } from "../../lib/banner-scrim";
 
 // ── Skeleton card ────────────────────────────────────────────────────────────
 function SkeletonCard() {
@@ -56,8 +54,6 @@ function EventCard({ event }: { event: Event }) {
   const slackChannel = event.slackChannel;
   const slackUrl = event.slackUrl;
   const description = event.description;
-  const scrim = useBannerScrim(bgImageUrl, textColor);
-  const channelColor = accentOnScrim(accentColor, textColor, scrim);
 
   const irlStart = event.inPerson?.start ?? null;
   const irlEnd = event.inPerson?.end ?? null;
@@ -164,13 +160,6 @@ function EventCard({ event }: { event: Event }) {
               pointerEvents: "none",
             }}
             unoptimized
-          />
-        )}
-
-        {scrim && (
-          <div
-            aria-hidden="true"
-            style={{ position: "absolute", inset: 0, background: scrim, pointerEvents: "none" }}
           />
         )}
 
@@ -292,7 +281,7 @@ function EventCard({ event }: { event: Event }) {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                color: channelColor,
+                color: accentColor,
                 textDecoration: "none",
                 display: "inline-block",
                 whiteSpace: "nowrap",
