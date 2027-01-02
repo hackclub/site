@@ -3,7 +3,13 @@ import Image from "next/image";
 import { BtnArrowSvg } from "@/components/landing/btn-arrow";
 
 // Keeps light text legible over busy background images.
-export const TEXT_SHADOW = "0 1px 3px rgba(0, 0, 0, 0.6)";
+export const TEXT_SHADOW = [
+  "1px 1px 1px rgba(0, 0, 0, 0.8)",
+  "-1px 1px 1px rgba(0, 0, 0, 0.8)",
+  "1px -1px 1px rgba(0, 0, 0, 0.8)",
+  "-1px -1px 1px rgba(0, 0, 0, 0.8)",
+  "0 2px 6px rgba(0, 0, 0, 0.6)",
+].join(", ");
 
 export type ProgramCardVisualProps = {
   name: string;
