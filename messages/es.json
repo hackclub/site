@@ -825,7 +825,7 @@
     "contactQuestions": "¿Preguntas? Escribe a <email></email> o llama al <phone></phone>",
     "contactNotice": "Las tarjetas HCB Visa® Commercial funcionan con Stripe y las emite Celtic Bank."
   },
-  
+
   "HcbLanding": {
     "pageLabel": "Patrocinio fiscal de HCB",
     "nav": {
@@ -836,7 +836,7 @@
       "pricing": "Precios",
       "compare": "Comparar",
       "forFunders": "Para financiadores",
-      "forAiSafety": "Seguridad en IA",
+      "forAiSafety": "Para seguridad en la IA",
       "aiSafetyShort": "Seguridad en la IA",
       "apply": "Aplicar",
       "signIn": "Iniciar sesión"
@@ -845,17 +845,17 @@
       "label": "Patrocinio fiscal por Hack Club",
       "referredBy": "<b>Recomendado por</b> {referral}",
       "title": "<line>Recauda más mediante</line><line>el patrocinio fiscal</line>",
-      "lead": "Con HCB, puedes convertirte en una organización sin ánimo de lucro <nowrap>501(c)(3)</nowrap>, aceptar subvenciones y donaciones, gestionar pagos y disponer de un panel de finanzas en tiempo real, una API y MCP. Solo en 2026 se recaudaron más de 40 millones de dólares.",
+      "lead": "Con HCB, puedes convertirte en una organización sin ánimo de lucro <nowrap>501(c)(3)</nowrap>, aceptar subvenciones y donaciones, gestionar nóminas y disponer de un panel de finanzas en tiempo real, una API y MCP. Solo en 2026 se recaudaron más de 40 millones de dólares.",
       "apply": "Aplica ahora",
       "compare": "Compara las opciones",
       "pricing": "Ver precios",
       "whoCanApply": "¿Quién puede aplicar?",
-      "cardLabel": "Tarjeta de ejemplo",
+      "cardLabel": "Congelar la tarjeta de ejemplo",
       "cardName": "TU ORGANIZACIÓN",
       "cardActive": "ACTIVA",
       "cardFrozen": "CONGELADA",
       "cardPrompt": "¿Has terminado con esta tarjeta? <action>Haz clic para congelarla.</action>",
-      "cardFrozenHint": "Bloqueada. Puedes desbloquearla cuando lo necesites.",
+      "cardFrozenHint": "Congelada. Puedes descongelarla cuando quieras.",
       "photoLaptopAlt": "Estudiantes trabajando juntos en un portátil",
       "photoAssembleAlt": "Hackers reunidos en Assemble",
       "photoBeachAlt": "Miembros de Hack Club saludando a la cámara en una reunión en la playa"
@@ -871,31 +871,31 @@
       "cta": "HCB en seguridad en la IA"
     },
     "audits": {
-      "summary": "Auditorías limpias de CPA (ejercicios fiscales de 2021 a 2025)",
+      "summary": "Auditorías de CPA sin salvedades (ejercicios fiscales de 2021 a 2025)",
       "auditsLink": "Auditorías y formularios 990",
-      "fundersLink": "Guía para financiar"
+      "fundersLink": "Guía para financiadores"
     },
     "testimonials": {
       "label": "Lo que dicen los responsables de los proyectos sobre HCB",
-      "jasmineQuote": "“La plataforma de HCB ha hecho posible ampliar el equipo y las operaciones de Reboot de una forma que, si no hubiesemos tenido HCB, hubiera sido imposible. La plataforma es extremadamente transparente y fácil de usar, y el equipo está increiblemente implicado y atento.”",
+      "jasmineQuote": "“La plataforma de HCB ha hecho posible ampliar el equipo y las operaciones de Reboot de una forma que, de otro modo, habría sido imposible. La plataforma es extremadamente transparente y fácil de usar, y el equipo es increíblemente amable y atento.”",
       "jasmineRaised": "Más de 400.000 $ recaudados en HCB",
       "jasmineRole": "Cofundadora de <link>Reboot</link> <funders>(Ford, Omidyar)</funders> · Autora de <nyt>“Silicon Valley Is Bracing for a Permanent Underclass”</nyt> en The New York Times",
       "richardQuote": "“HCB ha sido un excelente patrocinador fiscal que ahora recomendamos habitualmente a otros. Su plataforma y, especialmente, su equipo increíblemente rápido, de una forma casi inexplicable, han hecho que nuestro trabajo sea muy sencillo.”",
       "richardRaised": "Más de 1,1 millones de dólares recaudados en HCB",
-      "richardRole": "Cocreador de <link>CURIOSS</link> <funders>(Fundación Alfred P. Sloan)</funders>"
+      "richardRole": "Coorganiza <link>CURIOSS</link> <funders>(Fundación Alfred P. Sloan)</funders>"
     },
     "tour": {
       "title": "Qué gestiona HCB por ti.",
       "label": "Recorrido por HCB",
-      "intro": "Tu proyecto opera bajo la organización sin ánimo de lucro <nowrap>501(c)(3)</nowrap> de The Hack Foundation. Tú decides cómo gastar tu presupuesto. Nosotros nos encargamos de la contabilidad, las declaraciones fiscales y la documentación que necesitan quienes te financiarán.",
+      "intro": "Tu proyecto opera bajo la organización sin ánimo de lucro <nowrap>501(c)(3)</nowrap> de The Hack Foundation. Tú decides cómo gastar tu presupuesto. Nosotros nos encargamos de la contabilidad, las declaraciones fiscales y la documentación que necesitan tus financiadores.",
       "pause": "Pausar animación",
       "play": "Reproducir animación",
       "replay": "Volver a reproducir animación",
       "donations": {
         "title": "Recibe subvenciones y donaciones",
-        "body": "<p>Comparte una página de donaciones para financiar un taller comunitario o el próximo número de tu revista. Los colaboradores pueden donar una sola vez o mensualmente, y HCB envía correos a cada donante un justificante con tu mensaje de agradecimiento. También firmamos acuerdos de subvención y aceptamos transferencias bancarias internacionales y donaciones de fondos asesorados por donantes.</p>",
+        "body": "<p>Comparte una página de donaciones para financiar un taller comunitario o el próximo número de tu revista. Los colaboradores pueden donar una sola vez o mensualmente, y HCB envía a cada donante un justificante por correo electrónico con tu mensaje de agradecimiento. También firmamos acuerdos de subvención y aceptamos transferencias bancarias y donaciones de fondos asesorados por donantes.</p>",
         "caption": "Ejemplo de una donación a Reboot",
-        "description": "Alex dona 50 $ a Reboot y recibe un justificante por correo electrónico. El saldo crece de 1.200 $ a 1.250 $. Sam Rivera hace otra donación de 25 $ acercando una tarjeta al iPhone del equipo.",
+        "description": "Alex dona 50 $ a Reboot y recibe un justificante por correo electrónico. El saldo sube de 1.200 $ a 1.250 $. Sam Rivera hace otra donación de 25 $ acercando una tarjeta al iPhone del equipo.",
         "step1": "Donación",
         "step2": "Justificante",
         "step3": "Saldo",
@@ -903,8 +903,8 @@
       },
       "integrations": {
         "title": "Usar la API y MCP",
-        "body": "<p>Usa la <api>API de HCB</api> para mostrar las transacciones en tus propios informes o mostrar en tu web los datos de recaudación en tiempo real.</p><p>Usa <mcp>nuestro MCP</mcp> para conectar HCB con tu asistente de IA favorito, como Claude o ChatGPT. Sube justificantes directamente en el chat. Si has conectado Gmail, haz que tu asistente encuentre los justificantes faltantes en tu bandeja de entrada.</p>",
-        "caption": "Buscar transacciones y subir justificantes a ChatGPT mediante MCP",
+        "body": "<p>Usa la <api>API de HCB</api> para incorporar las transacciones a tus propios informes o mostrar en tu web los datos de recaudación en tiempo real.</p><p>Usa <mcp>nuestro MCP</mcp> para conectar HCB con tu asistente de IA favorito, como Claude o ChatGPT. Sube justificantes directamente en el chat. Si has conectado Gmail, haz que tu asistente encuentre los justificantes faltantes en tu bandeja de entrada.</p>",
+        "caption": "Buscar transacciones y subir justificantes en ChatGPT mediante MCP",
         "description": "ChatGPT encuentra tres transacciones de Reboot a las que les faltan justificantes, por un total de 982 $. Un compañero adjunta un justificante y pide a ChatGPT que encuentre los otros dos en su cuenta de Gmail conectada. ChatGPT relaciona cada justificante con un cargo y confirma su subida a HCB.",
         "step1": "Buscar",
         "step2": "Adjuntar",
@@ -923,7 +923,7 @@
       },
       "reimbursements": {
         "title": "Reembolsar a los voluntarios",
-        "body": "<p>Envía a los voluntarios un enlace para que suban sus justificantes y elijan cómo quieren recibir el reembolso. Después de aprobar sus gastos, HCB revisa el informe, un proceso que puede tardar hasta dos días laborables. A continuación, podemos enviar dinero a cuentas bancarias estadounidenses mediante ACH en el mismo día, si cumplimos con la hora límite.</p>",
+        "body": "<p>Envía a los voluntarios un enlace para que suban sus justificantes y elijan cómo quieren recibir el reembolso. Después de que apruebes sus gastos, HCB revisa el informe, un proceso que puede tardar hasta dos días laborables. A continuación, podemos enviar dinero a cuentas bancarias estadounidenses mediante ACH en el mismo día, si cumplimos con la hora límite.</p>",
         "caption": "Reembolso a un voluntario por una estancia en un hotel",
         "description": "Reboot invita a Sam Rivera a presentar los gastos de su viaje. Sam sube un justificante del hotel. El equipo aprueba el informe de 128 $ y HCB reembolsa a Sam mediante ACH tras la revisión.",
         "step1": "Invitar",
@@ -999,7 +999,7 @@
       "setupBody": "El <irs>IRS cobra</irs> 600 $ por el formulario 1023 o 275 $ por el formulario 1023-EZ. Añade las tasas estatales de constitución y unos 1.250-5.000 $ si contratas a un abogado.",
       "overheadTitle": "¿Qué afecta a los costes anuales?",
       "overheadRange": "El extremo inferior supone que tu equipo lleva su propia contabilidad. El extremo superior incluye contabilidad externa y una auditoría, que algunos financiadores exigen.",
-      "overheadCosts": "La <bookkeeping>contabilidad</bookkeeping> cuesta alrededor de 5.700 $ al año. Las primas medianas del <insurance>seguro de responsabilidad civil general y del seguro de directivos y administradores</insurance> suman unos 1.300 $ al año.",
+      "overheadCosts": "La <bookkeeping>contabilidad</bookkeeping> cuesta a partir de unos 5.700 $ al año. Las primas medianas del <insurance>seguro de responsabilidad civil general y del seguro de directivos y administradores</insurance> suman unos 1.300 $ al año.",
       "overheadFilings": "Presupuesta la preparación del formulario 990, el registro estatal de entidades benéficas y cualquier revisión o auditoría de un CPA que exija un estado o financiador. El 7 % de HCB incluye el <processing>procesamiento de pagos con tarjeta</processing> (normalmente un 2,9 % + 30 céntimos).",
       "waitTitle": "¿Cuánto tarda la aprobación del IRS?",
       "waitBody": "El <irs>IRS</irs> resuelve el 80 % de las solicitudes del formulario 1023 en un plazo de 191 días. Si cumples los requisitos para el formulario 1023-EZ, normalmente solo tarda unas semanas."
@@ -1032,7 +1032,7 @@
       "payrollLabel": "Nóminas y pagos a contratistas",
       "fundersGroup": "Qué pueden revisar los financiadores",
       "auditLabel": "Historial de auditorías",
-      "auditHcb": "5 años, todas sin excepciones",
+      "auditHcb": "5 años, todas sin salvedades",
       "form990Label": "Declaraciones del formulario 990",
       "form990Hcb": "Públicas"
     },
@@ -1059,7 +1059,7 @@
       "readyTitle": "¿Qué ocurre si nuestro financiador está listo para pagar?",
       "readyBody": "Envía un correo electrónico a <email>hcb@hackclub.com</email> con el nombre del financiador, el importe de la subvención y el calendario de pagos. Si tienes un borrador del acuerdo, inclúyelo para que podamos revisar las condiciones y coordinar el pago con tu financiador.",
       "reviewTitle": "¿Puede nuestro financiador revisar vuestras finanzas?",
-      "reviewBody": "Sí. Comparte las <audits>cinco auditorías consecutivas sin excepciones y los formularios 990</audits> de The Hack Foundation, o envía a tu financiador nuestra <guide>guía para financiadores</guide>.",
+      "reviewBody": "Sí. Comparte las <audits>cinco auditorías consecutivas sin salvedades y los formularios 990</audits> de The Hack Foundation, o envía a tu financiador nuestra <guide>guía para financiadores</guide>.",
       "spendTitle": "¿Quién decide cómo gastamos el dinero?",
       "spendBody": "Tú estableces el presupuesto y decides qué necesita tu proyecto. The Hack Foundation comprueba que los gastos apoyen tu misión benéfica y cumplan las condiciones de cada subvención.",
       "publicTitle": "¿Podemos hacer públicos nuestros gastos?",
@@ -1067,7 +1067,7 @@
     },
     "about": {
       "photoAlt": "Adolescentes reunidos alrededor de una larga mesa de trabajo en un evento de Hack Club",
-      "title": "Haceros bien, haciendo el bien.",
+      "title": "Hacer bien el bien.",
       "body": "HCB está gestionado por Hack Club <nowrap>(EIN 81-2908499)</nowrap>, una organización sin ánimo de lucro <nowrap>501(c)(3)</nowrap> que ayuda a los adolescentes a aprender a programar mediante clubes y hackatones gratuitos.",
       "mission": "Tu tarifa del 7 % cubre tu parte de los servicios contables y jurídicos que proporcionamos a los proyectos de HCB. También ayuda a mantener gratuitos nuestros programas para adolescentes.",
       "meetLink": "Conoce Hack Club",
