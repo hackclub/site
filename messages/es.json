@@ -16,7 +16,10 @@
     "startNow": "Empieza ahora",
     "viewSource": "Ver el código fuente",
     "pauseCarousel": "Pausar el carrusel automático de proyectos",
-    "playCarousel": "Reproducir el carrusel automático de proyectos"
+    "playCarousel": "Reproducir el carrusel automático de proyectos",
+    "videoPlayer": "Reproductor de video",
+    "closeVideo": "Cerrar video",
+    "playVideo": "Reproducir {title}"
   },
   "Nav": {
     "about": "Acerca de",
@@ -136,14 +139,27 @@
     "donorsDell": "Michael Dell (CEO de Dell)",
     "donorsAMD": "Dr. Lisa Su (CEO de AMD)",
     "donorsShopify": "Tobi Lutke (CEO de Shopify)",
-    "donorsGithub": "Tom Preston-Werner (Cofundador de GitHub)"
+    "donorsGithub": "Tom Preston-Werner (Cofundador de GitHub)",
+    "donorsLogoAlt": "Logo de donante",
+    "projectTryItOut": "Pruébalo",
+    "projectFrom": " de {country}",
+    "projectFor": " para Hack Club {programName}",
+    "projectAttribution": "<bold>{person}</bold>{age}{country} hizo <bold>{projectName}</bold>{program}."
   },
   "NotFound": {
     "title": "No pudimos encontrar esta página.",
     "body": "Vuelve al inicio para encontrar lo que buscas, o explora nuestros programas para descubrir algo nuevo. Actualizamos el sitio hace poco, así que algunas cosas cambiaron de lugar. Si crees que algo debería estar aquí y no está, avísanos abriendo un issue en nuestro",
     "github": "repositorio de GitHub",
     "goHome": "Ir al inicio",
-    "explorePrograms": "Explorar programas"
+    "explorePrograms": "Explorar programas",
+    "gameTriggerAria": "Toca el 404 tres veces para abrir Sticker Run",
+    "gameSledDestroyed": "Trineo destruido",
+    "gameInstructions": "Pilota el trineo a la derecha. Muévete arriba y abajo con el ratón, el dedo o las flechas. ¡Sobrevive todo lo que puedas sin chocar contra un sticker!",
+    "gameScore": "Puntuación",
+    "gameLostScore": "Puntuación: {score}. ¡Más suerte la próxima vez!",
+    "gameExit": "Salir",
+    "gameStart": "Empezar",
+    "gamePlayAgain": "Jugar de nuevo"
   },
   "Brand": {
     "metaTitle": "Marca — Hack Club",
@@ -1085,7 +1101,10 @@
     "footerSlackAfter": ", donde se anuncian eventos nuevos todo el tiempo.",
     "footerEditBefore": "También puedes",
     "footerEditLink": "editar un evento aquí",
-    "footerEditAfter": "."
+    "footerEditAfter": ".",
+    "eventEditor": "Editor de eventos",
+    "eventsApi": "API de eventos",
+    "rssFeed": "Feed RSS"
   },
   "Team": {
     "metaTitle": "Equipo — Hack Club",

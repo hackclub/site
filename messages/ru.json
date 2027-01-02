@@ -16,7 +16,10 @@
     "startNow": "Начать",
     "viewSource": "Посмотреть исходный код",
     "pauseCarousel": "Остановить автопрокрутку проектов",
-    "playCarousel": "Возобновить автопрокрутку проектов"
+    "playCarousel": "Возобновить автопрокрутку проектов",
+    "videoPlayer": "Видеоплеер",
+    "closeVideo": "Закрыть видео",
+    "playVideo": "Воспроизвести {title}"
   },
   "Nav": {
     "about": "О нас",
@@ -137,14 +140,27 @@
     "donorsDell": "Michael Dell (Исполнительный директор Dell)",
     "donorsAMD": "Лиза Су (Исполнительный директор AMD)",
     "donorsShopify": "Тобиас Лютке (Исполнительный директор Shopify)",
-    "donorsGithub": "Том Престон-Вернер (Со-основатель GitHub)"
+    "donorsGithub": "Том Престон-Вернер (Со-основатель GitHub)",
+    "donorsLogoAlt": "Логотип спонсора",
+    "projectTryItOut": "Попробовать",
+    "projectFrom": " из {country}",
+    "projectFor": " для Hack Club {programName}",
+    "projectAttribution": "<bold>{person}</bold>{age}{country} сделал(а) <bold>{projectName}</bold>{program}."
   },
   "NotFound": {
     "title": "Мы не нашли эту страницу.",
     "body": "Вернись на главную или загляни в программы — вдруг найдёшь что-то новое. Мы недавно обновили сайт, поэтому часть ссылок могла переехать. Если что-то должно быть здесь, но его нет, заведи issue в нашем",
     "github": "репозитории на GitHub",
     "goHome": "На главную",
-    "explorePrograms": "К программам"
+    "explorePrograms": "К программам",
+    "gameTriggerAria": "Нажмите на 404 три раза, чтобы открыть Sticker Run",
+    "gameSledDestroyed": "Сани разрушены",
+    "gameInstructions": "Управляйте санями справа. Двигайтесь вверх и вниз мышью, пальцем или клавишами со стрелками. Продержитесь как можно дольше, не врезавшись в стикер!",
+    "gameScore": "Счёт",
+    "gameLostScore": "Счёт: {score}. В следующий раз повезёт больше!",
+    "gameExit": "Выход",
+    "gameStart": "Начать",
+    "gamePlayAgain": "Играть снова"
   },
   "Brand": {
     "metaTitle": "Бренд — Hack Club",
@@ -1090,7 +1106,10 @@
     "footerSlackAfter": ", где постоянно анонсируют новые события.",
     "footerEditBefore": "Также можно",
     "footerEditLink": "отредактировать событие здесь",
-    "footerEditAfter": "."
+    "footerEditAfter": ".",
+    "eventEditor": "Редактор событий",
+    "eventsApi": "API событий",
+    "rssFeed": "RSS-лента"
   },
   "Team": {
     "metaTitle": "Команда — Hack Club",

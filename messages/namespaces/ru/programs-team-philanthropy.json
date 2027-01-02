@@ -51,7 +51,10 @@
     "footerSlackAfter": ", где постоянно анонсируют новые события.",
     "footerEditBefore": "Также можно",
     "footerEditLink": "отредактировать событие здесь",
-    "footerEditAfter": "."
+    "footerEditAfter": ".",
+    "eventEditor": "Редактор событий",
+    "eventsApi": "API событий",
+    "rssFeed": "RSS-лента"
   },
   "Team": {
     "metaTitle": "Команда — Hack Club",
